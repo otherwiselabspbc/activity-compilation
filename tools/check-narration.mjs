@@ -56,7 +56,8 @@ for (const n of [3, 4, 5, 6, 7]) if (!keys.has(`done.${n}`)) failures.push(`miss
 
 // 4. Identical wording for the same interaction across letters (A-8: "the same interaction always uses the identical wording").
 const promptTemplates = new Set(manifest.utterances.filter((u) => u.key.startsWith("prompt.")).map((u) => u.text.replace(/ [a-z]\.$/, " X.")));
-if (promptTemplates.size !== 1) failures.push(`prompt wording varies: ${[...promptTemplates].join(" | ")}`);
+// Activities whose prompt is a recorded stimulus rather than a spoken sentence (hear-sound-tap-letters) have no prompt.* lines.
+if (promptTemplates.size > 1) failures.push(`prompt wording varies: ${[...promptTemplates].join(" | ")}`);
 
 for (const w of warnings) console.log(`warn  ${w}`);
 for (const f of failures) console.log(`FAIL  ${f}`);

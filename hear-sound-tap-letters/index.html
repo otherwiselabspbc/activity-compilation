@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Touch-first tablet activity (Vision PL-1, PL-2, PL-4): no pinch zoom, landscape-primary, portrait supported, never gated. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f6f0e4">
+  <title>Hear the Sound, Tap the Letter</title>
+  <meta name="description" content="Letter-sound drill: hear a letter sound in a recorded human voice, tap the letter that spells it among look-alike and sound-alike letters. Activity Corpus ENC-01. Grapheme:Phoneme Group 1.">
+  <link rel="preload" href="../shared/fonts/Andika-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../shared/css/tokens.css">
+  <link rel="stylesheet" href="../shared/css/components.css">
+  <style>
+    /* Independent phase shows four cards: keep them on one row in landscape so no card sits apart (VZ layout). */
+    @media (orientation: landscape) {
+      .ol-cards:has(> .ol-card:nth-child(4)) .ol-card { --card: clamp(132px, min(30vmin, 19vw), 260px); }
+    }
+  </style>
+  <link rel="modulepreload" href="../shared/js/components.js">
+  <link rel="modulepreload" href="../shared/js/narration.js">
+  <link rel="modulepreload" href="../shared/js/tiles.js">
+  <link rel="modulepreload" href="../shared/js/telemetry.js">
+  <link rel="modulepreload" href="../shared/js/rng.js">
+  <link rel="modulepreload" href="../shared/js/host.js">
+</head>
+<body>
+  <main id="activity" aria-label="Hear the sound, tap the letter"></main>
+  <noscript><p style="padding:24px;font-family:system-ui">This activity needs JavaScript.</p></noscript>
+  <script type="module" src="./activity.js"></script>
+</body>
+</html>

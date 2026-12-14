@@ -1,0 +1,180 @@
+{
+  "schema": "narration/v1",
+  "activity": "hear-sound-tap-letters",
+  "version": "1.0.0",
+  "language": "en-US",
+  "voice": {
+    "engine": "Kokoro-82M v1.0 (ONNX, q8), generated offline by tools/generate-narration.mjs",
+    "voice": "af_heart",
+    "speed": 0.9,
+    "phonemes": "misaki",
+    "note": "Same voice and speed as hear-see-tap-letters and hear-build-words. Letter sounds are not narration: they are Otto's recordings in shared/sounds/ (stimulus voice)."
+  },
+  "rules": [
+    "NA-1",
+    "NA-6",
+    "NA-7",
+    "NA-8",
+    "NA-10",
+    "TN-9",
+    "A-8"
+  ],
+  "utterances": [
+    {
+      "key": "intro",
+      "text": "Listen to the sound. Tap its letter.",
+      "tts_text": "Listen to the sound. Tap its letter.",
+      "audio": "audio/intro.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "activity start; the first sound follows on its own"
+      ],
+      "group": "generic"
+    },
+    {
+      "key": "yours",
+      "text": "Listen to the letter you tapped.",
+      "tts_text": "Listen to the letter you tapped.",
+      "audio": "audio/yours.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "verification after a wrong tap: the tapped letter's sound follows (PEDAGOGY F-1)"
+      ],
+      "group": "feedback"
+    },
+    {
+      "key": "close_sound",
+      "text": "Those two sounds are close.",
+      "tts_text": "Those two sounds are close.",
+      "audio": "audio/close_sound.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "elaboration when the tapped letter's sound is near the target's (b/p, m/n, e/i)"
+      ],
+      "group": "feedback"
+    },
+    {
+      "key": "close_shape",
+      "text": "Those two letters look alike.",
+      "tts_text": "Those two letters look alike.",
+      "audio": "audio/close_shape.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "elaboration when the tapped letter looks like the target (b/d, n/h)"
+      ],
+      "group": "feedback"
+    },
+    {
+      "key": "close_both",
+      "text": "They look alike and sound alike.",
+      "tts_text": "They look alike and sound alike.",
+      "audio": "audio/close_both.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "elaboration when the tapped letter both looks and sounds like the target (b/p, b/d)"
+      ],
+      "group": "feedback"
+    },
+    {
+      "key": "this_one",
+      "text": "Listen to this letter.",
+      "tts_text": "Listen to this letter.",
+      "audio": "audio/this_one.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "demonstration: pointer on the right card, its sound follows (F-12)",
+        "model support after two consecutive errors (M-13)",
+        "after a second timeout (R-9)"
+      ],
+      "group": "feedback"
+    },
+    {
+      "key": "your_turn",
+      "text": "Your turn.",
+      "tts_text": "Your turn.",
+      "audio": "audio/your_turn.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "after a demonstration, before the sound is played again for the child to tap"
+      ],
+      "group": "generic"
+    },
+    {
+      "key": "together",
+      "text": "Let's do it together.",
+      "tts_text": "Let's do it together.",
+      "audio": "audio/together.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "second error on the same item (PEDAGOGY M-13, Vision TN language bank)"
+      ],
+      "group": "generic"
+    },
+    {
+      "key": "stop_now",
+      "text": "That's all for now.",
+      "tts_text": "That's all for now.",
+      "audio": "audio/stop_now.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "3-minute ceiling reached (Vision AC-3)"
+      ],
+      "group": "generic"
+    },
+    {
+      "key": "done.3",
+      "text": "That's all three.",
+      "tts_text": "That's all three.",
+      "audio": "audio/done_3.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "completion with 3 units; factual, no praise (TN-2, TN-3)"
+      ],
+      "group": "generic"
+    },
+    {
+      "key": "done.4",
+      "text": "That's all four.",
+      "tts_text": "That's all four.",
+      "audio": "audio/done_4.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "completion with 4 units; factual, no praise (TN-2, TN-3)"
+      ],
+      "group": "generic"
+    },
+    {
+      "key": "done.5",
+      "text": "That's all five.",
+      "tts_text": "That's all five.",
+      "audio": "audio/done_5.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "completion with 5 units; factual, no praise (TN-2, TN-3)"
+      ],
+      "group": "generic"
+    },
+    {
+      "key": "done.6",
+      "text": "That's all six.",
+      "tts_text": "That's all six.",
+      "audio": "audio/done_6.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "completion with 6 units; factual, no praise (TN-2, TN-3)"
+      ],
+      "group": "generic"
+    },
+    {
+      "key": "done.7",
+      "text": "That's all seven.",
+      "tts_text": "That's all seven.",
+      "audio": "audio/done_7.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "completion with 7 units; factual, no praise (TN-2, TN-3)"
+      ],
+      "group": "generic"
+    }
+  ]
+}

@@ -9,6 +9,7 @@ Digital versions of evidence-based reading activities for children aged 6–8 wi
 | See Letter, Touch Matching Letter | [Open](see-match-letters/) |
 | Hear Letter Name, See Letter, Tap Letter | [Open](hear-see-tap-letters/) · [Choose letters and phase](hear-see-tap-letters/launcher.html) |
 | Hear Word, Build Word from Letter Tiles | [Guided](hear-build-words/?phase=guided) · [Independent](hear-build-words/?phase=independent) · [Model](hear-build-words/?phase=model) |
+| Hear Letter Sound, Tap Letter | [Guided](hear-sound-tap-letters/?phase=guided) · [Independent](hear-sound-tap-letters/?phase=independent) |
 | Speech test bench (for grown-ups testing speech recognition; not an activity) | [Open](speech-bench/) |
 
 **How it works.** In See Letter, Trace Letter the child sees one letter with numbered start dots and arrows and traces it; no letter names are spoken. In See Letter, Trace Letter, Say Letter Name the child sees one letter with numbered start dots and arrows, traces it with a finger, stylus, or mouse, and then says the letter's name. When the name can't be heard, the child taps it among three spoken choices instead.
@@ -18,6 +19,8 @@ In See Letter, Touch Matching Letter the child sees a letter on a card and touch
 In Hear Letter Name, See Letter, Tap Letter the child hears a letter name ("Tap the letter b.") and taps that letter among look-alike or sound-alike letters (b with d, or b with e). After a wrong tap the page names the letter that was tapped, says what tells the two apart, points to the right card, and the child taps it; the letter comes back later in the run. One letter at a time is the model phase, two letters the guided phase, three or four the independent phase. All of its narration is recorded in advance, so it needs no microphone and no speech service.
 
 In Hear Word, Build Word from Letter Tiles the child hears a word ("cat") and builds it from letter tiles; each tile says its sound in a recorded human voice. When the child taps the check button, the page reads the tiles back sound by sound. After a mistake it names the kind of mistake ("Listen for the middle sound."), builds the word while the child watches, and the child builds it again. Add `&pattern=cvc-i` (or `vc`, `cvc-o`, `cvc-u`, `cvc-e`) to choose the vowel. It needs no microphone.
+
+In Hear Letter Sound, Tap Letter the child hears a letter sound in a recorded human voice ("/m/") and taps the letter that spells it among three or four letters. After a wrong tap the page plays the sound of the letter that was tapped, says whether the two look or sound alike, points to the right letter with its sound, and the child taps it; the sound comes back later in the run. No letter names are spoken. Add `&units=m,s,f,a,t` to choose the letters. It needs no microphone.
 
 **Microphone.** The page asks for the microphone once, at the start of a run, and switches it off when the run ends. The page itself records nothing. Letter names are recognised by the browser's own speech service (Google's in Chrome), so audio goes to that service. The "Without speech" link never uses the microphone, and neither does Hear Letter Name, See Letter, Tap Letter.
 
