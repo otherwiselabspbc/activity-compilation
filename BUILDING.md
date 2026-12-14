@@ -24,6 +24,10 @@ shared/                        the shared component library (Vision VZ-8, RP-10)
   js/telemetry.js              item-level results, telemetry_schema v1, postMessage + CustomEvent + buffer
   js/host.js                   launch parameters, run key, resumable state
   js/rng.js                    seeded randomness (reproducible runs, varied order)
+  js/tiles.js                  letter tiles (tap only, commit on touch-down) and the letter-sound player
+  css/tiles.css                tiles, build line, sound boxes, Done button
+  data/words-cvc.json          Word Units: 143 VC/CVC short-vowel words with their sound IDs (approved 2026-11-22)
+  sounds/                      Otto's recorded letter sounds, level-matched (manifest.json, levels.json)
   js/speech-capture.js         speech listener + letter-name scorer (Speech Capture Module Spec); speech-bench/ tests it
   fonts/                       Andika (SIL OFL): single-story a and g, designed for literacy learners
   data/letters-group1.json     Target Units Letter Group 1: names, key words, confusions, shape lines
@@ -32,6 +36,8 @@ tools/                         build tooling (Node 22; run `npm install` here on
   build-narration-manifest.mjs letters.json → narration/manifest.json (every utterance, stable keys)
   generate-narration.mjs       offline neural TTS (Kokoro-82M) → narration/audio/*.mp3 + review table
   check-narration.mjs          build-breaking check: no missing or orphan clips, keys used by code exist
+  build-narration-hear-build-words.mjs  words-cvc.json → hear-build-words/narration/manifest.json
+  test/hear-build-words.mjs    Node (F-10 rules) + headless Chromium test for hear-build-words
   test/run.mjs                 headless Chromium test: flow, feedback loop, requeue, resume, telemetry
   kokoro/                      tokenizer/config for the TTS model (the weights come from npm at install)
 ```

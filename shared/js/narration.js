@@ -129,7 +129,8 @@ export class Narrator {
     }
     if (prompt) this.lastPromptKeys = [key];
     this.stop();
-    this.onCaption(u.text);
+    // A line marked caption:false is never printed (dictation: showing the word would give the spelling away, NA-3).
+    this.onCaption(u.caption === false ? "" : u.text);
     this._setPlaying(true);
 
     return new Promise((resolve) => {

@@ -1,0 +1,113 @@
+/* Letter tiles and the build line (shared; first used by hear-build-words, ENC-10). Same paper, radius, shadow and
+   state language as the letter cards: outline + shape carry meaning, never colour alone (VZ-7), no red (TN-1). */
+
+.ol-build {
+  display: grid;
+  gap: clamp(20px, 5vmin, 48px);
+  justify-items: center;
+  width: 100%;
+}
+
+.ol-build__row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(16px, 3vmin, 32px);
+}
+.ol-shell[data-hand="left"] .ol-build__row { flex-direction: row-reverse; }
+
+/* The build line: where the word is put together, left to right. */
+.ol-line {
+  --tile: clamp(76px, 15vmin, 132px);
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+  min-width: calc(var(--tile) * 3 + 20px);
+  min-height: calc(var(--tile) + 18px);
+  padding: 8px 14px 10px;
+  border-bottom: 3px solid var(--ol-ink-faint);
+  justify-content: flex-start;
+  direction: ltr; /* words are always built left to right, whatever the hand */
+}
+.ol-line[data-mode="boxes"] { border-bottom-color: transparent; }
+.ol-slot {
+  width: var(--tile);
+  height: var(--tile);
+  border-radius: var(--ol-radius-sm);
+  border: 3px dashed var(--ol-ink-faint);
+  opacity: 0.7;
+  flex: none;
+}
+
+.ol-tray {
+  --tile: clamp(68px, 12vmin, 112px);
+  display: flex;
+  flex-wrap: wrap;
+  gap: max(var(--ol-touch-gap), 2.4vmin);
+  justify-content: center;
+  max-width: min(94vw, 980px);
+}
+
+.ol-tile {
+  width: var(--tile);
+  height: var(--tile);
+  flex: none;
+  border-radius: var(--ol-radius-sm);
+  border: 3px solid transparent;
+  background: var(--ol-card);
+  box-shadow: var(--ol-shadow);
+  padding: 0;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  position: relative;
+  transition: transform var(--ol-dur) var(--ol-ease), box-shadow var(--ol-dur) var(--ol-ease),
+              border-color var(--ol-dur) var(--ol-ease), opacity var(--ol-dur) var(--ol-ease), background var(--ol-dur) var(--ol-ease);
+}
+.ol-tile__glyph {
+  font-family: var(--ol-font);
+  font-size: calc(var(--tile) * 0.58);
+  line-height: 1;
+  letter-spacing: 0;
+  color: var(--ol-ink);
+  transform: translateY(-0.06em);
+}
+.ol-tile:focus-visible { outline: 4px solid var(--ol-sky-soft); outline-offset: 3px; }
+.ol-tile:active { transform: scale(0.97); }
+.ol-tile.is-new { animation: ol-tile-in 200ms var(--ol-ease); }
+@keyframes ol-tile-in { from { transform: translateY(14px) scale(0.92); opacity: 0.2; } to { transform: none; opacity: 1; } }
+
+.ol-tile.is-sounding { border-color: var(--ol-sky); transform: translateY(-4px); box-shadow: var(--ol-shadow-lift); }
+.ol-tile.is-highlight { border-color: var(--ol-sage); box-shadow: var(--ol-shadow-lift), 0 0 0 7px var(--ol-sage-soft); transform: translateY(-4px); }
+.ol-tile.is-confirm { border-color: var(--ol-sage); background: #f3f8f4; }
+.ol-tile.is-noted { border-color: var(--ol-plum); border-style: dashed; }
+.ol-tile.is-dim { opacity: 0.35; pointer-events: none; }
+.ol-tile .ol-pointer { position: absolute; left: 50%; top: -38px; width: 40px; height: 40px; transform: translateX(-50%); color: var(--ol-clay); opacity: 0; pointer-events: none; transition: opacity var(--ol-dur) var(--ol-ease); }
+.ol-tile.is-highlight .ol-pointer { opacity: 1; }
+
+/* Done: the child says the word is finished (corpus ENC-10: "Player taps done"). Icon only, no reading needed. */
+.ol-done {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  border: 0;
+  background: var(--ol-sage);
+  color: #fff;
+  box-shadow: var(--ol-shadow);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  flex: none;
+  transition: opacity var(--ol-dur) var(--ol-ease), transform var(--ol-dur) var(--ol-ease);
+}
+.ol-done svg { width: 44px; height: 44px; }
+.ol-done[hidden] { display: grid; visibility: hidden; }
+.ol-done.is-highlight { box-shadow: var(--ol-shadow-lift), 0 0 0 8px var(--ol-sage-soft); }
+.ol-done:focus-visible { outline: 4px solid var(--ol-sky-soft); outline-offset: 3px; }
+
+.ol-build[data-locked="1"] .ol-tile, .ol-build[data-locked="1"] .ol-done { cursor: default; }
+
+@media (orientation: portrait) {
+  .ol-line { --tile: clamp(72px, 17vmin, 132px); }
+  .ol-tray { --tile: clamp(64px, 12.5vmin, 104px); }
+}

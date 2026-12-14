@@ -1,0 +1,143 @@
+{
+ "reference_active_rms_db": -21.94,
+ "clips": {
+  "ph_a": {
+   "gain_db": -0.05,
+   "active_rms_db_before": -21.9,
+   "active_rms_db_after": -21.94,
+   "peak_dbfs_after": -3.72
+  },
+  "ph_b": {
+   "gain_db": -5.55,
+   "active_rms_db_before": -16.39,
+   "active_rms_db_after": -21.94,
+   "peak_dbfs_after": -9.01
+  },
+  "ph_d": {
+   "gain_db": -4.37,
+   "active_rms_db_before": -17.57,
+   "active_rms_db_after": -21.94,
+   "peak_dbfs_after": -7.79
+  },
+  "ph_e": {
+   "gain_db": -1.11,
+   "active_rms_db_before": -20.83,
+   "active_rms_db_after": -21.94,
+   "peak_dbfs_after": -4.57
+  },
+  "ph_f": {
+   "gain_db": -0.53,
+   "active_rms_db_before": -21.41,
+   "active_rms_db_after": -21.94,
+   "peak_dbfs_after": -5.94
+  },
+  "ph_g": {
+   "gain_db": -3.86,
+   "active_rms_db_before": -18.08,
+   "active_rms_db_after": -21.94,
+   "peak_dbfs_after": -7.26
+  },
+  "ph_h": {
+   "gain_db": -1.89,
+   "active_rms_db_before": -20.05,
+   "active_rms_db_after": -21.94,
+   "peak_dbfs_after": -5.39
+  },
+  "ph_i": {
+   "gain_db": -6.57,
+   "active_rms_db_before": -15.37,
+   "active_rms_db_after": -21.94,
+   "peak_dbfs_after": -10.0
+  },
+  "ph_j": {
+   "gain_db": -3.13,
+   "active_rms_db_before": -18.81,
+   "active_rms_db_after": -21.94,
+   "peak_dbfs_after": -6.58
+  },
+  "ph_k": {
+   "gain_db": -5.42,
+   "active_rms_db_before": -16.52,
+   "active_rms_db_after": -21.94,
+   "peak_dbfs_after": -8.85
+  },
+  "ph_l": {
+   "gain_db": -8.06,
+   "active_rms_db_before": -13.88,
+   "active_rms_db_after": -21.94,
+   "peak_dbfs_after": -11.53
+  },
+  "ph_m": {
+   "gain_db": -6.5,
+   "active_rms_db_before": -15.44,
+   "active_rms_db_after": -21.94,
+   "peak_dbfs_after": -9.94
+  },
+  "ph_n": {
+   "gain_db": -6.63,
+   "active_rms_db_before": -15.31,
+   "active_rms_db_after": -21.94,
+   "peak_dbfs_after": -10.25
+  },
+  "ph_o": {
+   "gain_db": -6.69,
+   "active_rms_db_before": -15.25,
+   "active_rms_db_after": -21.94,
+   "peak_dbfs_after": -10.16
+  },
+  "ph_p": {
+   "gain_db": -1.17,
+   "active_rms_db_before": -20.77,
+   "active_rms_db_after": -21.94,
+   "peak_dbfs_after": -4.75
+  },
+  "ph_r": {
+   "gain_db": -5.66,
+   "active_rms_db_before": -16.28,
+   "active_rms_db_after": -21.94,
+   "peak_dbfs_after": -9.07
+  },
+  "ph_s": {
+   "gain_db": -1.08,
+   "active_rms_db_before": -20.86,
+   "active_rms_db_after": -21.94,
+   "peak_dbfs_after": -6.42
+  },
+  "ph_t": {
+   "gain_db": -1.81,
+   "active_rms_db_before": -20.13,
+   "active_rms_db_after": -21.94,
+   "peak_dbfs_after": -6.14
+  },
+  "ph_u": {
+   "gain_db": -4.13,
+   "active_rms_db_before": -17.81,
+   "active_rms_db_after": -21.94,
+   "peak_dbfs_after": -7.73
+  },
+  "ph_v": {
+   "gain_db": -6.23,
+   "active_rms_db_before": -15.71,
+   "active_rms_db_after": -21.94,
+   "peak_dbfs_after": -9.51
+  },
+  "ph_w": {
+   "gain_db": -2.26,
+   "active_rms_db_before": -19.68,
+   "active_rms_db_after": -21.94,
+   "peak_dbfs_after": -5.78
+  },
+  "ph_y": {
+   "gain_db": -6.82,
+   "active_rms_db_before": -15.12,
+   "active_rms_db_after": -21.94,
+   "peak_dbfs_after": -10.2
+  },
+  "ph_z": {
+   "gain_db": -1.49,
+   "active_rms_db_before": -20.45,
+   "active_rms_db_after": -21.94,
+   "peak_dbfs_after": -5.49
+  }
+ }
+}

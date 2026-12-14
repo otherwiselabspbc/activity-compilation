@@ -34,6 +34,9 @@ const manifest = JSON.parse(fs.readFileSync(manifestPath, "utf8"));
 const audioDir = path.join(activityDir, "narration");
 const voice = manifest.voice?.voice || "af_heart";
 const speed = manifest.voice?.speed || 0.9;
+// "misaki": convert espeak output to the symbols Kokoro was trained on before synthesis (see toMisaki below).
+// Opt-in per manifest so existing activities keep their clips until they are regenerated and ear-checked.
+const phonemeMode = manifest.voice?.phonemes === "misaki" ? "misaki" : "espeak";
 
 // ---- 1. Assemble the local model directory (idempotent) ----
 const modelId = "onnx-community/Kokoro-82M-v1.0-ONNX";
@@ -67,6 +70,23 @@ const tts = await K.KokoroTTS.from_pretrained(modelId, { dtype: "q8", device: "c
 console.log(`Kokoro ready in ${Date.now() - t0} ms · voice ${voice} · speed ${speed}`);
 
 // ---- 3. Generate ----
+// kokoro-js 1.2.1 hands raw espeak IPA to the model (eɪ, aɪ, oʊ, dʒ … as separate symbols). Kokoro was trained on
+// misaki symbols, where these are single tokens; the official Python pipeline converts before synthesis. Without
+// the conversion some words come out wrong (A sounded like "ie", G like "zee" in ORT-11, 2026-11-13).
+const PUNCT = /(\s*[;:,.!?¡¿—…"«»“”(){}\[\]]+\s*)+/g;
+async function espeakPhonemes(text) { // as kokoro-js does: phonemize between punctuation, keep the punctuation
+  let out = "", last = 0;
+  for (const m of text.matchAll(PUNCT)) {
+    if (m.index > last) out += (await phonemize(text.slice(last, m.index), "en-us")).join(" ");
+    out += m[0]; last = m.index + m[0].length;
+  }
+  if (last < text.length) out += (await phonemize(text.slice(last), "en-us")).join(" ");
+  return out.replace(/ʲ/g, "j").replace(/r/g, "ɹ").replace(/x/g, "k").replace(/ɬ/g, "l").trim();
+}
+function toMisaki(ps) { // espeak IPA -> misaki symbols (US English)
+  return ps.replace(/dʒ/g, "ʤ").replace(/tʃ/g, "ʧ").replace(/eɪ/g, "A").replace(/aɪ/g, "I").replace(/aʊ/g, "W").replace(/ɔɪ/g, "Y").replace(/oʊ/g, "O")
+    .replace(/ɜːɹ/g, "ɜɹ").replace(/ɜː/g, "ɜɹ").replace(/ɚɹ?/g, "əɹ").replace(/ɐ/g, "ə").replace(/ɪə/g, "iə").replace(/ː/g, "");
+}
 function trimAndPad(samples, sr, { threshold = 0.004, padMs = 120 } = {}) {
   let start = 0, end = samples.length;
   while (start < end && Math.abs(samples[start]) < threshold) start++;
@@ -97,11 +117,19 @@ for (const u of manifest.utterances) {
   if (only && !only.includes(u.key)) continue;
   const mp3 = path.join(audioDir, u.audio);
   if (!force && fs.existsSync(mp3)) { skipped++; continue; }
+  if (u.source === "recording") { skipped++; continue; } // a human recording replaced this line: never overwrite it
   const text = u.tts_text || u.text;
   // kokoro-js generate() for one complete sentence (its stream() API does not settle for plain strings in Node 22);
   // the phoneme string comes from the same espeak-ng phonemizer kokoro-js uses, for the review table.
-  const audio = await tts.generate(text, { voice, speed });
-  const phonemes = (await phonemize(text, "en-us")).join(" ");
+  let audio, phonemes;
+  if (phonemeMode === "misaki") {
+    phonemes = toMisaki(u.phonemes_override || await espeakPhonemes(text));
+    const { input_ids } = tts.tokenizer(phonemes, { truncation: true });
+    audio = await tts.generate_from_ids(input_ids, { voice, speed });
+  } else {
+    audio = await tts.generate(text, { voice, speed });
+    phonemes = (await phonemize(text, "en-us")).join(" ");
+  }
   const sr = audio.sampling_rate;
   const samples = trimAndPad(audio.audio, sr);
   const wav = path.join(tmpDir, `${u.key.replace(/\./g, "_")}.wav`);
@@ -110,7 +138,7 @@ for (const u of manifest.utterances) {
   execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-i", wav, "-ac", "1", "-ar", "24000", "-codec:a", "libmp3lame", "-b:a", "64k", mp3]);
   fs.unlinkSync(wav);
   const dur = samples.length / sr;
-  review.push({ key: u.key, text: u.text, tts_text: text, phonemes, duration_s: Number(dur.toFixed(2)) });
+  review.push({ key: u.key, text: u.text, tts_text: text, phoneme_mode: phonemeMode, phonemes, duration_s: Number(dur.toFixed(2)) });
   generated++;
   process.stdout.write(`${u.key.padEnd(14)} ${dur.toFixed(2).padStart(5)} s  ${phonemes}\n`);
 }

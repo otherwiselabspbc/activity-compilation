@@ -1,0 +1,82 @@
+{
+  "id": "enc-10-hear-build-words-cvc-model",
+  "version": "1.0.0",
+  "schema": "Vision RP-2 activity manifest",
+  "launch": "hear-build-words/index.html",
+  "launch_params": {
+    "phase": "model | guided | independent",
+    "pattern": "vc | cvc-a | cvc-i | cvc-o | cvc-u | cvc-e (default cvc-a); words are drawn from it with the run's seed",
+    "count": "3–7 words drawn from the pattern (default 5)",
+    "units": "optional: 3–7 comma-separated words from shared/data/words-cvc.json, overriding pattern/count",
+    "passes": "times each word is presented (default 1)",
+    "seed": "optional unsigned 32-bit seed for a reproducible run",
+    "hand": "right | left (mirrors the chrome, Vision TR-14)",
+    "sfx": "1 | 0 (confirmation tone only; narration cannot be muted, NA-4)",
+    "return": "optional URL to go to when the learner taps Done and no host is embedding the activity"
+  },
+  "corpus_entry_id": "ENC-10",
+  "corpus_entry": "Encoding Knowledge › Tactile, Audio › Hear, Build › Hear Word, Build Word from Letter Tiles",
+  "target_skill": "spelling a dictated decodable word by building it from letter tiles (encoding, sound → symbol)",
+  "domain": "encoding",
+  "unit_type": "word",
+  "unit_group": "Word Units: VC/CVC short-vowel words, Grapheme:Phoneme Groups 1–2 (no q, no x)",
+  "word_bank": "../shared/data/words-cvc.json (143 words, approved by Otto 2026-11-22)",
+  "modalities": [
+    "auditory",
+    "visual",
+    "tactile"
+  ],
+  "response_modes": [
+    "tiles (tap only, no drag: tactile inputs spec)"
+  ],
+  "fallback_response_modes": [],
+  "requires_microphone": false,
+  "requires_stylus": false,
+  "band_default": "K-1",
+  "narration_manifest": "narration/manifest.json",
+  "assets": [
+    "../shared/data/words-cvc.json",
+    "../shared/sounds/manifest.json",
+    "../shared/sounds/otto/*.mp3",
+    "../shared/fonts/Andika-Regular.woff2"
+  ],
+  "telemetry_schema": "v1",
+  "telemetry_extensions": [
+    "outcome 'partial' for a partly right spelling (R-8)",
+    "built, positions_correct, positions_total, error_class (F-10), error_position, phonetically_plausible, tile_taps, removals, done_ms"
+  ],
+  "evaluation": "Standard E-BUILD: scored position by position with the PEDAGOGY F-10 rules (omission, insertion, substitution, reversal, phonetically plausible); partially correct is its own state (R-8).",
+  "corpus_deviations": [
+    {
+      "rule": "NA-6",
+      "deviation": "Dictated words are Kokoro (af_heart, 0.9) for now; each is meant to be replaced by Otto's own recording (narration line source: recording).",
+      "reason": "Otto, 2026-12-14: Kokoro now, his recordings later"
+    },
+    {
+      "rule": "VZ display spec",
+      "deviation": "Tiles show letters in Andika, not drawn from the ball-and-stick stroke files.",
+      "reason": "the shared display module (glyphs from stroke files) is not built yet"
+    },
+    {
+      "rule": "NA-6",
+      "deviation": "If a narration asset fails to load, the player falls back to device speech or caption text and records narration_mode. Letter sounds never fall back to device speech; a missing sound leaves the tile silent and is listed in sounds_missing.",
+      "reason": "resilience (PL-7); device speech cannot say phonemes"
+    }
+  ],
+  "latency": {
+    "skill_row": "none in PEDAGOGY M-6 for whole-word spelling; first tile is the response onset",
+    "acceptable_ms": 7500,
+    "multiplier": 1.5,
+    "timeout_ms": 15000,
+    "note": "measured from prompt onset; never displayed"
+  },
+  "corpus_family": "Encoding Knowledge › Tactile, Audio › Hear, Build",
+  "phase": "model",
+  "scaffold": "the word is built in front of the child, sound by sound, then the child builds it with each next tile pointed out; presentation, not scored",
+  "tray": "word letters + 1 distractor",
+  "est_duration_sec": 90,
+  "prerequisites": [
+    "letter-sound knowledge for the letters in the pattern (ENC-01 / DEC-04)",
+    "phoneme segmenting of CVC words (PHO-03)"
+  ]
+}

@@ -1,0 +1,2103 @@
+{
+  "schema": "narration/v1",
+  "activity": "hear-build-words",
+  "version": "1.0.0",
+  "language": "en-US",
+  "voice": {
+    "engine": "Kokoro-82M v1.0 (ONNX, q8), generated offline by tools/generate-narration.mjs",
+    "voice": "af_heart",
+    "speed": 0.9,
+    "phonemes": "misaki",
+    "note": "Same voice and speed as hear-see-tap-letters. Words are Kokoro until Otto records them (source: recording). Letter sounds are not narration: they are Otto's recordings in shared/sounds/ (stimulus voice)."
+  },
+  "rules": [
+    "NA-1",
+    "NA-6",
+    "NA-7",
+    "NA-8",
+    "NA-10",
+    "TN-9",
+    "A-8"
+  ],
+  "utterances": [
+    {
+      "key": "intro",
+      "text": "Listen, then build the word.",
+      "tts_text": "Listen, then build the word.",
+      "audio": "audio/intro.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "activity start (guided, independent)"
+      ],
+      "group": "generic"
+    },
+    {
+      "key": "intro_model",
+      "text": "Watch, then build the word.",
+      "tts_text": "Watch, then build the word.",
+      "audio": "audio/intro_model.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "activity start (model)"
+      ],
+      "group": "generic"
+    },
+    {
+      "key": "watch",
+      "text": "Watch me build it.",
+      "tts_text": "Watch me build it.",
+      "audio": "audio/watch.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "demonstration after an error, model phase (F-12)"
+      ],
+      "group": "generic"
+    },
+    {
+      "key": "your_turn",
+      "text": "Your turn.",
+      "tts_text": "Your turn.",
+      "audio": "audio/your_turn.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "after a demonstration, before the child builds again"
+      ],
+      "group": "generic"
+    },
+    {
+      "key": "listen_tiles",
+      "text": "Listen to your tiles.",
+      "tts_text": "Listen to your tiles.",
+      "audio": "audio/listen_tiles.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "verification: the child's spelling is read back as written, sound by sound (F-1)"
+      ],
+      "group": "generic"
+    },
+    {
+      "key": "check_first",
+      "text": "Listen for the first sound.",
+      "tts_text": "Listen for the first sound.",
+      "audio": "audio/check_first.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "F-10 substitution in the first position"
+      ],
+      "group": "rule"
+    },
+    {
+      "key": "check_middle",
+      "text": "Listen for the middle sound.",
+      "tts_text": "Listen for the middle sound.",
+      "audio": "audio/check_middle.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "F-10 substitution in the middle position"
+      ],
+      "group": "rule"
+    },
+    {
+      "key": "check_last",
+      "text": "Listen for the last sound.",
+      "tts_text": "Listen for the last sound.",
+      "audio": "audio/check_last.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "F-10 substitution in the last position"
+      ],
+      "group": "rule"
+    },
+    {
+      "key": "check_order",
+      "text": "Check the order of the sounds.",
+      "tts_text": "Check the order of the sounds.",
+      "audio": "audio/check_order.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "F-10 reversal / transposition: right tiles, wrong order"
+      ],
+      "group": "rule"
+    },
+    {
+      "key": "missing",
+      "text": "A sound is missing.",
+      "tts_text": "A sound is missing.",
+      "audio": "audio/missing.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "F-10 omission"
+      ],
+      "group": "rule"
+    },
+    {
+      "key": "extra",
+      "text": "There is an extra sound.",
+      "tts_text": "There is an extra sound.",
+      "audio": "audio/extra.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "F-10 insertion"
+      ],
+      "group": "rule"
+    },
+    {
+      "key": "plausible.c",
+      "text": "This word spells that sound with c.",
+      "tts_text": "This word spells that sound with c.",
+      "audio": "audio/plausible_c.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "F-10 phonetically plausible: k written for c"
+      ],
+      "group": "rule"
+    },
+    {
+      "key": "plausible.k",
+      "text": "This word spells that sound with k.",
+      "tts_text": "This word spells that sound with k.",
+      "audio": "audio/plausible_k.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "F-10 phonetically plausible: c written for k"
+      ],
+      "group": "rule"
+    },
+    {
+      "key": "together",
+      "text": "Let's do it together.",
+      "tts_text": "Let's do it together.",
+      "audio": "audio/together.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "second error on the same item (PEDAGOGY M-13, Vision TN language bank)"
+      ],
+      "group": "generic"
+    },
+    {
+      "key": "stop_now",
+      "text": "That's all for now.",
+      "tts_text": "That's all for now.",
+      "audio": "audio/stop_now.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "3-minute ceiling reached (Vision AC-3)"
+      ],
+      "group": "generic"
+    },
+    {
+      "key": "done.3",
+      "text": "That's all three.",
+      "tts_text": "That's all three.",
+      "audio": "audio/done_3.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "activity complete; factual, no praise (TN-2, TN-3)"
+      ],
+      "group": "generic"
+    },
+    {
+      "key": "done.4",
+      "text": "That's all four.",
+      "tts_text": "That's all four.",
+      "audio": "audio/done_4.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "activity complete; factual, no praise (TN-2, TN-3)"
+      ],
+      "group": "generic"
+    },
+    {
+      "key": "done.5",
+      "text": "That's all five.",
+      "tts_text": "That's all five.",
+      "audio": "audio/done_5.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "activity complete; factual, no praise (TN-2, TN-3)"
+      ],
+      "group": "generic"
+    },
+    {
+      "key": "done.6",
+      "text": "That's all six.",
+      "tts_text": "That's all six.",
+      "audio": "audio/done_6.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "activity complete; factual, no praise (TN-2, TN-3)"
+      ],
+      "group": "generic"
+    },
+    {
+      "key": "done.7",
+      "text": "That's all seven.",
+      "tts_text": "That's all seven.",
+      "audio": "audio/done_7.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "activity complete; factual, no praise (TN-2, TN-3)"
+      ],
+      "group": "generic"
+    },
+    {
+      "key": "word.at",
+      "text": "at",
+      "tts_text": "at.",
+      "audio": "audio/word_at.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (vc)"
+      ],
+      "group": "word",
+      "pattern": "vc",
+      "caption": false
+    },
+    {
+      "key": "word.an",
+      "text": "an",
+      "tts_text": "an.",
+      "audio": "audio/word_an.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (vc)"
+      ],
+      "group": "word",
+      "pattern": "vc",
+      "caption": false
+    },
+    {
+      "key": "word.in",
+      "text": "in",
+      "tts_text": "in.",
+      "audio": "audio/word_in.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (vc)"
+      ],
+      "group": "word",
+      "pattern": "vc",
+      "caption": false
+    },
+    {
+      "key": "word.it",
+      "text": "it",
+      "tts_text": "it.",
+      "audio": "audio/word_it.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (vc)"
+      ],
+      "group": "word",
+      "pattern": "vc",
+      "caption": false
+    },
+    {
+      "key": "word.on",
+      "text": "on",
+      "tts_text": "on.",
+      "audio": "audio/word_on.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (vc)"
+      ],
+      "group": "word",
+      "pattern": "vc",
+      "caption": false
+    },
+    {
+      "key": "word.us",
+      "text": "us",
+      "tts_text": "us.",
+      "audio": "audio/word_us.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (vc)"
+      ],
+      "group": "word",
+      "pattern": "vc",
+      "caption": false
+    },
+    {
+      "key": "word.cat",
+      "text": "cat",
+      "tts_text": "cat.",
+      "audio": "audio/word_cat.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-a)"
+      ],
+      "group": "word",
+      "pattern": "cvc-a",
+      "caption": false
+    },
+    {
+      "key": "word.map",
+      "text": "map",
+      "tts_text": "map.",
+      "audio": "audio/word_map.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-a)"
+      ],
+      "group": "word",
+      "pattern": "cvc-a",
+      "caption": false
+    },
+    {
+      "key": "word.bag",
+      "text": "bag",
+      "tts_text": "bag.",
+      "audio": "audio/word_bag.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-a)"
+      ],
+      "group": "word",
+      "pattern": "cvc-a",
+      "caption": false
+    },
+    {
+      "key": "word.rat",
+      "text": "rat",
+      "tts_text": "rat.",
+      "audio": "audio/word_rat.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-a)"
+      ],
+      "group": "word",
+      "pattern": "cvc-a",
+      "caption": false
+    },
+    {
+      "key": "word.tap",
+      "text": "tap",
+      "tts_text": "tap.",
+      "audio": "audio/word_tap.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-a)"
+      ],
+      "group": "word",
+      "pattern": "cvc-a",
+      "caption": false
+    },
+    {
+      "key": "word.fan",
+      "text": "fan",
+      "tts_text": "fan.",
+      "audio": "audio/word_fan.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-a)"
+      ],
+      "group": "word",
+      "pattern": "cvc-a",
+      "caption": false
+    },
+    {
+      "key": "word.bat",
+      "text": "bat",
+      "tts_text": "bat.",
+      "audio": "audio/word_bat.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-a)"
+      ],
+      "group": "word",
+      "pattern": "cvc-a",
+      "caption": false
+    },
+    {
+      "key": "word.pan",
+      "text": "pan",
+      "tts_text": "pan.",
+      "audio": "audio/word_pan.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-a)"
+      ],
+      "group": "word",
+      "pattern": "cvc-a",
+      "caption": false
+    },
+    {
+      "key": "word.ham",
+      "text": "ham",
+      "tts_text": "ham.",
+      "audio": "audio/word_ham.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-a)"
+      ],
+      "group": "word",
+      "pattern": "cvc-a",
+      "caption": false
+    },
+    {
+      "key": "word.hat",
+      "text": "hat",
+      "tts_text": "hat.",
+      "audio": "audio/word_hat.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-a)"
+      ],
+      "group": "word",
+      "pattern": "cvc-a",
+      "caption": false
+    },
+    {
+      "key": "word.cap",
+      "text": "cap",
+      "tts_text": "cap.",
+      "audio": "audio/word_cap.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-a)"
+      ],
+      "group": "word",
+      "pattern": "cvc-a",
+      "caption": false
+    },
+    {
+      "key": "word.can",
+      "text": "can",
+      "tts_text": "can.",
+      "audio": "audio/word_can.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-a)"
+      ],
+      "group": "word",
+      "pattern": "cvc-a",
+      "caption": false
+    },
+    {
+      "key": "word.man",
+      "text": "man",
+      "tts_text": "man.",
+      "audio": "audio/word_man.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-a)"
+      ],
+      "group": "word",
+      "pattern": "cvc-a",
+      "caption": false
+    },
+    {
+      "key": "word.mat",
+      "text": "mat",
+      "tts_text": "mat.",
+      "audio": "audio/word_mat.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-a)"
+      ],
+      "group": "word",
+      "pattern": "cvc-a",
+      "caption": false
+    },
+    {
+      "key": "word.sad",
+      "text": "sad",
+      "tts_text": "sad.",
+      "audio": "audio/word_sad.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-a)"
+      ],
+      "group": "word",
+      "pattern": "cvc-a",
+      "caption": false
+    },
+    {
+      "key": "word.dad",
+      "text": "dad",
+      "tts_text": "dad.",
+      "audio": "audio/word_dad.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-a)"
+      ],
+      "group": "word",
+      "pattern": "cvc-a",
+      "caption": false
+    },
+    {
+      "key": "word.bad",
+      "text": "bad",
+      "tts_text": "bad.",
+      "audio": "audio/word_bad.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-a)"
+      ],
+      "group": "word",
+      "pattern": "cvc-a",
+      "caption": false
+    },
+    {
+      "key": "word.had",
+      "text": "had",
+      "tts_text": "had.",
+      "audio": "audio/word_had.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-a)"
+      ],
+      "group": "word",
+      "pattern": "cvc-a",
+      "caption": false
+    },
+    {
+      "key": "word.mad",
+      "text": "mad",
+      "tts_text": "mad.",
+      "audio": "audio/word_mad.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-a)"
+      ],
+      "group": "word",
+      "pattern": "cvc-a",
+      "caption": false
+    },
+    {
+      "key": "word.nap",
+      "text": "nap",
+      "tts_text": "nap.",
+      "audio": "audio/word_nap.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-a)"
+      ],
+      "group": "word",
+      "pattern": "cvc-a",
+      "caption": false
+    },
+    {
+      "key": "word.lap",
+      "text": "lap",
+      "tts_text": "lap.",
+      "audio": "audio/word_lap.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-a)"
+      ],
+      "group": "word",
+      "pattern": "cvc-a",
+      "caption": false
+    },
+    {
+      "key": "word.sat",
+      "text": "sat",
+      "tts_text": "sat.",
+      "audio": "audio/word_sat.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-a)"
+      ],
+      "group": "word",
+      "pattern": "cvc-a",
+      "caption": false
+    },
+    {
+      "key": "word.pat",
+      "text": "pat",
+      "tts_text": "pat.",
+      "audio": "audio/word_pat.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-a)"
+      ],
+      "group": "word",
+      "pattern": "cvc-a",
+      "caption": false
+    },
+    {
+      "key": "word.van",
+      "text": "van",
+      "tts_text": "van.",
+      "audio": "audio/word_van.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-a)"
+      ],
+      "group": "word",
+      "pattern": "cvc-a",
+      "caption": false
+    },
+    {
+      "key": "word.jam",
+      "text": "jam",
+      "tts_text": "jam.",
+      "audio": "audio/word_jam.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-a)"
+      ],
+      "group": "word",
+      "pattern": "cvc-a",
+      "caption": false
+    },
+    {
+      "key": "word.tag",
+      "text": "tag",
+      "tts_text": "tag.",
+      "audio": "audio/word_tag.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-a)"
+      ],
+      "group": "word",
+      "pattern": "cvc-a",
+      "caption": false
+    },
+    {
+      "key": "word.wag",
+      "text": "wag",
+      "tts_text": "wag.",
+      "audio": "audio/word_wag.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-a)"
+      ],
+      "group": "word",
+      "pattern": "cvc-a",
+      "caption": false
+    },
+    {
+      "key": "word.rag",
+      "text": "rag",
+      "tts_text": "rag.",
+      "audio": "audio/word_rag.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-a)"
+      ],
+      "group": "word",
+      "pattern": "cvc-a",
+      "caption": false
+    },
+    {
+      "key": "word.ran",
+      "text": "ran",
+      "tts_text": "ran.",
+      "audio": "audio/word_ran.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-a)"
+      ],
+      "group": "word",
+      "pattern": "cvc-a",
+      "caption": false
+    },
+    {
+      "key": "word.gap",
+      "text": "gap",
+      "tts_text": "gap.",
+      "audio": "audio/word_gap.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-a)"
+      ],
+      "group": "word",
+      "pattern": "cvc-a",
+      "caption": false
+    },
+    {
+      "key": "word.pig",
+      "text": "pig",
+      "tts_text": "pig.",
+      "audio": "audio/word_pig.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-i)"
+      ],
+      "group": "word",
+      "pattern": "cvc-i",
+      "caption": false
+    },
+    {
+      "key": "word.sit",
+      "text": "sit",
+      "tts_text": "sit.",
+      "audio": "audio/word_sit.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-i)"
+      ],
+      "group": "word",
+      "pattern": "cvc-i",
+      "caption": false
+    },
+    {
+      "key": "word.big",
+      "text": "big",
+      "tts_text": "big.",
+      "audio": "audio/word_big.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-i)"
+      ],
+      "group": "word",
+      "pattern": "cvc-i",
+      "caption": false
+    },
+    {
+      "key": "word.lip",
+      "text": "lip",
+      "tts_text": "lip.",
+      "audio": "audio/word_lip.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-i)"
+      ],
+      "group": "word",
+      "pattern": "cvc-i",
+      "caption": false
+    },
+    {
+      "key": "word.dig",
+      "text": "dig",
+      "tts_text": "dig.",
+      "audio": "audio/word_dig.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-i)"
+      ],
+      "group": "word",
+      "pattern": "cvc-i",
+      "caption": false
+    },
+    {
+      "key": "word.fin",
+      "text": "fin",
+      "tts_text": "fin.",
+      "audio": "audio/word_fin.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-i)"
+      ],
+      "group": "word",
+      "pattern": "cvc-i",
+      "caption": false
+    },
+    {
+      "key": "word.hid",
+      "text": "hid",
+      "tts_text": "hid.",
+      "audio": "audio/word_hid.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-i)"
+      ],
+      "group": "word",
+      "pattern": "cvc-i",
+      "caption": false
+    },
+    {
+      "key": "word.rib",
+      "text": "rib",
+      "tts_text": "rib.",
+      "audio": "audio/word_rib.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-i)"
+      ],
+      "group": "word",
+      "pattern": "cvc-i",
+      "caption": false
+    },
+    {
+      "key": "word.tip",
+      "text": "tip",
+      "tts_text": "tip.",
+      "audio": "audio/word_tip.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-i)"
+      ],
+      "group": "word",
+      "pattern": "cvc-i",
+      "caption": false
+    },
+    {
+      "key": "word.bit",
+      "text": "bit",
+      "tts_text": "bit.",
+      "audio": "audio/word_bit.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-i)"
+      ],
+      "group": "word",
+      "pattern": "cvc-i",
+      "caption": false
+    },
+    {
+      "key": "word.pin",
+      "text": "pin",
+      "tts_text": "pin.",
+      "audio": "audio/word_pin.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-i)"
+      ],
+      "group": "word",
+      "pattern": "cvc-i",
+      "caption": false
+    },
+    {
+      "key": "word.win",
+      "text": "win",
+      "tts_text": "win.",
+      "audio": "audio/word_win.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-i)"
+      ],
+      "group": "word",
+      "pattern": "cvc-i",
+      "caption": false
+    },
+    {
+      "key": "word.wig",
+      "text": "wig",
+      "tts_text": "wig.",
+      "audio": "audio/word_wig.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-i)"
+      ],
+      "group": "word",
+      "pattern": "cvc-i",
+      "caption": false
+    },
+    {
+      "key": "word.kid",
+      "text": "kid",
+      "tts_text": "kid.",
+      "audio": "audio/word_kid.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-i)"
+      ],
+      "group": "word",
+      "pattern": "cvc-i",
+      "caption": false
+    },
+    {
+      "key": "word.kit",
+      "text": "kit",
+      "tts_text": "kit.",
+      "audio": "audio/word_kit.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-i)"
+      ],
+      "group": "word",
+      "pattern": "cvc-i",
+      "caption": false
+    },
+    {
+      "key": "word.hit",
+      "text": "hit",
+      "tts_text": "hit.",
+      "audio": "audio/word_hit.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-i)"
+      ],
+      "group": "word",
+      "pattern": "cvc-i",
+      "caption": false
+    },
+    {
+      "key": "word.fit",
+      "text": "fit",
+      "tts_text": "fit.",
+      "audio": "audio/word_fit.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-i)"
+      ],
+      "group": "word",
+      "pattern": "cvc-i",
+      "caption": false
+    },
+    {
+      "key": "word.lid",
+      "text": "lid",
+      "tts_text": "lid.",
+      "audio": "audio/word_lid.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-i)"
+      ],
+      "group": "word",
+      "pattern": "cvc-i",
+      "caption": false
+    },
+    {
+      "key": "word.zip",
+      "text": "zip",
+      "tts_text": "zip.",
+      "audio": "audio/word_zip.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-i)"
+      ],
+      "group": "word",
+      "pattern": "cvc-i",
+      "caption": false
+    },
+    {
+      "key": "word.dip",
+      "text": "dip",
+      "tts_text": "dip.",
+      "audio": "audio/word_dip.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-i)"
+      ],
+      "group": "word",
+      "pattern": "cvc-i",
+      "caption": false
+    },
+    {
+      "key": "word.hip",
+      "text": "hip",
+      "tts_text": "hip.",
+      "audio": "audio/word_hip.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-i)"
+      ],
+      "group": "word",
+      "pattern": "cvc-i",
+      "caption": false
+    },
+    {
+      "key": "word.him",
+      "text": "him",
+      "tts_text": "him.",
+      "audio": "audio/word_him.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-i)"
+      ],
+      "group": "word",
+      "pattern": "cvc-i",
+      "caption": false
+    },
+    {
+      "key": "word.rip",
+      "text": "rip",
+      "tts_text": "rip.",
+      "audio": "audio/word_rip.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-i)"
+      ],
+      "group": "word",
+      "pattern": "cvc-i",
+      "caption": false
+    },
+    {
+      "key": "word.pit",
+      "text": "pit",
+      "tts_text": "pit.",
+      "audio": "audio/word_pit.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-i)"
+      ],
+      "group": "word",
+      "pattern": "cvc-i",
+      "caption": false
+    },
+    {
+      "key": "word.tin",
+      "text": "tin",
+      "tts_text": "tin.",
+      "audio": "audio/word_tin.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-i)"
+      ],
+      "group": "word",
+      "pattern": "cvc-i",
+      "caption": false
+    },
+    {
+      "key": "word.fig",
+      "text": "fig",
+      "tts_text": "fig.",
+      "audio": "audio/word_fig.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-i)"
+      ],
+      "group": "word",
+      "pattern": "cvc-i",
+      "caption": false
+    },
+    {
+      "key": "word.bib",
+      "text": "bib",
+      "tts_text": "bib.",
+      "audio": "audio/word_bib.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-i)"
+      ],
+      "group": "word",
+      "pattern": "cvc-i",
+      "caption": false
+    },
+    {
+      "key": "word.did",
+      "text": "did",
+      "tts_text": "did.",
+      "audio": "audio/word_did.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-i)"
+      ],
+      "group": "word",
+      "pattern": "cvc-i",
+      "caption": false
+    },
+    {
+      "key": "word.sip",
+      "text": "sip",
+      "tts_text": "sip.",
+      "audio": "audio/word_sip.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-i)"
+      ],
+      "group": "word",
+      "pattern": "cvc-i",
+      "caption": false
+    },
+    {
+      "key": "word.lit",
+      "text": "lit",
+      "tts_text": "lit.",
+      "audio": "audio/word_lit.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-i)"
+      ],
+      "group": "word",
+      "pattern": "cvc-i",
+      "caption": false
+    },
+    {
+      "key": "word.dog",
+      "text": "dog",
+      "tts_text": "dog.",
+      "audio": "audio/word_dog.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-o)"
+      ],
+      "group": "word",
+      "pattern": "cvc-o",
+      "caption": false
+    },
+    {
+      "key": "word.hot",
+      "text": "hot",
+      "tts_text": "hot.",
+      "audio": "audio/word_hot.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-o)"
+      ],
+      "group": "word",
+      "pattern": "cvc-o",
+      "caption": false
+    },
+    {
+      "key": "word.pot",
+      "text": "pot",
+      "tts_text": "pot.",
+      "audio": "audio/word_pot.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-o)"
+      ],
+      "group": "word",
+      "pattern": "cvc-o",
+      "caption": false
+    },
+    {
+      "key": "word.top",
+      "text": "top",
+      "tts_text": "top.",
+      "audio": "audio/word_top.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-o)"
+      ],
+      "group": "word",
+      "pattern": "cvc-o",
+      "caption": false
+    },
+    {
+      "key": "word.mop",
+      "text": "mop",
+      "tts_text": "mop.",
+      "audio": "audio/word_mop.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-o)"
+      ],
+      "group": "word",
+      "pattern": "cvc-o",
+      "caption": false
+    },
+    {
+      "key": "word.log",
+      "text": "log",
+      "tts_text": "log.",
+      "audio": "audio/word_log.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-o)"
+      ],
+      "group": "word",
+      "pattern": "cvc-o",
+      "caption": false
+    },
+    {
+      "key": "word.hop",
+      "text": "hop",
+      "tts_text": "hop.",
+      "audio": "audio/word_hop.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-o)"
+      ],
+      "group": "word",
+      "pattern": "cvc-o",
+      "caption": false
+    },
+    {
+      "key": "word.not",
+      "text": "not",
+      "tts_text": "not.",
+      "audio": "audio/word_not.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-o)"
+      ],
+      "group": "word",
+      "pattern": "cvc-o",
+      "caption": false
+    },
+    {
+      "key": "word.lot",
+      "text": "lot",
+      "tts_text": "lot.",
+      "audio": "audio/word_lot.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-o)"
+      ],
+      "group": "word",
+      "pattern": "cvc-o",
+      "caption": false
+    },
+    {
+      "key": "word.got",
+      "text": "got",
+      "tts_text": "got.",
+      "audio": "audio/word_got.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-o)"
+      ],
+      "group": "word",
+      "pattern": "cvc-o",
+      "caption": false
+    },
+    {
+      "key": "word.dot",
+      "text": "dot",
+      "tts_text": "dot.",
+      "audio": "audio/word_dot.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-o)"
+      ],
+      "group": "word",
+      "pattern": "cvc-o",
+      "caption": false
+    },
+    {
+      "key": "word.cot",
+      "text": "cot",
+      "tts_text": "cot.",
+      "audio": "audio/word_cot.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-o)"
+      ],
+      "group": "word",
+      "pattern": "cvc-o",
+      "caption": false
+    },
+    {
+      "key": "word.fog",
+      "text": "fog",
+      "tts_text": "fog.",
+      "audio": "audio/word_fog.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-o)"
+      ],
+      "group": "word",
+      "pattern": "cvc-o",
+      "caption": false
+    },
+    {
+      "key": "word.hog",
+      "text": "hog",
+      "tts_text": "hog.",
+      "audio": "audio/word_hog.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-o)"
+      ],
+      "group": "word",
+      "pattern": "cvc-o",
+      "caption": false
+    },
+    {
+      "key": "word.jog",
+      "text": "jog",
+      "tts_text": "jog.",
+      "audio": "audio/word_jog.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-o)"
+      ],
+      "group": "word",
+      "pattern": "cvc-o",
+      "caption": false
+    },
+    {
+      "key": "word.job",
+      "text": "job",
+      "tts_text": "job.",
+      "audio": "audio/word_job.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-o)"
+      ],
+      "group": "word",
+      "pattern": "cvc-o",
+      "caption": false
+    },
+    {
+      "key": "word.pop",
+      "text": "pop",
+      "tts_text": "pop.",
+      "audio": "audio/word_pop.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-o)"
+      ],
+      "group": "word",
+      "pattern": "cvc-o",
+      "caption": false
+    },
+    {
+      "key": "word.rod",
+      "text": "rod",
+      "tts_text": "rod.",
+      "audio": "audio/word_rod.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-o)"
+      ],
+      "group": "word",
+      "pattern": "cvc-o",
+      "caption": false
+    },
+    {
+      "key": "word.nod",
+      "text": "nod",
+      "tts_text": "nod.",
+      "audio": "audio/word_nod.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-o)"
+      ],
+      "group": "word",
+      "pattern": "cvc-o",
+      "caption": false
+    },
+    {
+      "key": "word.cop",
+      "text": "cop",
+      "tts_text": "cop.",
+      "audio": "audio/word_cop.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-o)"
+      ],
+      "group": "word",
+      "pattern": "cvc-o",
+      "caption": false
+    },
+    {
+      "key": "word.mom",
+      "text": "mom",
+      "tts_text": "mom.",
+      "audio": "audio/word_mom.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-o)"
+      ],
+      "group": "word",
+      "pattern": "cvc-o",
+      "caption": false
+    },
+    {
+      "key": "word.pod",
+      "text": "pod",
+      "tts_text": "pod.",
+      "audio": "audio/word_pod.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-o)"
+      ],
+      "group": "word",
+      "pattern": "cvc-o",
+      "caption": false
+    },
+    {
+      "key": "word.rot",
+      "text": "rot",
+      "tts_text": "rot.",
+      "audio": "audio/word_rot.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-o)"
+      ],
+      "group": "word",
+      "pattern": "cvc-o",
+      "caption": false
+    },
+    {
+      "key": "word.sob",
+      "text": "sob",
+      "tts_text": "sob.",
+      "audio": "audio/word_sob.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-o)"
+      ],
+      "group": "word",
+      "pattern": "cvc-o",
+      "caption": false
+    },
+    {
+      "key": "word.cob",
+      "text": "cob",
+      "tts_text": "cob.",
+      "audio": "audio/word_cob.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-o)"
+      ],
+      "group": "word",
+      "pattern": "cvc-o",
+      "caption": false
+    },
+    {
+      "key": "word.cup",
+      "text": "cup",
+      "tts_text": "cup.",
+      "audio": "audio/word_cup.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-u)"
+      ],
+      "group": "word",
+      "pattern": "cvc-u",
+      "caption": false
+    },
+    {
+      "key": "word.bug",
+      "text": "bug",
+      "tts_text": "bug.",
+      "audio": "audio/word_bug.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-u)"
+      ],
+      "group": "word",
+      "pattern": "cvc-u",
+      "caption": false
+    },
+    {
+      "key": "word.run",
+      "text": "run",
+      "tts_text": "run.",
+      "audio": "audio/word_run.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-u)"
+      ],
+      "group": "word",
+      "pattern": "cvc-u",
+      "caption": false
+    },
+    {
+      "key": "word.mud",
+      "text": "mud",
+      "tts_text": "mud.",
+      "audio": "audio/word_mud.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-u)"
+      ],
+      "group": "word",
+      "pattern": "cvc-u",
+      "caption": false
+    },
+    {
+      "key": "word.hug",
+      "text": "hug",
+      "tts_text": "hug.",
+      "audio": "audio/word_hug.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-u)"
+      ],
+      "group": "word",
+      "pattern": "cvc-u",
+      "caption": false
+    },
+    {
+      "key": "word.nut",
+      "text": "nut",
+      "tts_text": "nut.",
+      "audio": "audio/word_nut.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-u)"
+      ],
+      "group": "word",
+      "pattern": "cvc-u",
+      "caption": false
+    },
+    {
+      "key": "word.rug",
+      "text": "rug",
+      "tts_text": "rug.",
+      "audio": "audio/word_rug.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-u)"
+      ],
+      "group": "word",
+      "pattern": "cvc-u",
+      "caption": false
+    },
+    {
+      "key": "word.cut",
+      "text": "cut",
+      "tts_text": "cut.",
+      "audio": "audio/word_cut.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-u)"
+      ],
+      "group": "word",
+      "pattern": "cvc-u",
+      "caption": false
+    },
+    {
+      "key": "word.fun",
+      "text": "fun",
+      "tts_text": "fun.",
+      "audio": "audio/word_fun.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-u)"
+      ],
+      "group": "word",
+      "pattern": "cvc-u",
+      "caption": false
+    },
+    {
+      "key": "word.hum",
+      "text": "hum",
+      "tts_text": "hum.",
+      "audio": "audio/word_hum.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-u)"
+      ],
+      "group": "word",
+      "pattern": "cvc-u",
+      "caption": false
+    },
+    {
+      "key": "word.bus",
+      "text": "bus",
+      "tts_text": "bus.",
+      "audio": "audio/word_bus.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-u)"
+      ],
+      "group": "word",
+      "pattern": "cvc-u",
+      "caption": false
+    },
+    {
+      "key": "word.bun",
+      "text": "bun",
+      "tts_text": "bun.",
+      "audio": "audio/word_bun.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-u)"
+      ],
+      "group": "word",
+      "pattern": "cvc-u",
+      "caption": false
+    },
+    {
+      "key": "word.sun",
+      "text": "sun",
+      "tts_text": "sun.",
+      "audio": "audio/word_sun.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-u)"
+      ],
+      "group": "word",
+      "pattern": "cvc-u",
+      "caption": false
+    },
+    {
+      "key": "word.gum",
+      "text": "gum",
+      "tts_text": "gum.",
+      "audio": "audio/word_gum.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-u)"
+      ],
+      "group": "word",
+      "pattern": "cvc-u",
+      "caption": false
+    },
+    {
+      "key": "word.hut",
+      "text": "hut",
+      "tts_text": "hut.",
+      "audio": "audio/word_hut.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-u)"
+      ],
+      "group": "word",
+      "pattern": "cvc-u",
+      "caption": false
+    },
+    {
+      "key": "word.jug",
+      "text": "jug",
+      "tts_text": "jug.",
+      "audio": "audio/word_jug.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-u)"
+      ],
+      "group": "word",
+      "pattern": "cvc-u",
+      "caption": false
+    },
+    {
+      "key": "word.mug",
+      "text": "mug",
+      "tts_text": "mug.",
+      "audio": "audio/word_mug.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-u)"
+      ],
+      "group": "word",
+      "pattern": "cvc-u",
+      "caption": false
+    },
+    {
+      "key": "word.pup",
+      "text": "pup",
+      "tts_text": "pup.",
+      "audio": "audio/word_pup.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-u)"
+      ],
+      "group": "word",
+      "pattern": "cvc-u",
+      "caption": false
+    },
+    {
+      "key": "word.rub",
+      "text": "rub",
+      "tts_text": "rub.",
+      "audio": "audio/word_rub.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-u)"
+      ],
+      "group": "word",
+      "pattern": "cvc-u",
+      "caption": false
+    },
+    {
+      "key": "word.tub",
+      "text": "tub",
+      "tts_text": "tub.",
+      "audio": "audio/word_tub.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-u)"
+      ],
+      "group": "word",
+      "pattern": "cvc-u",
+      "caption": false
+    },
+    {
+      "key": "word.tug",
+      "text": "tug",
+      "tts_text": "tug.",
+      "audio": "audio/word_tug.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-u)"
+      ],
+      "group": "word",
+      "pattern": "cvc-u",
+      "caption": false
+    },
+    {
+      "key": "word.cub",
+      "text": "cub",
+      "tts_text": "cub.",
+      "audio": "audio/word_cub.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-u)"
+      ],
+      "group": "word",
+      "pattern": "cvc-u",
+      "caption": false
+    },
+    {
+      "key": "word.dug",
+      "text": "dug",
+      "tts_text": "dug.",
+      "audio": "audio/word_dug.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-u)"
+      ],
+      "group": "word",
+      "pattern": "cvc-u",
+      "caption": false
+    },
+    {
+      "key": "word.but",
+      "text": "but",
+      "tts_text": "but.",
+      "audio": "audio/word_but.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-u)"
+      ],
+      "group": "word",
+      "pattern": "cvc-u",
+      "caption": false
+    },
+    {
+      "key": "word.sub",
+      "text": "sub",
+      "tts_text": "sub.",
+      "audio": "audio/word_sub.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-u)"
+      ],
+      "group": "word",
+      "pattern": "cvc-u",
+      "caption": false
+    },
+    {
+      "key": "word.sum",
+      "text": "sum",
+      "tts_text": "sum.",
+      "audio": "audio/word_sum.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-u)"
+      ],
+      "group": "word",
+      "pattern": "cvc-u",
+      "caption": false
+    },
+    {
+      "key": "word.bud",
+      "text": "bud",
+      "tts_text": "bud.",
+      "audio": "audio/word_bud.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-u)"
+      ],
+      "group": "word",
+      "pattern": "cvc-u",
+      "caption": false
+    },
+    {
+      "key": "word.bed",
+      "text": "bed",
+      "tts_text": "bed.",
+      "audio": "audio/word_bed.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-e)"
+      ],
+      "group": "word",
+      "pattern": "cvc-e",
+      "caption": false
+    },
+    {
+      "key": "word.red",
+      "text": "red",
+      "tts_text": "red.",
+      "audio": "audio/word_red.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-e)"
+      ],
+      "group": "word",
+      "pattern": "cvc-e",
+      "caption": false
+    },
+    {
+      "key": "word.ten",
+      "text": "ten",
+      "tts_text": "ten.",
+      "audio": "audio/word_ten.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-e)"
+      ],
+      "group": "word",
+      "pattern": "cvc-e",
+      "caption": false
+    },
+    {
+      "key": "word.leg",
+      "text": "leg",
+      "tts_text": "leg.",
+      "audio": "audio/word_leg.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-e)"
+      ],
+      "group": "word",
+      "pattern": "cvc-e",
+      "caption": false
+    },
+    {
+      "key": "word.net",
+      "text": "net",
+      "tts_text": "net.",
+      "audio": "audio/word_net.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-e)"
+      ],
+      "group": "word",
+      "pattern": "cvc-e",
+      "caption": false
+    },
+    {
+      "key": "word.pet",
+      "text": "pet",
+      "tts_text": "pet.",
+      "audio": "audio/word_pet.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-e)"
+      ],
+      "group": "word",
+      "pattern": "cvc-e",
+      "caption": false
+    },
+    {
+      "key": "word.beg",
+      "text": "beg",
+      "tts_text": "beg.",
+      "audio": "audio/word_beg.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-e)"
+      ],
+      "group": "word",
+      "pattern": "cvc-e",
+      "caption": false
+    },
+    {
+      "key": "word.set",
+      "text": "set",
+      "tts_text": "set.",
+      "audio": "audio/word_set.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-e)"
+      ],
+      "group": "word",
+      "pattern": "cvc-e",
+      "caption": false
+    },
+    {
+      "key": "word.men",
+      "text": "men",
+      "tts_text": "men.",
+      "audio": "audio/word_men.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-e)"
+      ],
+      "group": "word",
+      "pattern": "cvc-e",
+      "caption": false
+    },
+    {
+      "key": "word.pen",
+      "text": "pen",
+      "tts_text": "pen.",
+      "audio": "audio/word_pen.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-e)"
+      ],
+      "group": "word",
+      "pattern": "cvc-e",
+      "caption": false
+    },
+    {
+      "key": "word.hen",
+      "text": "hen",
+      "tts_text": "hen.",
+      "audio": "audio/word_hen.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-e)"
+      ],
+      "group": "word",
+      "pattern": "cvc-e",
+      "caption": false
+    },
+    {
+      "key": "word.jet",
+      "text": "jet",
+      "tts_text": "jet.",
+      "audio": "audio/word_jet.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-e)"
+      ],
+      "group": "word",
+      "pattern": "cvc-e",
+      "caption": false
+    },
+    {
+      "key": "word.wet",
+      "text": "wet",
+      "tts_text": "wet.",
+      "audio": "audio/word_wet.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-e)"
+      ],
+      "group": "word",
+      "pattern": "cvc-e",
+      "caption": false
+    },
+    {
+      "key": "word.vet",
+      "text": "vet",
+      "tts_text": "vet.",
+      "audio": "audio/word_vet.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-e)"
+      ],
+      "group": "word",
+      "pattern": "cvc-e",
+      "caption": false
+    },
+    {
+      "key": "word.get",
+      "text": "get",
+      "tts_text": "get.",
+      "audio": "audio/word_get.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-e)"
+      ],
+      "group": "word",
+      "pattern": "cvc-e",
+      "caption": false
+    },
+    {
+      "key": "word.let",
+      "text": "let",
+      "tts_text": "let.",
+      "audio": "audio/word_let.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-e)"
+      ],
+      "group": "word",
+      "pattern": "cvc-e",
+      "caption": false
+    },
+    {
+      "key": "word.met",
+      "text": "met",
+      "tts_text": "met.",
+      "audio": "audio/word_met.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-e)"
+      ],
+      "group": "word",
+      "pattern": "cvc-e",
+      "caption": false
+    },
+    {
+      "key": "word.web",
+      "text": "web",
+      "tts_text": "web.",
+      "audio": "audio/word_web.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-e)"
+      ],
+      "group": "word",
+      "pattern": "cvc-e",
+      "caption": false
+    },
+    {
+      "key": "word.yes",
+      "text": "yes",
+      "tts_text": "yes.",
+      "audio": "audio/word_yes.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-e)"
+      ],
+      "group": "word",
+      "pattern": "cvc-e",
+      "caption": false
+    },
+    {
+      "key": "word.yet",
+      "text": "yet",
+      "tts_text": "yet.",
+      "audio": "audio/word_yet.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-e)"
+      ],
+      "group": "word",
+      "pattern": "cvc-e",
+      "caption": false
+    },
+    {
+      "key": "word.den",
+      "text": "den",
+      "tts_text": "den.",
+      "audio": "audio/word_den.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-e)"
+      ],
+      "group": "word",
+      "pattern": "cvc-e",
+      "caption": false
+    },
+    {
+      "key": "word.peg",
+      "text": "peg",
+      "tts_text": "peg.",
+      "audio": "audio/word_peg.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-e)"
+      ],
+      "group": "word",
+      "pattern": "cvc-e",
+      "caption": false
+    },
+    {
+      "key": "word.fed",
+      "text": "fed",
+      "tts_text": "fed.",
+      "audio": "audio/word_fed.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-e)"
+      ],
+      "group": "word",
+      "pattern": "cvc-e",
+      "caption": false
+    },
+    {
+      "key": "word.led",
+      "text": "led",
+      "tts_text": "led.",
+      "audio": "audio/word_led.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-e)"
+      ],
+      "group": "word",
+      "pattern": "cvc-e",
+      "caption": false
+    },
+    {
+      "key": "word.bet",
+      "text": "bet",
+      "tts_text": "bet.",
+      "audio": "audio/word_bet.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "dictated word, prompt and replay (cvc-e)"
+      ],
+      "group": "word",
+      "pattern": "cvc-e",
+      "caption": false
+    }
+  ]
+}
