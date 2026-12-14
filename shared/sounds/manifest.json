@@ -1,0 +1,217 @@
+{
+ "schema": "sound-bank/v0",
+ "version": "0.1.0",
+ "note": "Otto's own recordings (approved by ear 2026-11-15), quick form, level-matched to the Kokoro narration (active-speech RMS of the Kokoro reference, peaks kept below -1 dBFS; per-clip gains in levels.json). Use rule: Otto's voice is the stimulus, Kokoro is the echo. Subset needed by hear-build-words; the full bank comes with the Sound assets module.",
+ "letter_default": {
+  "a": "ph.a",
+  "b": "ph.b",
+  "c": "ph.k",
+  "d": "ph.d",
+  "e": "ph.e",
+  "f": "ph.f",
+  "g": "ph.g",
+  "h": "ph.h",
+  "i": "ph.i",
+  "j": "ph.j",
+  "k": "ph.k",
+  "l": "ph.l",
+  "m": "ph.m",
+  "n": "ph.n",
+  "o": "ph.o",
+  "p": "ph.p",
+  "r": "ph.r",
+  "s": "ph.s",
+  "t": "ph.t",
+  "u": "ph.u",
+  "v": "ph.v",
+  "w": "ph.w",
+  "y": "ph.y",
+  "z": "ph.z"
+ },
+ "sounds": {
+  "ph.a": {
+   "ipa": "/æ/",
+   "form": "quick",
+   "voice": "otto",
+   "audio": "otto/ph_a.mp3",
+   "source_clip": "sound-bank/otto-recordings/approved/ph_a.mp3",
+   "example": "apple"
+  },
+  "ph.e": {
+   "ipa": "/ɛ/",
+   "form": "quick",
+   "voice": "otto",
+   "audio": "otto/ph_e.mp3",
+   "source_clip": "sound-bank/otto-recordings/approved/ph_e.mp3",
+   "example": "echo"
+  },
+  "ph.i": {
+   "ipa": "/ɪ/",
+   "form": "quick",
+   "voice": "otto",
+   "audio": "otto/ph_i.mp3",
+   "source_clip": "sound-bank/otto-recordings/approved/ph_i.mp3",
+   "example": "itch"
+  },
+  "ph.o": {
+   "ipa": "/ɑ/",
+   "form": "quick",
+   "voice": "otto",
+   "audio": "otto/ph_o.mp3",
+   "source_clip": "sound-bank/otto-recordings/approved/ph_o.mp3",
+   "example": "octopus"
+  },
+  "ph.u": {
+   "ipa": "/ʌ/",
+   "form": "quick",
+   "voice": "otto",
+   "audio": "otto/ph_u.mp3",
+   "source_clip": "sound-bank/otto-recordings/approved/ph_u.mp3",
+   "example": "up"
+  },
+  "ph.b": {
+   "ipa": "/b/",
+   "form": "quick",
+   "voice": "otto",
+   "audio": "otto/ph_b.mp3",
+   "source_clip": "sound-bank/otto-recordings/approved/ph_b.mp3",
+   "example": ""
+  },
+  "ph.d": {
+   "ipa": "/d/",
+   "form": "quick",
+   "voice": "otto",
+   "audio": "otto/ph_d.mp3",
+   "source_clip": "sound-bank/otto-recordings/approved/ph_d.mp3",
+   "example": ""
+  },
+  "ph.f": {
+   "ipa": "/f/",
+   "form": "quick",
+   "voice": "otto",
+   "audio": "otto/ph_f.mp3",
+   "source_clip": "sound-bank/otto-recordings/approved/ph_f.mp3",
+   "example": ""
+  },
+  "ph.g": {
+   "ipa": "/g/",
+   "form": "quick",
+   "voice": "otto",
+   "audio": "otto/ph_g.mp3",
+   "source_clip": "sound-bank/otto-recordings/approved/ph_g.mp3",
+   "example": ""
+  },
+  "ph.h": {
+   "ipa": "/h/",
+   "form": "quick",
+   "voice": "otto",
+   "audio": "otto/ph_h.mp3",
+   "source_clip": "sound-bank/otto-recordings/approved/ph_h.mp3",
+   "example": ""
+  },
+  "ph.j": {
+   "ipa": "/dʒ/",
+   "form": "quick",
+   "voice": "otto",
+   "audio": "otto/ph_j.mp3",
+   "source_clip": "sound-bank/otto-recordings/approved/ph_j.mp3",
+   "example": ""
+  },
+  "ph.k": {
+   "ipa": "/k/",
+   "form": "quick",
+   "voice": "otto",
+   "audio": "otto/ph_k.mp3",
+   "source_clip": "sound-bank/otto-recordings/approved/ph_k.mp3",
+   "example": "cat"
+  },
+  "ph.l": {
+   "ipa": "/l/",
+   "form": "quick",
+   "voice": "otto",
+   "audio": "otto/ph_l.mp3",
+   "source_clip": "sound-bank/otto-recordings/approved/ph_l.mp3",
+   "example": ""
+  },
+  "ph.m": {
+   "ipa": "/m/",
+   "form": "quick",
+   "voice": "otto",
+   "audio": "otto/ph_m.mp3",
+   "source_clip": "sound-bank/otto-recordings/approved/ph_m.mp3",
+   "example": ""
+  },
+  "ph.n": {
+   "ipa": "/n/",
+   "form": "quick",
+   "voice": "otto",
+   "audio": "otto/ph_n.mp3",
+   "source_clip": "sound-bank/otto-recordings/approved/ph_n.mp3",
+   "example": ""
+  },
+  "ph.p": {
+   "ipa": "/p/",
+   "form": "quick",
+   "voice": "otto",
+   "audio": "otto/ph_p.mp3",
+   "source_clip": "sound-bank/otto-recordings/approved/ph_p.mp3",
+   "example": ""
+  },
+  "ph.r": {
+   "ipa": "/ɹ/",
+   "form": "quick",
+   "voice": "otto",
+   "audio": "otto/ph_r.mp3",
+   "source_clip": "sound-bank/otto-recordings/approved/ph_r.mp3",
+   "example": ""
+  },
+  "ph.s": {
+   "ipa": "/s/",
+   "form": "quick",
+   "voice": "otto",
+   "audio": "otto/ph_s.mp3",
+   "source_clip": "sound-bank/otto-recordings/approved/ph_s.mp3",
+   "example": ""
+  },
+  "ph.t": {
+   "ipa": "/t/",
+   "form": "quick",
+   "voice": "otto",
+   "audio": "otto/ph_t.mp3",
+   "source_clip": "sound-bank/otto-recordings/approved/ph_t.mp3",
+   "example": ""
+  },
+  "ph.v": {
+   "ipa": "/v/",
+   "form": "quick",
+   "voice": "otto",
+   "audio": "otto/ph_v.mp3",
+   "source_clip": "sound-bank/otto-recordings/approved/ph_v.mp3",
+   "example": ""
+  },
+  "ph.w": {
+   "ipa": "/w/",
+   "form": "quick",
+   "voice": "otto",
+   "audio": "otto/ph_w.mp3",
+   "source_clip": "sound-bank/otto-recordings/approved/ph_w.mp3",
+   "example": ""
+  },
+  "ph.y": {
+   "ipa": "/j/",
+   "form": "quick",
+   "voice": "otto",
+   "audio": "otto/ph_y.mp3",
+   "source_clip": "sound-bank/otto-recordings/approved/ph_y.mp3",
+   "example": ""
+  },
+  "ph.z": {
+   "ipa": "/z/",
+   "form": "quick",
+   "voice": "otto",
+   "audio": "otto/ph_z.mp3",
+   "source_clip": "sound-bank/otto-recordings/approved/ph_z.mp3",
+   "example": ""
+  }
+ }
+}

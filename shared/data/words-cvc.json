@@ -1,0 +1,2037 @@
+{
+ "schema": "word-bank/v0",
+ "version": "0.2.0",
+ "status": "approved by Otto 2026-11-22 (56 DEC-09 words + 87 additions)",
+ "dialect": "General American",
+ "rules": "VC/CVC, single-letter graphemes from Grapheme:Phoneme Groups 1-2 only; no q/qu, no x, no doubled final consonants; common words only.",
+ "patterns": {
+  "vc": {
+   "label": "VC, short vowels",
+   "grade": "Late K",
+   "words": [
+    "at",
+    "an",
+    "in",
+    "it",
+    "on",
+    "us"
+   ]
+  },
+  "cvc-a": {
+   "label": "CVC, short a",
+   "grade": "Late K",
+   "words": [
+    "cat",
+    "map",
+    "bag",
+    "rat",
+    "tap",
+    "fan",
+    "bat",
+    "pan",
+    "ham",
+    "hat",
+    "cap",
+    "can",
+    "man",
+    "mat",
+    "sad",
+    "dad",
+    "bad",
+    "had",
+    "mad",
+    "nap",
+    "lap",
+    "sat",
+    "pat",
+    "van",
+    "jam",
+    "tag",
+    "wag",
+    "rag",
+    "ran",
+    "gap"
+   ]
+  },
+  "cvc-i": {
+   "label": "CVC, short i",
+   "grade": "Late K",
+   "words": [
+    "pig",
+    "sit",
+    "big",
+    "lip",
+    "dig",
+    "fin",
+    "hid",
+    "rib",
+    "tip",
+    "bit",
+    "pin",
+    "win",
+    "wig",
+    "kid",
+    "kit",
+    "hit",
+    "fit",
+    "lid",
+    "zip",
+    "dip",
+    "hip",
+    "him",
+    "rip",
+    "pit",
+    "tin",
+    "fig",
+    "bib",
+    "did",
+    "sip",
+    "lit"
+   ]
+  },
+  "cvc-o": {
+   "label": "CVC, short o",
+   "grade": "Late K",
+   "words": [
+    "dog",
+    "hot",
+    "pot",
+    "top",
+    "mop",
+    "log",
+    "hop",
+    "not",
+    "lot",
+    "got",
+    "dot",
+    "cot",
+    "fog",
+    "hog",
+    "jog",
+    "job",
+    "pop",
+    "rod",
+    "nod",
+    "cop",
+    "mom",
+    "pod",
+    "rot",
+    "sob",
+    "cob"
+   ]
+  },
+  "cvc-u": {
+   "label": "CVC, short u",
+   "grade": "Late K",
+   "words": [
+    "cup",
+    "bug",
+    "run",
+    "mud",
+    "hug",
+    "nut",
+    "rug",
+    "cut",
+    "fun",
+    "hum",
+    "bus",
+    "bun",
+    "sun",
+    "gum",
+    "hut",
+    "jug",
+    "mug",
+    "pup",
+    "rub",
+    "tub",
+    "tug",
+    "cub",
+    "dug",
+    "but",
+    "sub",
+    "sum",
+    "bud"
+   ]
+  },
+  "cvc-e": {
+   "label": "CVC, short e",
+   "grade": "Late K – Grade 1",
+   "words": [
+    "bed",
+    "red",
+    "ten",
+    "leg",
+    "net",
+    "pet",
+    "beg",
+    "set",
+    "men",
+    "pen",
+    "hen",
+    "jet",
+    "wet",
+    "vet",
+    "get",
+    "let",
+    "met",
+    "web",
+    "yes",
+    "yet",
+    "den",
+    "peg",
+    "fed",
+    "led",
+    "bet"
+   ]
+  }
+ },
+ "words": {
+  "at": {
+   "id": "wd.at",
+   "graphemes": [
+    "a",
+    "t"
+   ],
+   "sounds": [
+    "ph.a",
+    "ph.t"
+   ]
+  },
+  "an": {
+   "id": "wd.an",
+   "graphemes": [
+    "a",
+    "n"
+   ],
+   "sounds": [
+    "ph.a",
+    "ph.n"
+   ]
+  },
+  "in": {
+   "id": "wd.in",
+   "graphemes": [
+    "i",
+    "n"
+   ],
+   "sounds": [
+    "ph.i",
+    "ph.n"
+   ]
+  },
+  "it": {
+   "id": "wd.it",
+   "graphemes": [
+    "i",
+    "t"
+   ],
+   "sounds": [
+    "ph.i",
+    "ph.t"
+   ]
+  },
+  "on": {
+   "id": "wd.on",
+   "graphemes": [
+    "o",
+    "n"
+   ],
+   "sounds": [
+    "ph.o",
+    "ph.n"
+   ]
+  },
+  "us": {
+   "id": "wd.us",
+   "graphemes": [
+    "u",
+    "s"
+   ],
+   "sounds": [
+    "ph.u",
+    "ph.s"
+   ]
+  },
+  "cat": {
+   "id": "wd.cat",
+   "graphemes": [
+    "c",
+    "a",
+    "t"
+   ],
+   "sounds": [
+    "ph.k",
+    "ph.a",
+    "ph.t"
+   ]
+  },
+  "map": {
+   "id": "wd.map",
+   "graphemes": [
+    "m",
+    "a",
+    "p"
+   ],
+   "sounds": [
+    "ph.m",
+    "ph.a",
+    "ph.p"
+   ]
+  },
+  "bag": {
+   "id": "wd.bag",
+   "graphemes": [
+    "b",
+    "a",
+    "g"
+   ],
+   "sounds": [
+    "ph.b",
+    "ph.a",
+    "ph.g"
+   ]
+  },
+  "rat": {
+   "id": "wd.rat",
+   "graphemes": [
+    "r",
+    "a",
+    "t"
+   ],
+   "sounds": [
+    "ph.r",
+    "ph.a",
+    "ph.t"
+   ]
+  },
+  "tap": {
+   "id": "wd.tap",
+   "graphemes": [
+    "t",
+    "a",
+    "p"
+   ],
+   "sounds": [
+    "ph.t",
+    "ph.a",
+    "ph.p"
+   ]
+  },
+  "fan": {
+   "id": "wd.fan",
+   "graphemes": [
+    "f",
+    "a",
+    "n"
+   ],
+   "sounds": [
+    "ph.f",
+    "ph.a",
+    "ph.n"
+   ]
+  },
+  "bat": {
+   "id": "wd.bat",
+   "graphemes": [
+    "b",
+    "a",
+    "t"
+   ],
+   "sounds": [
+    "ph.b",
+    "ph.a",
+    "ph.t"
+   ]
+  },
+  "pan": {
+   "id": "wd.pan",
+   "graphemes": [
+    "p",
+    "a",
+    "n"
+   ],
+   "sounds": [
+    "ph.p",
+    "ph.a",
+    "ph.n"
+   ]
+  },
+  "ham": {
+   "id": "wd.ham",
+   "graphemes": [
+    "h",
+    "a",
+    "m"
+   ],
+   "sounds": [
+    "ph.h",
+    "ph.a",
+    "ph.m"
+   ]
+  },
+  "hat": {
+   "id": "wd.hat",
+   "graphemes": [
+    "h",
+    "a",
+    "t"
+   ],
+   "sounds": [
+    "ph.h",
+    "ph.a",
+    "ph.t"
+   ]
+  },
+  "cap": {
+   "id": "wd.cap",
+   "graphemes": [
+    "c",
+    "a",
+    "p"
+   ],
+   "sounds": [
+    "ph.k",
+    "ph.a",
+    "ph.p"
+   ]
+  },
+  "can": {
+   "id": "wd.can",
+   "graphemes": [
+    "c",
+    "a",
+    "n"
+   ],
+   "sounds": [
+    "ph.k",
+    "ph.a",
+    "ph.n"
+   ]
+  },
+  "man": {
+   "id": "wd.man",
+   "graphemes": [
+    "m",
+    "a",
+    "n"
+   ],
+   "sounds": [
+    "ph.m",
+    "ph.a",
+    "ph.n"
+   ]
+  },
+  "mat": {
+   "id": "wd.mat",
+   "graphemes": [
+    "m",
+    "a",
+    "t"
+   ],
+   "sounds": [
+    "ph.m",
+    "ph.a",
+    "ph.t"
+   ]
+  },
+  "sad": {
+   "id": "wd.sad",
+   "graphemes": [
+    "s",
+    "a",
+    "d"
+   ],
+   "sounds": [
+    "ph.s",
+    "ph.a",
+    "ph.d"
+   ]
+  },
+  "dad": {
+   "id": "wd.dad",
+   "graphemes": [
+    "d",
+    "a",
+    "d"
+   ],
+   "sounds": [
+    "ph.d",
+    "ph.a",
+    "ph.d"
+   ]
+  },
+  "bad": {
+   "id": "wd.bad",
+   "graphemes": [
+    "b",
+    "a",
+    "d"
+   ],
+   "sounds": [
+    "ph.b",
+    "ph.a",
+    "ph.d"
+   ]
+  },
+  "had": {
+   "id": "wd.had",
+   "graphemes": [
+    "h",
+    "a",
+    "d"
+   ],
+   "sounds": [
+    "ph.h",
+    "ph.a",
+    "ph.d"
+   ]
+  },
+  "mad": {
+   "id": "wd.mad",
+   "graphemes": [
+    "m",
+    "a",
+    "d"
+   ],
+   "sounds": [
+    "ph.m",
+    "ph.a",
+    "ph.d"
+   ]
+  },
+  "nap": {
+   "id": "wd.nap",
+   "graphemes": [
+    "n",
+    "a",
+    "p"
+   ],
+   "sounds": [
+    "ph.n",
+    "ph.a",
+    "ph.p"
+   ]
+  },
+  "lap": {
+   "id": "wd.lap",
+   "graphemes": [
+    "l",
+    "a",
+    "p"
+   ],
+   "sounds": [
+    "ph.l",
+    "ph.a",
+    "ph.p"
+   ]
+  },
+  "sat": {
+   "id": "wd.sat",
+   "graphemes": [
+    "s",
+    "a",
+    "t"
+   ],
+   "sounds": [
+    "ph.s",
+    "ph.a",
+    "ph.t"
+   ]
+  },
+  "pat": {
+   "id": "wd.pat",
+   "graphemes": [
+    "p",
+    "a",
+    "t"
+   ],
+   "sounds": [
+    "ph.p",
+    "ph.a",
+    "ph.t"
+   ]
+  },
+  "van": {
+   "id": "wd.van",
+   "graphemes": [
+    "v",
+    "a",
+    "n"
+   ],
+   "sounds": [
+    "ph.v",
+    "ph.a",
+    "ph.n"
+   ]
+  },
+  "jam": {
+   "id": "wd.jam",
+   "graphemes": [
+    "j",
+    "a",
+    "m"
+   ],
+   "sounds": [
+    "ph.j",
+    "ph.a",
+    "ph.m"
+   ]
+  },
+  "tag": {
+   "id": "wd.tag",
+   "graphemes": [
+    "t",
+    "a",
+    "g"
+   ],
+   "sounds": [
+    "ph.t",
+    "ph.a",
+    "ph.g"
+   ]
+  },
+  "wag": {
+   "id": "wd.wag",
+   "graphemes": [
+    "w",
+    "a",
+    "g"
+   ],
+   "sounds": [
+    "ph.w",
+    "ph.a",
+    "ph.g"
+   ]
+  },
+  "rag": {
+   "id": "wd.rag",
+   "graphemes": [
+    "r",
+    "a",
+    "g"
+   ],
+   "sounds": [
+    "ph.r",
+    "ph.a",
+    "ph.g"
+   ]
+  },
+  "ran": {
+   "id": "wd.ran",
+   "graphemes": [
+    "r",
+    "a",
+    "n"
+   ],
+   "sounds": [
+    "ph.r",
+    "ph.a",
+    "ph.n"
+   ]
+  },
+  "gap": {
+   "id": "wd.gap",
+   "graphemes": [
+    "g",
+    "a",
+    "p"
+   ],
+   "sounds": [
+    "ph.g",
+    "ph.a",
+    "ph.p"
+   ]
+  },
+  "pig": {
+   "id": "wd.pig",
+   "graphemes": [
+    "p",
+    "i",
+    "g"
+   ],
+   "sounds": [
+    "ph.p",
+    "ph.i",
+    "ph.g"
+   ]
+  },
+  "sit": {
+   "id": "wd.sit",
+   "graphemes": [
+    "s",
+    "i",
+    "t"
+   ],
+   "sounds": [
+    "ph.s",
+    "ph.i",
+    "ph.t"
+   ]
+  },
+  "big": {
+   "id": "wd.big",
+   "graphemes": [
+    "b",
+    "i",
+    "g"
+   ],
+   "sounds": [
+    "ph.b",
+    "ph.i",
+    "ph.g"
+   ]
+  },
+  "lip": {
+   "id": "wd.lip",
+   "graphemes": [
+    "l",
+    "i",
+    "p"
+   ],
+   "sounds": [
+    "ph.l",
+    "ph.i",
+    "ph.p"
+   ]
+  },
+  "dig": {
+   "id": "wd.dig",
+   "graphemes": [
+    "d",
+    "i",
+    "g"
+   ],
+   "sounds": [
+    "ph.d",
+    "ph.i",
+    "ph.g"
+   ]
+  },
+  "fin": {
+   "id": "wd.fin",
+   "graphemes": [
+    "f",
+    "i",
+    "n"
+   ],
+   "sounds": [
+    "ph.f",
+    "ph.i",
+    "ph.n"
+   ]
+  },
+  "hid": {
+   "id": "wd.hid",
+   "graphemes": [
+    "h",
+    "i",
+    "d"
+   ],
+   "sounds": [
+    "ph.h",
+    "ph.i",
+    "ph.d"
+   ]
+  },
+  "rib": {
+   "id": "wd.rib",
+   "graphemes": [
+    "r",
+    "i",
+    "b"
+   ],
+   "sounds": [
+    "ph.r",
+    "ph.i",
+    "ph.b"
+   ]
+  },
+  "tip": {
+   "id": "wd.tip",
+   "graphemes": [
+    "t",
+    "i",
+    "p"
+   ],
+   "sounds": [
+    "ph.t",
+    "ph.i",
+    "ph.p"
+   ]
+  },
+  "bit": {
+   "id": "wd.bit",
+   "graphemes": [
+    "b",
+    "i",
+    "t"
+   ],
+   "sounds": [
+    "ph.b",
+    "ph.i",
+    "ph.t"
+   ]
+  },
+  "pin": {
+   "id": "wd.pin",
+   "graphemes": [
+    "p",
+    "i",
+    "n"
+   ],
+   "sounds": [
+    "ph.p",
+    "ph.i",
+    "ph.n"
+   ]
+  },
+  "win": {
+   "id": "wd.win",
+   "graphemes": [
+    "w",
+    "i",
+    "n"
+   ],
+   "sounds": [
+    "ph.w",
+    "ph.i",
+    "ph.n"
+   ]
+  },
+  "wig": {
+   "id": "wd.wig",
+   "graphemes": [
+    "w",
+    "i",
+    "g"
+   ],
+   "sounds": [
+    "ph.w",
+    "ph.i",
+    "ph.g"
+   ]
+  },
+  "kid": {
+   "id": "wd.kid",
+   "graphemes": [
+    "k",
+    "i",
+    "d"
+   ],
+   "sounds": [
+    "ph.k",
+    "ph.i",
+    "ph.d"
+   ]
+  },
+  "kit": {
+   "id": "wd.kit",
+   "graphemes": [
+    "k",
+    "i",
+    "t"
+   ],
+   "sounds": [
+    "ph.k",
+    "ph.i",
+    "ph.t"
+   ]
+  },
+  "hit": {
+   "id": "wd.hit",
+   "graphemes": [
+    "h",
+    "i",
+    "t"
+   ],
+   "sounds": [
+    "ph.h",
+    "ph.i",
+    "ph.t"
+   ]
+  },
+  "fit": {
+   "id": "wd.fit",
+   "graphemes": [
+    "f",
+    "i",
+    "t"
+   ],
+   "sounds": [
+    "ph.f",
+    "ph.i",
+    "ph.t"
+   ]
+  },
+  "lid": {
+   "id": "wd.lid",
+   "graphemes": [
+    "l",
+    "i",
+    "d"
+   ],
+   "sounds": [
+    "ph.l",
+    "ph.i",
+    "ph.d"
+   ]
+  },
+  "zip": {
+   "id": "wd.zip",
+   "graphemes": [
+    "z",
+    "i",
+    "p"
+   ],
+   "sounds": [
+    "ph.z",
+    "ph.i",
+    "ph.p"
+   ]
+  },
+  "dip": {
+   "id": "wd.dip",
+   "graphemes": [
+    "d",
+    "i",
+    "p"
+   ],
+   "sounds": [
+    "ph.d",
+    "ph.i",
+    "ph.p"
+   ]
+  },
+  "hip": {
+   "id": "wd.hip",
+   "graphemes": [
+    "h",
+    "i",
+    "p"
+   ],
+   "sounds": [
+    "ph.h",
+    "ph.i",
+    "ph.p"
+   ]
+  },
+  "him": {
+   "id": "wd.him",
+   "graphemes": [
+    "h",
+    "i",
+    "m"
+   ],
+   "sounds": [
+    "ph.h",
+    "ph.i",
+    "ph.m"
+   ]
+  },
+  "rip": {
+   "id": "wd.rip",
+   "graphemes": [
+    "r",
+    "i",
+    "p"
+   ],
+   "sounds": [
+    "ph.r",
+    "ph.i",
+    "ph.p"
+   ]
+  },
+  "pit": {
+   "id": "wd.pit",
+   "graphemes": [
+    "p",
+    "i",
+    "t"
+   ],
+   "sounds": [
+    "ph.p",
+    "ph.i",
+    "ph.t"
+   ]
+  },
+  "tin": {
+   "id": "wd.tin",
+   "graphemes": [
+    "t",
+    "i",
+    "n"
+   ],
+   "sounds": [
+    "ph.t",
+    "ph.i",
+    "ph.n"
+   ]
+  },
+  "fig": {
+   "id": "wd.fig",
+   "graphemes": [
+    "f",
+    "i",
+    "g"
+   ],
+   "sounds": [
+    "ph.f",
+    "ph.i",
+    "ph.g"
+   ]
+  },
+  "bib": {
+   "id": "wd.bib",
+   "graphemes": [
+    "b",
+    "i",
+    "b"
+   ],
+   "sounds": [
+    "ph.b",
+    "ph.i",
+    "ph.b"
+   ]
+  },
+  "did": {
+   "id": "wd.did",
+   "graphemes": [
+    "d",
+    "i",
+    "d"
+   ],
+   "sounds": [
+    "ph.d",
+    "ph.i",
+    "ph.d"
+   ]
+  },
+  "sip": {
+   "id": "wd.sip",
+   "graphemes": [
+    "s",
+    "i",
+    "p"
+   ],
+   "sounds": [
+    "ph.s",
+    "ph.i",
+    "ph.p"
+   ]
+  },
+  "lit": {
+   "id": "wd.lit",
+   "graphemes": [
+    "l",
+    "i",
+    "t"
+   ],
+   "sounds": [
+    "ph.l",
+    "ph.i",
+    "ph.t"
+   ]
+  },
+  "dog": {
+   "id": "wd.dog",
+   "graphemes": [
+    "d",
+    "o",
+    "g"
+   ],
+   "sounds": [
+    "ph.d",
+    "ph.o",
+    "ph.g"
+   ]
+  },
+  "hot": {
+   "id": "wd.hot",
+   "graphemes": [
+    "h",
+    "o",
+    "t"
+   ],
+   "sounds": [
+    "ph.h",
+    "ph.o",
+    "ph.t"
+   ]
+  },
+  "pot": {
+   "id": "wd.pot",
+   "graphemes": [
+    "p",
+    "o",
+    "t"
+   ],
+   "sounds": [
+    "ph.p",
+    "ph.o",
+    "ph.t"
+   ]
+  },
+  "top": {
+   "id": "wd.top",
+   "graphemes": [
+    "t",
+    "o",
+    "p"
+   ],
+   "sounds": [
+    "ph.t",
+    "ph.o",
+    "ph.p"
+   ]
+  },
+  "mop": {
+   "id": "wd.mop",
+   "graphemes": [
+    "m",
+    "o",
+    "p"
+   ],
+   "sounds": [
+    "ph.m",
+    "ph.o",
+    "ph.p"
+   ]
+  },
+  "log": {
+   "id": "wd.log",
+   "graphemes": [
+    "l",
+    "o",
+    "g"
+   ],
+   "sounds": [
+    "ph.l",
+    "ph.o",
+    "ph.g"
+   ]
+  },
+  "hop": {
+   "id": "wd.hop",
+   "graphemes": [
+    "h",
+    "o",
+    "p"
+   ],
+   "sounds": [
+    "ph.h",
+    "ph.o",
+    "ph.p"
+   ]
+  },
+  "not": {
+   "id": "wd.not",
+   "graphemes": [
+    "n",
+    "o",
+    "t"
+   ],
+   "sounds": [
+    "ph.n",
+    "ph.o",
+    "ph.t"
+   ]
+  },
+  "lot": {
+   "id": "wd.lot",
+   "graphemes": [
+    "l",
+    "o",
+    "t"
+   ],
+   "sounds": [
+    "ph.l",
+    "ph.o",
+    "ph.t"
+   ]
+  },
+  "got": {
+   "id": "wd.got",
+   "graphemes": [
+    "g",
+    "o",
+    "t"
+   ],
+   "sounds": [
+    "ph.g",
+    "ph.o",
+    "ph.t"
+   ]
+  },
+  "dot": {
+   "id": "wd.dot",
+   "graphemes": [
+    "d",
+    "o",
+    "t"
+   ],
+   "sounds": [
+    "ph.d",
+    "ph.o",
+    "ph.t"
+   ]
+  },
+  "cot": {
+   "id": "wd.cot",
+   "graphemes": [
+    "c",
+    "o",
+    "t"
+   ],
+   "sounds": [
+    "ph.k",
+    "ph.o",
+    "ph.t"
+   ]
+  },
+  "fog": {
+   "id": "wd.fog",
+   "graphemes": [
+    "f",
+    "o",
+    "g"
+   ],
+   "sounds": [
+    "ph.f",
+    "ph.o",
+    "ph.g"
+   ]
+  },
+  "hog": {
+   "id": "wd.hog",
+   "graphemes": [
+    "h",
+    "o",
+    "g"
+   ],
+   "sounds": [
+    "ph.h",
+    "ph.o",
+    "ph.g"
+   ]
+  },
+  "jog": {
+   "id": "wd.jog",
+   "graphemes": [
+    "j",
+    "o",
+    "g"
+   ],
+   "sounds": [
+    "ph.j",
+    "ph.o",
+    "ph.g"
+   ]
+  },
+  "job": {
+   "id": "wd.job",
+   "graphemes": [
+    "j",
+    "o",
+    "b"
+   ],
+   "sounds": [
+    "ph.j",
+    "ph.o",
+    "ph.b"
+   ]
+  },
+  "pop": {
+   "id": "wd.pop",
+   "graphemes": [
+    "p",
+    "o",
+    "p"
+   ],
+   "sounds": [
+    "ph.p",
+    "ph.o",
+    "ph.p"
+   ]
+  },
+  "rod": {
+   "id": "wd.rod",
+   "graphemes": [
+    "r",
+    "o",
+    "d"
+   ],
+   "sounds": [
+    "ph.r",
+    "ph.o",
+    "ph.d"
+   ]
+  },
+  "nod": {
+   "id": "wd.nod",
+   "graphemes": [
+    "n",
+    "o",
+    "d"
+   ],
+   "sounds": [
+    "ph.n",
+    "ph.o",
+    "ph.d"
+   ]
+  },
+  "cop": {
+   "id": "wd.cop",
+   "graphemes": [
+    "c",
+    "o",
+    "p"
+   ],
+   "sounds": [
+    "ph.k",
+    "ph.o",
+    "ph.p"
+   ]
+  },
+  "mom": {
+   "id": "wd.mom",
+   "graphemes": [
+    "m",
+    "o",
+    "m"
+   ],
+   "sounds": [
+    "ph.m",
+    "ph.o",
+    "ph.m"
+   ]
+  },
+  "pod": {
+   "id": "wd.pod",
+   "graphemes": [
+    "p",
+    "o",
+    "d"
+   ],
+   "sounds": [
+    "ph.p",
+    "ph.o",
+    "ph.d"
+   ]
+  },
+  "rot": {
+   "id": "wd.rot",
+   "graphemes": [
+    "r",
+    "o",
+    "t"
+   ],
+   "sounds": [
+    "ph.r",
+    "ph.o",
+    "ph.t"
+   ]
+  },
+  "sob": {
+   "id": "wd.sob",
+   "graphemes": [
+    "s",
+    "o",
+    "b"
+   ],
+   "sounds": [
+    "ph.s",
+    "ph.o",
+    "ph.b"
+   ]
+  },
+  "cob": {
+   "id": "wd.cob",
+   "graphemes": [
+    "c",
+    "o",
+    "b"
+   ],
+   "sounds": [
+    "ph.k",
+    "ph.o",
+    "ph.b"
+   ]
+  },
+  "cup": {
+   "id": "wd.cup",
+   "graphemes": [
+    "c",
+    "u",
+    "p"
+   ],
+   "sounds": [
+    "ph.k",
+    "ph.u",
+    "ph.p"
+   ]
+  },
+  "bug": {
+   "id": "wd.bug",
+   "graphemes": [
+    "b",
+    "u",
+    "g"
+   ],
+   "sounds": [
+    "ph.b",
+    "ph.u",
+    "ph.g"
+   ]
+  },
+  "run": {
+   "id": "wd.run",
+   "graphemes": [
+    "r",
+    "u",
+    "n"
+   ],
+   "sounds": [
+    "ph.r",
+    "ph.u",
+    "ph.n"
+   ]
+  },
+  "mud": {
+   "id": "wd.mud",
+   "graphemes": [
+    "m",
+    "u",
+    "d"
+   ],
+   "sounds": [
+    "ph.m",
+    "ph.u",
+    "ph.d"
+   ]
+  },
+  "hug": {
+   "id": "wd.hug",
+   "graphemes": [
+    "h",
+    "u",
+    "g"
+   ],
+   "sounds": [
+    "ph.h",
+    "ph.u",
+    "ph.g"
+   ]
+  },
+  "nut": {
+   "id": "wd.nut",
+   "graphemes": [
+    "n",
+    "u",
+    "t"
+   ],
+   "sounds": [
+    "ph.n",
+    "ph.u",
+    "ph.t"
+   ]
+  },
+  "rug": {
+   "id": "wd.rug",
+   "graphemes": [
+    "r",
+    "u",
+    "g"
+   ],
+   "sounds": [
+    "ph.r",
+    "ph.u",
+    "ph.g"
+   ]
+  },
+  "cut": {
+   "id": "wd.cut",
+   "graphemes": [
+    "c",
+    "u",
+    "t"
+   ],
+   "sounds": [
+    "ph.k",
+    "ph.u",
+    "ph.t"
+   ]
+  },
+  "fun": {
+   "id": "wd.fun",
+   "graphemes": [
+    "f",
+    "u",
+    "n"
+   ],
+   "sounds": [
+    "ph.f",
+    "ph.u",
+    "ph.n"
+   ]
+  },
+  "hum": {
+   "id": "wd.hum",
+   "graphemes": [
+    "h",
+    "u",
+    "m"
+   ],
+   "sounds": [
+    "ph.h",
+    "ph.u",
+    "ph.m"
+   ]
+  },
+  "bus": {
+   "id": "wd.bus",
+   "graphemes": [
+    "b",
+    "u",
+    "s"
+   ],
+   "sounds": [
+    "ph.b",
+    "ph.u",
+    "ph.s"
+   ]
+  },
+  "bun": {
+   "id": "wd.bun",
+   "graphemes": [
+    "b",
+    "u",
+    "n"
+   ],
+   "sounds": [
+    "ph.b",
+    "ph.u",
+    "ph.n"
+   ]
+  },
+  "sun": {
+   "id": "wd.sun",
+   "graphemes": [
+    "s",
+    "u",
+    "n"
+   ],
+   "sounds": [
+    "ph.s",
+    "ph.u",
+    "ph.n"
+   ]
+  },
+  "gum": {
+   "id": "wd.gum",
+   "graphemes": [
+    "g",
+    "u",
+    "m"
+   ],
+   "sounds": [
+    "ph.g",
+    "ph.u",
+    "ph.m"
+   ]
+  },
+  "hut": {
+   "id": "wd.hut",
+   "graphemes": [
+    "h",
+    "u",
+    "t"
+   ],
+   "sounds": [
+    "ph.h",
+    "ph.u",
+    "ph.t"
+   ]
+  },
+  "jug": {
+   "id": "wd.jug",
+   "graphemes": [
+    "j",
+    "u",
+    "g"
+   ],
+   "sounds": [
+    "ph.j",
+    "ph.u",
+    "ph.g"
+   ]
+  },
+  "mug": {
+   "id": "wd.mug",
+   "graphemes": [
+    "m",
+    "u",
+    "g"
+   ],
+   "sounds": [
+    "ph.m",
+    "ph.u",
+    "ph.g"
+   ]
+  },
+  "pup": {
+   "id": "wd.pup",
+   "graphemes": [
+    "p",
+    "u",
+    "p"
+   ],
+   "sounds": [
+    "ph.p",
+    "ph.u",
+    "ph.p"
+   ]
+  },
+  "rub": {
+   "id": "wd.rub",
+   "graphemes": [
+    "r",
+    "u",
+    "b"
+   ],
+   "sounds": [
+    "ph.r",
+    "ph.u",
+    "ph.b"
+   ]
+  },
+  "tub": {
+   "id": "wd.tub",
+   "graphemes": [
+    "t",
+    "u",
+    "b"
+   ],
+   "sounds": [
+    "ph.t",
+    "ph.u",
+    "ph.b"
+   ]
+  },
+  "tug": {
+   "id": "wd.tug",
+   "graphemes": [
+    "t",
+    "u",
+    "g"
+   ],
+   "sounds": [
+    "ph.t",
+    "ph.u",
+    "ph.g"
+   ]
+  },
+  "cub": {
+   "id": "wd.cub",
+   "graphemes": [
+    "c",
+    "u",
+    "b"
+   ],
+   "sounds": [
+    "ph.k",
+    "ph.u",
+    "ph.b"
+   ]
+  },
+  "dug": {
+   "id": "wd.dug",
+   "graphemes": [
+    "d",
+    "u",
+    "g"
+   ],
+   "sounds": [
+    "ph.d",
+    "ph.u",
+    "ph.g"
+   ]
+  },
+  "but": {
+   "id": "wd.but",
+   "graphemes": [
+    "b",
+    "u",
+    "t"
+   ],
+   "sounds": [
+    "ph.b",
+    "ph.u",
+    "ph.t"
+   ]
+  },
+  "sub": {
+   "id": "wd.sub",
+   "graphemes": [
+    "s",
+    "u",
+    "b"
+   ],
+   "sounds": [
+    "ph.s",
+    "ph.u",
+    "ph.b"
+   ]
+  },
+  "sum": {
+   "id": "wd.sum",
+   "graphemes": [
+    "s",
+    "u",
+    "m"
+   ],
+   "sounds": [
+    "ph.s",
+    "ph.u",
+    "ph.m"
+   ]
+  },
+  "bud": {
+   "id": "wd.bud",
+   "graphemes": [
+    "b",
+    "u",
+    "d"
+   ],
+   "sounds": [
+    "ph.b",
+    "ph.u",
+    "ph.d"
+   ]
+  },
+  "bed": {
+   "id": "wd.bed",
+   "graphemes": [
+    "b",
+    "e",
+    "d"
+   ],
+   "sounds": [
+    "ph.b",
+    "ph.e",
+    "ph.d"
+   ]
+  },
+  "red": {
+   "id": "wd.red",
+   "graphemes": [
+    "r",
+    "e",
+    "d"
+   ],
+   "sounds": [
+    "ph.r",
+    "ph.e",
+    "ph.d"
+   ]
+  },
+  "ten": {
+   "id": "wd.ten",
+   "graphemes": [
+    "t",
+    "e",
+    "n"
+   ],
+   "sounds": [
+    "ph.t",
+    "ph.e",
+    "ph.n"
+   ]
+  },
+  "leg": {
+   "id": "wd.leg",
+   "graphemes": [
+    "l",
+    "e",
+    "g"
+   ],
+   "sounds": [
+    "ph.l",
+    "ph.e",
+    "ph.g"
+   ]
+  },
+  "net": {
+   "id": "wd.net",
+   "graphemes": [
+    "n",
+    "e",
+    "t"
+   ],
+   "sounds": [
+    "ph.n",
+    "ph.e",
+    "ph.t"
+   ]
+  },
+  "pet": {
+   "id": "wd.pet",
+   "graphemes": [
+    "p",
+    "e",
+    "t"
+   ],
+   "sounds": [
+    "ph.p",
+    "ph.e",
+    "ph.t"
+   ]
+  },
+  "beg": {
+   "id": "wd.beg",
+   "graphemes": [
+    "b",
+    "e",
+    "g"
+   ],
+   "sounds": [
+    "ph.b",
+    "ph.e",
+    "ph.g"
+   ]
+  },
+  "set": {
+   "id": "wd.set",
+   "graphemes": [
+    "s",
+    "e",
+    "t"
+   ],
+   "sounds": [
+    "ph.s",
+    "ph.e",
+    "ph.t"
+   ]
+  },
+  "men": {
+   "id": "wd.men",
+   "graphemes": [
+    "m",
+    "e",
+    "n"
+   ],
+   "sounds": [
+    "ph.m",
+    "ph.e",
+    "ph.n"
+   ]
+  },
+  "pen": {
+   "id": "wd.pen",
+   "graphemes": [
+    "p",
+    "e",
+    "n"
+   ],
+   "sounds": [
+    "ph.p",
+    "ph.e",
+    "ph.n"
+   ]
+  },
+  "hen": {
+   "id": "wd.hen",
+   "graphemes": [
+    "h",
+    "e",
+    "n"
+   ],
+   "sounds": [
+    "ph.h",
+    "ph.e",
+    "ph.n"
+   ]
+  },
+  "jet": {
+   "id": "wd.jet",
+   "graphemes": [
+    "j",
+    "e",
+    "t"
+   ],
+   "sounds": [
+    "ph.j",
+    "ph.e",
+    "ph.t"
+   ]
+  },
+  "wet": {
+   "id": "wd.wet",
+   "graphemes": [
+    "w",
+    "e",
+    "t"
+   ],
+   "sounds": [
+    "ph.w",
+    "ph.e",
+    "ph.t"
+   ]
+  },
+  "vet": {
+   "id": "wd.vet",
+   "graphemes": [
+    "v",
+    "e",
+    "t"
+   ],
+   "sounds": [
+    "ph.v",
+    "ph.e",
+    "ph.t"
+   ]
+  },
+  "get": {
+   "id": "wd.get",
+   "graphemes": [
+    "g",
+    "e",
+    "t"
+   ],
+   "sounds": [
+    "ph.g",
+    "ph.e",
+    "ph.t"
+   ]
+  },
+  "let": {
+   "id": "wd.let",
+   "graphemes": [
+    "l",
+    "e",
+    "t"
+   ],
+   "sounds": [
+    "ph.l",
+    "ph.e",
+    "ph.t"
+   ]
+  },
+  "met": {
+   "id": "wd.met",
+   "graphemes": [
+    "m",
+    "e",
+    "t"
+   ],
+   "sounds": [
+    "ph.m",
+    "ph.e",
+    "ph.t"
+   ]
+  },
+  "web": {
+   "id": "wd.web",
+   "graphemes": [
+    "w",
+    "e",
+    "b"
+   ],
+   "sounds": [
+    "ph.w",
+    "ph.e",
+    "ph.b"
+   ]
+  },
+  "yes": {
+   "id": "wd.yes",
+   "graphemes": [
+    "y",
+    "e",
+    "s"
+   ],
+   "sounds": [
+    "ph.y",
+    "ph.e",
+    "ph.s"
+   ]
+  },
+  "yet": {
+   "id": "wd.yet",
+   "graphemes": [
+    "y",
+    "e",
+    "t"
+   ],
+   "sounds": [
+    "ph.y",
+    "ph.e",
+    "ph.t"
+   ]
+  },
+  "den": {
+   "id": "wd.den",
+   "graphemes": [
+    "d",
+    "e",
+    "n"
+   ],
+   "sounds": [
+    "ph.d",
+    "ph.e",
+    "ph.n"
+   ]
+  },
+  "peg": {
+   "id": "wd.peg",
+   "graphemes": [
+    "p",
+    "e",
+    "g"
+   ],
+   "sounds": [
+    "ph.p",
+    "ph.e",
+    "ph.g"
+   ]
+  },
+  "fed": {
+   "id": "wd.fed",
+   "graphemes": [
+    "f",
+    "e",
+    "d"
+   ],
+   "sounds": [
+    "ph.f",
+    "ph.e",
+    "ph.d"
+   ]
+  },
+  "led": {
+   "id": "wd.led",
+   "graphemes": [
+    "l",
+    "e",
+    "d"
+   ],
+   "sounds": [
+    "ph.l",
+    "ph.e",
+    "ph.d"
+   ]
+  },
+  "bet": {
+   "id": "wd.bet",
+   "graphemes": [
+    "b",
+    "e",
+    "t"
+   ],
+   "sounds": [
+    "ph.b",
+    "ph.e",
+    "ph.t"
+   ]
+  }
+ }
+}
