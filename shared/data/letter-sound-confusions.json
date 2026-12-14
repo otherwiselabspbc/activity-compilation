@@ -1,0 +1,38 @@
+{
+  "schema": "letter-sound-confusions/v0",
+  "version": "0.1.0",
+  "unit_group": "Grapheme:Phoneme Group 1 (single letters, usual sound; q left out, x = /ks/)",
+  "status": "draft, drafted 2026-12-14 for hear-sound-tap-letters (ENC-01); awaiting Otto's review",
+  "notes": {
+    "sound_confusions": "Letters whose usual sounds are easy to mix up by ear, strongest first. The pairs differ by one feature: voicing (b/p, d/t, g/k, f/v, s/z), nasal place (m/n), neighbouring short vowels (e/i, a/e, o/u), or the liquids and glides (r/w, l/r). Used for diagnostic distractors in the independent phase (PEDAGOGY F-9) and for the 'sounds alike' elaboration after an error. Symmetric.",
+    "same_sound": "Letters that share one recorded sound (c and k both /k/). These are never shown together in one item: both would be right."
+  },
+  "same_sound": [["c", "k"]],
+  "sound_confusions": {
+    "a": ["e", "u", "o"],
+    "b": ["p", "d"],
+    "c": ["g"],
+    "d": ["t", "b"],
+    "e": ["i", "a"],
+    "f": ["v"],
+    "g": ["c", "k"],
+    "h": [],
+    "i": ["e"],
+    "j": [],
+    "k": ["g"],
+    "l": ["r"],
+    "m": ["n"],
+    "n": ["m"],
+    "o": ["u", "a"],
+    "p": ["b"],
+    "r": ["w", "l"],
+    "s": ["z", "x"],
+    "t": ["d"],
+    "u": ["o", "a"],
+    "v": ["f"],
+    "w": ["r"],
+    "x": ["s"],
+    "y": [],
+    "z": ["s"]
+  }
+}

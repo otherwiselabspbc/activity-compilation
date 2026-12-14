@@ -1,0 +1,122 @@
+{
+  "engine": "Kokoro-82M v1.0 ONNX q8 via kokoro-js (offline)",
+  "voice": "af_heart",
+  "speed": 0.9,
+  "sample_rate": 24000,
+  "format": "mp3 64 kbps mono",
+  "generated_at": "2026-12-14T18:34:45.881Z",
+  "utterances": [
+    {
+      "key": "close_both",
+      "text": "They look alike and sound alike.",
+      "tts_text": "They look alike and sound alike.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðA lˈʊk əlˈIk ænd sˈWnd əlˈIk.",
+      "duration_s": 1.94
+    },
+    {
+      "key": "close_shape",
+      "text": "Those two letters look alike.",
+      "tts_text": "Those two letters look alike.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðOz tˈu lˈɛɾəɹz lˈʊk əlˈIk.",
+      "duration_s": 1.73
+    },
+    {
+      "key": "close_sound",
+      "text": "Those two sounds are close.",
+      "tts_text": "Those two sounds are close.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðOz tˈu sˈWndz ɑɹ klˈOs.",
+      "duration_s": 1.61
+    },
+    {
+      "key": "done.3",
+      "text": "That's all three.",
+      "tts_text": "That's all three.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ˈɔl θɹˈi.",
+      "duration_s": 1.14
+    },
+    {
+      "key": "done.4",
+      "text": "That's all four.",
+      "tts_text": "That's all four.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ˈɔl fˈoɹ.",
+      "duration_s": 1.14
+    },
+    {
+      "key": "done.5",
+      "text": "That's all five.",
+      "tts_text": "That's all five.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ˈɔl fˈIv.",
+      "duration_s": 1.19
+    },
+    {
+      "key": "done.6",
+      "text": "That's all six.",
+      "tts_text": "That's all six.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ˈɔl sˈɪks.",
+      "duration_s": 1.22
+    },
+    {
+      "key": "done.7",
+      "text": "That's all seven.",
+      "tts_text": "That's all seven.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ˈɔl sˈɛvən.",
+      "duration_s": 1.23
+    },
+    {
+      "key": "intro",
+      "text": "Listen to the sound. Tap its letter.",
+      "tts_text": "Listen to the sound. Tap its letter.",
+      "phoneme_mode": "misaki",
+      "phonemes": "lˈɪsən tə ðə sˈWnd. tˈæp ɪts lˈɛɾəɹ.",
+      "duration_s": 2.42
+    },
+    {
+      "key": "stop_now",
+      "text": "That's all for now.",
+      "tts_text": "That's all for now.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ˈɔl fɔɹ nˈW.",
+      "duration_s": 1.22
+    },
+    {
+      "key": "this_one",
+      "text": "Listen to this letter.",
+      "tts_text": "Listen to this letter.",
+      "phoneme_mode": "misaki",
+      "phonemes": "lˈɪsən tə ðɪs lˈɛɾəɹ.",
+      "duration_s": 1.56
+    },
+    {
+      "key": "together",
+      "text": "Let's do it together.",
+      "tts_text": "Let's do it together.",
+      "phoneme_mode": "misaki",
+      "phonemes": "lˈɛts dˈu ɪt təɡˈɛðəɹ.",
+      "duration_s": 1.39
+    },
+    {
+      "key": "your_turn",
+      "text": "Your turn.",
+      "tts_text": "Your turn.",
+      "phoneme_mode": "misaki",
+      "phonemes": "jʊɹ tˈɜɹn.",
+      "duration_s": 0.95
+    },
+    {
+      "key": "yours",
+      "text": "Listen to the letter you tapped.",
+      "tts_text": "Listen to the letter you tapped.",
+      "phoneme_mode": "misaki",
+      "phonemes": "lˈɪsən tə ðə lˈɛɾəɹ ju tˈæpt.",
+      "duration_s": 1.94
+    }
+  ]
+}

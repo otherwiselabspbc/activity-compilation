@@ -212,6 +212,18 @@
    "audio": "otto/ph_z.mp3",
    "source_clip": "sound-bank/otto-recordings/approved/ph_z.mp3",
    "example": ""
+  },
+  "ph.ks": {
+   "ipa": "/ks/",
+   "form": "quick",
+   "voice": "otto",
+   "audio": "otto/ph_ks.mp3",
+   "source_clip": "sound-bank/otto-recordings/approved/ph_ks.mp3",
+   "example": "fox"
   }
+ },
+ "letter_more": {
+  "_note": "Letters whose usual sound is not one phoneme (x = /ks/). Kept out of letter_default so tile trays (hear-build-words) stay as they were; letter-level activities (hear-sound-tap-letters) read both maps.",
+  "x": "ph.ks"
  }
 }

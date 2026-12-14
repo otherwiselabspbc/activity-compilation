@@ -138,6 +138,13 @@
    "active_rms_db_before": -20.45,
    "active_rms_db_after": -21.94,
    "peak_dbfs_after": -5.49
+  },
+  "ph_ks": {
+   "gain_db": -1.45,
+   "active_rms_db_before": null,
+   "active_rms_db_after": null,
+   "peak_dbfs_after": -6.02,
+   "note": "added 2026-12-14 for hear-sound-tap-letters; mono 24 kHz 64k like the others, gain chosen so its active RMS (ffmpeg silenceremove -45 dB + astats) matches the existing clips measured the same way (-22.3 dB vs -22.2 to -22.5)"
   }
  }
 }

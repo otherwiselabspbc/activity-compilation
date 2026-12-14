@@ -1,0 +1,86 @@
+{
+  "version": "1.0.0",
+  "schema": "Vision RP-2 activity manifest",
+  "launch": "hear-sound-tap-letters/index.html",
+  "launch_params": {
+    "phase": "guided | independent (the ENC-01 family has no model phase)",
+    "units": "3–7 comma-separated letters from Grapheme:Phoneme Group 1, any letter but q (default s,a,t,p,i,n)",
+    "pool": "optional extra letters the distractors may be drawn from (default: the unit set)",
+    "passes": "times each unit is presented (default 2)",
+    "seed": "optional unsigned 32-bit seed for a reproducible run",
+    "hand": "right | left (mirrors the chrome, Vision TR-14)",
+    "lines": "1 | 0 (baseline guide lines on the letter cards)",
+    "sfx": "1 | 0 (confirmation tone only; narration cannot be muted, NA-4)",
+    "return": "optional URL to go to when the learner taps Done and no host is embedding the activity"
+  },
+  "corpus_entry_id": "ENC-01",
+  "corpus_entry": "Encoding Knowledge › Tactile, Audio › Hear, Touch › Hear Letter Sound, Touch Letter",
+  "corpus_family": "Encoding Knowledge › Tactile, Audio › Hear, Touch",
+  "target_skill": "select the letter that spells a spoken letter sound (encoding, sound → symbol, recognition form)",
+  "domain": "encoding",
+  "unit_type": "letter-sound : letter-symbol",
+  "unit_group": "Grapheme:Phoneme Group 1 (single letters, usual sound; c and k share /k/; x = /ks/; q left out)",
+  "default_units": [
+    "s",
+    "a",
+    "t",
+    "p",
+    "i",
+    "n"
+  ],
+  "modalities": [
+    "auditory",
+    "visual",
+    "tactile"
+  ],
+  "response_modes": [
+    "tap"
+  ],
+  "fallback_response_modes": [],
+  "requires_microphone": false,
+  "requires_stylus": false,
+  "band_default": "K-1",
+  "grade_level_equivalent": "Middle K",
+  "narration_manifest": "narration/manifest.json",
+  "assets": [
+    "../shared/data/letters-group1.json",
+    "../shared/data/letter-sound-confusions.json",
+    "../shared/sounds/manifest.json",
+    "../shared/sounds/otto/*.mp3",
+    "../shared/fonts/Andika-Regular.woff2"
+  ],
+  "telemetry_schema": "v1",
+  "telemetry_extensions": [
+    "sound_id, distractor_relations (far | sound | visual | visual_sound per distractor), error_class (sound | visual | visual_sound | other), sound_played"
+  ],
+  "evaluation": "Standard E-SELECT: dichotomous, first response only. Corpus mastery ≥90% over ≥10 items across two sessions (chance is high, PEDAGOGY P-2); the session layer decides mastery, the activity never does.",
+  "latency": {
+    "skill_row": "Letter name / letter-sound (PEDAGOGY M-6)",
+    "acceptable_ms": 3000,
+    "multiplier": 1.5,
+    "timeout_ms": 6000,
+    "note": "measured from prompt onset; never displayed"
+  },
+  "corpus_deviations": [
+    {
+      "rule": "NA-6",
+      "deviation": "If a narration asset fails to load, the player falls back to device speech or caption text and records narration_mode. Letter sounds never fall back to device speech; a missing sound is silent and listed in sounds_missing.",
+      "reason": "resilience (PL-7); device speech cannot say a phoneme"
+    },
+    {
+      "rule": "VZ display spec",
+      "deviation": "Cards show letters in Andika, not drawn from the ball-and-stick stroke files.",
+      "reason": "the shared display module is not built yet (same as ORT-17 and ENC-10)"
+    }
+  ],
+  "prerequisites": [
+    "letter-sound introduction for the unit letters",
+    "ort-17 hear-see-tap-letters for the same letters (letter recognition)",
+    "enc-01-hear-sound-tap-letter-g1-guided for the same letters"
+  ],
+  "id": "enc-01-hear-sound-tap-letter-g1-independent",
+  "phase": "independent",
+  "options_per_item": 4,
+  "scaffold": "none; look-alike and sound-alike letters weighted up as distractors (PEDAGOGY F-9)",
+  "est_duration_sec": 100
+}
