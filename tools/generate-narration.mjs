@@ -87,10 +87,15 @@ function toMisaki(ps) { // espeak IPA -> misaki symbols (US English)
   return ps.replace(/dʒ/g, "ʤ").replace(/tʃ/g, "ʧ").replace(/eɪ/g, "A").replace(/aɪ/g, "I").replace(/aʊ/g, "W").replace(/ɔɪ/g, "Y").replace(/oʊ/g, "O")
     .replace(/ɜːɹ/g, "ɜɹ").replace(/ɜː/g, "ɜɹ").replace(/ɚɹ?/g, "əɹ").replace(/ɐ/g, "ə").replace(/ɪə/g, "iə").replace(/ː/g, "");
 }
-function trimAndPad(samples, sr, { threshold = 0.004, padMs = 120 } = {}) {
+function trimAndPad(samples, sr, { threshold = 0.004, padMs = 120, preRollMs = 30, postRollMs = 60 } = {}) {
   let start = 0, end = samples.length;
   while (start < end && Math.abs(samples[start]) < threshold) start++;
   while (end > start && Math.abs(samples[end - 1]) < threshold) end--;
+  // Keep a little audio either side of the threshold crossings: the burst that opens a word-initial stop (/p/ in "pan")
+  // and the release of a final stop (/t/ in "pat") are quiet, and cutting at the crossing (then fading in over the
+  // burst itself) made those words sound unclear (Otto, 2026-12-14). The fades now fall on the near-silent margins.
+  start = Math.max(0, start - Math.round((sr * preRollMs) / 1000));
+  end = Math.min(samples.length, end + Math.round((sr * postRollMs) / 1000));
   const pad = Math.round((sr * padMs) / 1000);
   const out = new Float32Array(end - start + 2 * pad);
   out.set(samples.subarray(start, end), pad);
