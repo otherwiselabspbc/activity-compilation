@@ -316,7 +316,8 @@ export function compileWordLexicon(data) {
   for (const [v, w] of variants) if (!words.has(w)) throw new Error(`word lexicon: variant ${v} → ${w} is not a lexicon word`);
   const amb = data.ambiguous || {};
   const voicing = new Set((amb.final_voicing || []).flatMap(([a, b]) => [a + b, b + a]));
-  return { words, variants, fillers: new Set(data.fillers || []), voicing, eiNasal: !!amb.e_i_before_nasal };
+  const initial = new Set((amb.initial || []).flatMap(([a, b]) => [a + b, b + a]));
+  return { words, variants, fillers: new Set(data.fillers || []), voicing, initial, eiNasal: !!amb.e_i_before_nasal };
 }
 
 const NUMBER_WORDS = { 10: "ten", 6: "six", 1: "one", 2: "two", 4: "four", 8: "eight" };
@@ -375,7 +376,7 @@ export function classifyMisreading(heard, target, lex) {
     const i = diff[0];
     const pair = t[i] + h[i];
     const last = i === t.length - 1;
-    const ambiguous = (last && lex.voicing.has(pair)) ||
+    const ambiguous = (last && lex.voicing.has(pair)) || (i === 0 && !!lex.initial?.has(pair)) ||
       (lex.eiNasal && VOWELS.has(t[i]) && ((t[i] === "e" && h[i] === "i") || (t[i] === "i" && h[i] === "e")) && ["m", "n"].includes(t[i + 1]));
     if (REV.has(pair)) return { kind: "reversal", position: i, ambiguous };
     if (VOWELS.has(t[i])) return { kind: "vowel", position: i, ambiguous };

@@ -38,6 +38,7 @@ check("same wrong word twice is incorrect", D("cot", "cot", "cat").outcome === "
 check("two different wrong words are uncertain", D("cot", "cut", "cat").outcome === "uncertain");
 check("final voicing is never an error (hid/hit)", D("hit", "hit", "hid").outcome === "uncertain");
 check("e/i before a nasal is never an error (pen/pin)", D("pin", "pin", "pen").outcome === "uncertain");
+check("initial f/v is never an error (fan/van)", D("van", "van", "fan").outcome === "uncertain");
 check("b/d reversal classified", D("dig", "dig", "big").misreading.kind === "reversal");
 check("unknown unrelated word is uncertain", D("banana", "banana", "cat").outcome === "uncertain");
 check("silence twice is no-response", SC.decideWordItem([{ score: "silence" }, { score: "silence" }], "cat", lex).outcome === "no-response");

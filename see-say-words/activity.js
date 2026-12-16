@@ -133,7 +133,9 @@ async function main() {
   const keysForRun = ["intro", "intro_tap", "prompt", "again", "whole", "look", "listen", "reread", "together", "your_turn",
     "tap_prompt", "tap_it", "switch_tap", "stop_now", `done.${units.length}`];
   const optionCache = new Map();
-  for (const w of units) { keysForRun.push(`word.${w}`); for (const o of optionsFor(w, null)) keysForRun.push(`word.${o}`); }
+  // Every bank word is preloaded (~1.7 MB): tap options built around a heard word can be any bank word, and a late
+  // clip would fall back to device speech (Otto heard "van" in another voice, 2026-12-16).
+  for (const w of Object.keys(bank.words)) keysForRun.push(`word.${w}`);
 
   let queue = saved?.queue ?? buildQueue();
   const plannedTotal = saved?.plannedTotal ?? queue.length;
