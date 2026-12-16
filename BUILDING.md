@@ -29,7 +29,8 @@ shared/                        the shared component library (Vision VZ-8, RP-10)
   data/letter-sound-confusions.json  letters whose sounds are easy to mix up (b/p, m/n, e/i …), c/k same-sound rule
   data/words-cvc.json          Word Units: 143 VC/CVC short-vowel words with their sound IDs (approved 2026-11-22)
   sounds/                      Otto's recorded letter sounds, level-matched (manifest.json, levels.json)
-  js/speech-capture.js         speech listener + letter-name scorer (Speech Capture Module Spec); speech-bench/ tests it
+  js/speech-capture.js         speech listener + letter-name and whole-word scorers (Speech Capture Module Spec); speech-bench/ tests it
+  data/word-reading-lexicon.json  words a reader may say for a bank word + recognizer variants (son→sun) + ambiguous contrasts
   fonts/                       Andika (SIL OFL): single-story a and g, designed for literacy learners
   data/letters-group1.json     Target Units Letter Group 1: names, key words, confusions, shape lines
   data/letter-name-variants.json  accepted renderings of each spoken letter name (SR-4, SR-5)
@@ -41,6 +42,8 @@ tools/                         build tooling (Node 22; run `npm install` here on
   build-narration-hear-sound-tap-letters.mjs  the ENC-01 tutor lines → hear-sound-tap-letters/narration/manifest.json
   test/hear-sound-tap-letters.mjs  Node (option and error rules) + headless Chromium test for hear-sound-tap-letters
   test/hear-build-words.mjs    Node (F-10 rules) + headless Chromium test for hear-build-words
+  build-narration-see-say-words.mjs  DEC-09 tutor lines + "That's cot." per lexicon word → see-say-words/narration/manifest.json
+  test/see-say-words.mjs       Node (word scorer) + headless Chromium with a scripted recognizer for see-say-words
   test/run.mjs                 headless Chromium test: flow, feedback loop, requeue, resume, telemetry
   kokoro/                      tokenizer/config for the TTS model (the weights come from npm at install)
 ```

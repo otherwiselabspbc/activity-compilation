@@ -27,7 +27,7 @@ for (const u of manifest.utterances) {
   if (!u.key || !u.text || !u.audio) failures.push(`utterance missing key/text/audio: ${JSON.stringify(u)}`);
   if (keys.has(u.key)) failures.push(`duplicate key ${u.key}`);
   keys.add(u.key);
-  if (!/[.!?]$/.test(u.text.trim())) warnings.push(`${u.key}: text is not a complete sentence: "${u.text}"`);
+  if (u.group !== "word" && !/[.!?]$/.test(u.text.trim())) warnings.push(`${u.key}: text is not a complete sentence: "${u.text}"`);
   const words = u.text.replace(/[^\w' ]/g, "").trim().split(/\s+/).filter(Boolean).length;
   const isInstruction = /^(prompt|intro|shape|listen|thats|this_is|together|done|stop_now)/.test(u.key);
   if (isInstruction && words > 8) failures.push(`${u.key}: ${words} words exceeds the K–1 limit of 8 (PEDAGOGY A-8): "${u.text}"`);
@@ -50,6 +50,10 @@ for (const m of code.matchAll(/say(?:All)?\(\s*["']([a-z_.0-9]+)["']/g)) if (!ke
 for (const m of code.matchAll(/`([a-z_]+)\.\$\{/g)) {
   const family = m[1];
   if (family === "done") continue;
+  // Letter families must cover every letter; word families (word.cat, heard.cot) are checked against their own unit
+  // set by the activity's own test, so here they only need to exist.
+  const isLetterFamily = letters.some((l) => keys.has(`${family}.${l}`));
+  if (!isLetterFamily) { if (![...keys].some((k) => k.startsWith(`${family}.`))) failures.push(`family "${family}" has no keys`); continue; }
   for (const l of letters) if (!keys.has(`${family}.${l}`)) failures.push(`family "${family}" lacks key for letter ${l}`);
 }
 for (const n of [3, 4, 5, 6, 7]) if (!keys.has(`done.${n}`)) failures.push(`missing done.${n}`);
