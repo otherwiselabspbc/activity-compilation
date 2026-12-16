@@ -1,6 +1,6 @@
 {
  "schema": "word-reading-lexicon/v1",
- "version": "0.1.0",
+ "version": "0.1.1",
  "status": "draft (Claude, 2026-12-16); grow it from real speech logs, never from guesses alone",
  "dialect": "General American",
  "note": "What the speech scorer for whole-word reading (DEC-09 family) can recognise. 'words' are the real short-vowel VC/CVC words a reader may say for a bank word: every bank word in words-cvc.json plus common one-letter neighbours, so a misreading can be named ('That's cot.'). 'variants' maps spellings the browser's recognizer returns for the same sounds to the lexicon word (homophones, names, digits); they are accepted exactly like the word. 'ambiguous' lists contrasts a recognizer or a dialect blurs: such a misreading is scored uncertain, never incorrect (Vision SR-5, PEDAGOGY R-5).",
@@ -301,6 +301,12 @@
    ]
   ],
   "e_i_before_nasal": true,
-  "note": "final voicing (hid/hit, cab/cap) and e/i before m or n (pen/pin) are heard differently across speakers and recognizers"
+  "note": "final voicing (hid/hit, cab/cap), e/i before m or n (pen/pin), and initial f/v (fan/van: Otto's first Chrome run, 2026-12-16) are heard differently across speakers and recognizers",
+  "initial": [
+   [
+    "f",
+    "v"
+   ]
+  ]
  }
 }

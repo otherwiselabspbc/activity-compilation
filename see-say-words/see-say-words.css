@@ -47,3 +47,18 @@
 .ssw-disc.is-confirm { border-color: var(--ol-sage); background: #f3f8f4; color: var(--ol-sage); }
 .ssw-disc.is-noted { border-color: var(--ol-plum); border-style: dashed; }
 .ssw-disc.is-dim { opacity: 0.4; }
+
+/* heard=1: what the recognizer heard, beside the printed word, for comparison (Otto 2026-12-16). */
+.ssw-row { display: flex; align-items: center; justify-content: center; gap: clamp(16px, 4vmin, 40px); flex-wrap: wrap; }
+.ssw-heard {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  min-width: clamp(150px, 26vmin, 260px); min-height: clamp(110px, 20vmin, 180px); padding: 8px 20px 14px;
+  border: 3px dashed var(--ol-card-edge); border-radius: var(--ol-radius); background: transparent;
+  font-family: var(--ol-font); color: var(--ol-ink-soft);
+}
+.ssw-heard__label { font-size: clamp(14px, 2.2vmin, 18px); letter-spacing: var(--ol-tracking); color: var(--ol-ink-soft); }
+.ssw-heard__word { font-size: clamp(48px, 10vmin, 96px); line-height: 1.25; min-height: 1.25em; letter-spacing: 0.04em; }
+.ssw-heard__word .is-diff { text-decoration: underline dashed var(--ol-plum); text-decoration-thickness: 3px; text-underline-offset: 0.12em; }
+.ssw-heard__raw { font-size: 0.6em; }
+.ssw-heard[data-kind="match"] { border-style: solid; border-color: var(--ol-sage); color: var(--ol-ink); }
+.ssw-heard[data-kind="word"] { border-color: var(--ol-plum); color: var(--ol-ink); }

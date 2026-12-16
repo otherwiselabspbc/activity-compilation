@@ -25,6 +25,11 @@ microphone is refused, the recognizer reports a fatal error, or two items in a r
 
 After two misreadings in a row a word the child already read comes next (M-13, decision 6). Ceiling 3 minutes (AC-3).
 
+**Show what was heard** (`heard=1`, guided only, Otto 2026-12-16): a dashed box beside the card shows the word the
+scorer read from each interim and final result, letters that differ from the printed word underlined (dashed). It turns
+sage when the reading matches; sounded-out letters show as "c a t". It clears when the microphone opens for a new try.
+`heard_display: true` is stamped on the start record and every item.
+
 ## Scoring (shared/js/speech-capture.js, word section)
 
 - `wordTokens`: lower case, punctuation dropped, digits as words, recognizer variants mapped (son→sun, 10→ten, U.S.→us,
@@ -44,6 +49,7 @@ see-say-words/?phase=guided                 # 5 words across the five short vowe
 see-say-words/?phase=independent&pattern=cvc-i
 see-say-words/?units=cat,dig,hen,sun&phase=guided
 see-say-words/?speech=off                   # tap version, no microphone
+see-say-words/?phase=guided&heard=1         # guided + a box showing the word the recognizer heard
 ```
 
 Narration: `node tools/build-narration-see-say-words.mjs`, then `node tools/generate-narration.mjs --activity see-say-words`

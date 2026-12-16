@@ -13,7 +13,8 @@
     "seed": "optional unsigned 32-bit seed for a reproducible run",
     "hand": "right | left",
     "sfx": "1 | 0",
-    "return": "optional URL to go to when the learner taps Done and no host is embedding the activity"
+    "return": "optional URL to go to when the learner taps Done and no host is embedding the activity",
+    "heard": "1 = guided only: a box beside the word shows the word the recognizer heard, differing letters underlined (Otto 2026-12-16)"
   },
   "corpus_entry_id": "DEC-09",
   "corpus_entry": "Decoding Knowledge › Speech › See, Say › See Word, Say Word",
