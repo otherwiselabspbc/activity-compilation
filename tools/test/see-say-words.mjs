@@ -204,6 +204,26 @@ try {
     check("E: fatal recognizer error → tap from then on", it.length === 3 && it.every((r) => r.response_mode === "tap") && /not-allowed/.test(it[0].deviation?.reason || ""), JSON.stringify(it.map((r) => r.deviation)));
     await page.close();
   }
+  // G. heard=1: the box beside the word shows what was heard; differing letters marked; the match is shown on success.
+  {
+    const { page, events, errors } = await open(browser, base, `${Q}&phase=guided&heard=1&units=dig,cat,hen`, { dig: ["big", "big", "dig"], cat: ["cat"], hen: ["c a t", "hen"] });
+    await page.evaluate(() => { window.__heard = []; new MutationObserver(() => { const b = document.querySelector(".ssw-heard"); if (b) { const v = b.dataset.kind + ":" + b.querySelector(".ssw-heard__word").textContent + ":" + [...b.querySelectorAll(".is-diff")].map((x) => x.textContent).join(""); if (window.__heard.at(-1) !== v) window.__heard.push(v); } }).observe(document.body, { subtree: true, childList: true, characterData: true, attributes: true }); });
+    await done(page);
+    const seen = await page.evaluate(() => window.__heard);
+    check("G: heard box shows the misreading with the differing letter marked (big for dig)", seen.includes("word:big:b"), JSON.stringify(seen));
+    check("G: heard box shows the word when it matches", seen.includes("match:dig:") && seen.includes("match:cat:"));
+    check("G: sounded-out letters shown as heard", seen.some((v) => v.startsWith("segmented:c a t")));
+    check("G: start record flags heard_display", startOf(events)?.heard_display === true);
+    check("G: clean console", errors.length === 0, errors.join(" | "));
+    await page.close();
+  }
+  // H. heard=1 is guided only.
+  {
+    const { page } = await open(browser, base, `${Q}&phase=independent&heard=1&units=dig,cat,hen`, { dig: ["dig"], cat: ["cat"], hen: ["hen"] });
+    await page.waitForSelector(".ssw-card");
+    check("H: no heard box in the independent phase", (await page.$(".ssw-heard")) === null);
+    await page.close();
+  }
   // F. speech=off with real audio: every clip decodes.
   {
     const { page, events, errors } = await open(browser, base, `fast=1&seed=3&speech=off&phase=guided&count=3&pattern=cvc-u`, {});

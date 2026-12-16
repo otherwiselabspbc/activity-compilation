@@ -20,7 +20,7 @@ import { readParams, parseUnits, runKeyFor, RunState, exitToHost } from "../shar
 import { buildShell, renderProgress, showStart, showComplete, makeTone, debugDrawer, Icons, el } from "../shared/js/components.js";
 import { SoundPlayer } from "../shared/js/tiles.js";
 import {
-  Listener, speechSupported, compileWordLexicon, scoreWordAttempt, decideWordItem, classifyMisreading, attemptWith,
+  Listener, speechSupported, compileWordLexicon, readWordAlternative, scoreWordAttempt, decideWordItem, classifyMisreading, attemptWith,
 } from "../shared/js/speech-capture.js";
 
 export const ACTIVITY_ID = "dec-09-see-say-words-cvc";
@@ -41,7 +41,7 @@ export const TIMING = {
 };
 
 const DEFAULTS = {
-  phase: "guided", pattern: "cvc", units: "", count: "5", passes: "1", seed: "", sfx: "1", hand: "right",
+  phase: "guided", pattern: "cvc", heard: "0", units: "", count: "5", passes: "1", seed: "", sfx: "1", hand: "right",
   speech: "", narration: "", debug: "0", return: "",
 };
 const PHASES = new Set(["guided", "independent"]); // the See, Say family has no model phase (corpus)
@@ -72,6 +72,9 @@ async function main() {
   const allowed = new Set(Object.keys(bank.words));
   const cvcPatterns = Object.keys(bank.patterns).filter((p) => p.startsWith("cvc-"));
   const phase = PHASES.has(params.phase) ? params.phase : "guided";
+  // heard=1 (guided only, Otto 2026-12-16): a box beside the word shows the word the recognizer heard, so the
+  // reading and the printed word can be compared. A demonstration aid: it shows the scorer's reading, not a judgement.
+  const showHeard = params.heard === "1" && phase === "guided";
   const pattern = params.pattern === "cvc" || bank.patterns[params.pattern] ? params.pattern : "cvc";
   const count = Math.max(3, Math.min(7, Number(params.count) || 5)); // AC-1
   const patternOf = (w) => Object.keys(bank.patterns).find((p) => bank.patterns[p].words.includes(w));
@@ -186,7 +189,26 @@ async function main() {
   const card = el("div", { class: "ssw-card" });
   const mic = el("div", { class: "ssw-mic", "aria-hidden": "true" }, [MIC_ICON()]);
   const discs = el("div", { class: "ssw-options", "aria-label": "Words to choose from" });
-  area.append(card, mic, discs);
+  const heardWord = el("div", { class: "ssw-heard__word", "aria-live": "polite" });
+  const heardBox = el("div", { class: "ssw-heard", "aria-label": "Word heard" }, [el("div", { class: "ssw-heard__label", text: "heard" }), heardWord]);
+  const row = el("div", { class: "ssw-row" }, [card, showHeard ? heardBox : null]);
+  area.append(row, mic, discs);
+  let currentWord = "";
+
+  /** What the recognizer heard, letter by letter; letters that differ from the printed word are marked (dashed). */
+  function setHeard(text, { kind = "word" } = {}) {
+    if (!showHeard) return;
+    heardBox.dataset.kind = text ? kind : "empty";
+    if (!text) return heardWord.replaceChildren();
+    if (kind !== "word") return heardWord.replaceChildren(el("span", { class: "ssw-heard__raw", text }));
+    heardWord.replaceChildren(...[...text].map((ch, i) => el("span", { class: ch === currentWord[i] && text.length === currentWord.length ? "" : "is-diff", text: ch })));
+  }
+  function heardFromCapture(cap, word) {
+    if (scoreWordAttempt([cap], word, lex).score === "correct") return setHeard(word, { kind: "match" });
+    const r = readWordAlternative(cap.alts[0]?.transcript, word, lex);
+    if (r.kind === "word") setHeard(r.word);
+    else if (r.kind === "segmented") setHeard(r.tokens.join(" "), { kind: "segmented" });
+  }
   let letterEls = [];
   let hintTap = null; // set while listening in the guided phase: tapping a letter plays its sound (P-11 hint)
 
@@ -205,6 +227,7 @@ async function main() {
     });
     card.className = "ssw-card";
     card.replaceChildren(...letterEls);
+    currentWord = word; setHeard("");
     discs.replaceChildren();
     ui.cards.replaceChildren(area);
   }
@@ -244,9 +267,9 @@ async function main() {
         listener, speak, windowMs: timing.windowMs,
         score: (caps) => scoreWordAttempt(caps, word, lex),
         isCorrect: (cap) => scoreWordAttempt([cap], word, lex).score === "correct",
-        onOpen: () => { setListening(true); setState("listening"); },
+        onOpen: () => { setListening(true); setState("listening"); setHeard(""); },
         interrupt,
-        log: (ev) => { if (ev.type !== "interim") speechLog.push({ unit: word, ...ev, t: Math.round(ev.t) }); if (debug) drawer.log(`sr ${ev.type} ${ev.alts ? ev.alts.map((a) => a.transcript).join(" | ") : ev.error || ""}`); },
+        log: (ev) => { if (ev.type === "interim" || ev.type === "final") heardFromCapture(ev, word); if (ev.type !== "interim") speechLog.push({ unit: word, ...ev, t: Math.round(ev.t) }); if (debug) drawer.log(`sr ${ev.type} ${ev.alts ? ev.alts.map((a) => a.transcript).join(" | ") : ev.error || ""}`); },
       });
       setListening(false); hintTap = null; replayRequest = null;
       setState("busy");
@@ -373,7 +396,7 @@ async function main() {
       response_mode: tapReason ? "tap" : "speech", deviation: tapReason ? { rule: "SR-9", reason: tapReason } : null,
       outcome: null, final_outcome: null, heard: null, error_class: null, error_position: null, decision_reason: null,
       latency_ms: null, slow: null, hint_count: 0, hints: [], whole_hint: false, reprompts: 0, replays: 0,
-      scaffold: phase === "guided" ? "sound_dots" : "none", captures: [], repair: null, tap: null,
+      scaffold: phase === "guided" ? "sound_dots" : "none", heard_display: showHeard, captures: [], repair: null, tap: null,
       requeued: false, eligible_for_mastery: false,
     };
 
@@ -509,7 +532,7 @@ async function main() {
     telemetry.start({
       corpus_entry_id: "DEC-09",
       corpus_entry: "Decoding Knowledge › Speech › See, Say › See Word, Say Word",
-      phase, pattern: params.units ? null : pattern, units, passes, seed, resumes, word_bank: `words-cvc ${bank.version}`, lexicon: `word-reading-lexicon ${lexData.version}`,
+      phase, heard_display: showHeard, pattern: params.units ? null : pattern, units, passes, seed, resumes, word_bank: `words-cvc ${bank.version}`, lexicon: `word-reading-lexicon ${lexData.version}`,
       band: "K-1", latency_multiplier: 1.5, acceptable_ms: timing.acceptableMs, timeout_ms: timing.windowMs,
       response_mode: tapReason ? "tap" : "speech",
       corpus_deviations: tapReason ? [{ rule: "SR-9", reason: tapReason, replaces: "speech production", with: "Decoding › See, Hear, Tap (3 spoken words)" }] : [],
