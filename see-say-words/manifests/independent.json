@@ -1,0 +1,89 @@
+{
+  "id": "dec-09-see-say-words-cvc-independent",
+  "version": "1.0.0",
+  "schema": "Vision RP-2 activity manifest",
+  "launch": "see-say-words/index.html",
+  "launch_params": {
+    "phase": "guided | independent (the See, Say family has no model phase)",
+    "pattern": "cvc (default: drawn round-robin across the five short vowels) | vc | cvc-a | cvc-i | cvc-o | cvc-u | cvc-e",
+    "count": "3–7 words drawn from the pattern (default 5)",
+    "units": "optional: 3–7 comma-separated words from shared/data/words-cvc.json, overriding pattern/count",
+    "passes": "1 (default) or 2",
+    "speech": "off = the whole run uses the tap version (no microphone)",
+    "seed": "optional unsigned 32-bit seed for a reproducible run",
+    "hand": "right | left",
+    "sfx": "1 | 0",
+    "return": "optional URL to go to when the learner taps Done and no host is embedding the activity"
+  },
+  "corpus_entry_id": "DEC-09",
+  "corpus_entry": "Decoding Knowledge › Speech › See, Say › See Word, Say Word",
+  "target_skill": "reading a printed decodable word aloud (decoding, symbol → sound → word)",
+  "domain": "decoding",
+  "unit_type": "word",
+  "unit_group": "Word Units: VC/CVC short-vowel words, Grapheme:Phoneme Groups 1–2 (no q, no x)",
+  "word_bank": "../shared/data/words-cvc.json (143 words, approved by Otto 2026-11-22)",
+  "speech_lexicon": "../shared/data/word-reading-lexicon.json (draft: 202 words + recognizer variants)",
+  "modalities": [
+    "visual",
+    "speech",
+    "auditory"
+  ],
+  "response_modes": [
+    "speech (Web Speech API, half-duplex)"
+  ],
+  "fallback_response_modes": [
+    "tap: three spoken words, never printed (Decoding › See, Hear, Tap; SR-9) — per item after two unclear tries, for the run when the microphone is refused, the recognizer fails, or two items in a row are unclear"
+  ],
+  "requires_microphone": true,
+  "requires_stylus": false,
+  "band_default": "K-1",
+  "narration_manifest": "narration/manifest.json",
+  "assets": [
+    "../shared/data/words-cvc.json",
+    "../shared/data/word-reading-lexicon.json",
+    "../shared/sounds/manifest.json",
+    "../shared/sounds/otto/*.mp3",
+    "../hear-build-words/narration/audio/word_*.mp3",
+    "../shared/fonts/Andika-Regular.woff2"
+  ],
+  "telemetry_schema": "v1",
+  "telemetry_extensions": [
+    "outcome correct | incorrect | uncertain | no_response; final_outcome correct | repaired | together | shown | tap_correct | tap_incorrect | tap_no_response",
+    "heard, error_class (vowel | initial | final | reversal | insertion | omission | first_letter_guess | unrelated), error_position, decision_reason",
+    "captures[] (score, heard, rank, interim/final, confidence, onset, top 3 transcripts), correct_on_try, whole_hint, hints[], reprompts, replays, tap{options, choice, outcome}, echo"
+  ],
+  "evaluation": "Standard E-SPEECH: the word is accepted from any interim or final result at any rank; a misreading is scored incorrect only when both tries heard the same real word and the contrast is not ambiguous (final voicing, e/i before m or n); anything else unclear is uncertain and never an error (R-1..R-5, SR-1..SR-6).",
+  "corpus_deviations": [
+    {
+      "rule": "SR-9",
+      "deviation": "Conditional: when speech is unavailable or unclear the item is answered by tapping one of three spoken words (stamped on the item and, for whole-run tapping, in the start record).",
+      "reason": "the family's declared non-speech fallback"
+    },
+    {
+      "rule": "NA-6",
+      "deviation": "Words are Kokoro (af_heart, 0.9), shared with hear-build-words, until Otto records them.",
+      "reason": "Otto, 2026-12-14"
+    },
+    {
+      "rule": "VZ display spec",
+      "deviation": "Words are set in Andika, not drawn from the ball-and-stick stroke files.",
+      "reason": "the shared display module is not built yet"
+    }
+  ],
+  "latency": {
+    "skill_row": "PEDAGOGY M-6 decodable CVC ≤ 3 s",
+    "acceptable_ms": 4500,
+    "multiplier": 1.5,
+    "timeout_ms": 9000,
+    "note": "speech onset from the moment the microphone opens; never displayed"
+  },
+  "corpus_family": "Decoding Knowledge › Speech › See, Say",
+  "phase": "independent",
+  "scaffold": "none",
+  "est_duration_sec": 90,
+  "prerequisites": [
+    "letter-sound knowledge for the letters in the pattern (DEC-07 / ENC-01)",
+    "blending phonemes into a word (PHO-17)"
+  ],
+  "privacy": "The page records no audio. Speech goes to the browser's own recognizer (Google's in Chrome) while the microphone is on; the microphone is off whenever the page is talking (SR-10, PL-9)."
+}

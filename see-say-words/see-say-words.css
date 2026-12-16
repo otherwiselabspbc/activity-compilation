@@ -1,0 +1,49 @@
+/* See Word, Say Word (DEC-09). Shared tokens only (VZ-8); no red for an error (VZ-7, TN-1). */
+.ssw-area { display: flex; flex-direction: column; align-items: center; gap: clamp(14px, 3vmin, 28px); width: 100%; }
+
+.ssw-card {
+  display: flex; align-items: flex-start; justify-content: center; gap: 0;
+  background: var(--ol-card); border: 3px solid var(--ol-card-edge); border-radius: var(--ol-radius);
+  box-shadow: var(--ol-shadow); padding: 0.05em 0.5em 0.18em;
+  font-family: var(--ol-font); font-size: clamp(88px, 19vmin, 180px); line-height: 1; color: var(--ol-ink);
+  transition: border-color var(--ol-dur) var(--ol-ease), background var(--ol-dur) var(--ol-ease);
+}
+.ssw-card.is-confirm { border-color: var(--ol-sage); background: #f3f8f4; }
+.ssw-card.is-blend { border-color: var(--ol-sky); }
+
+.ssw-letter {
+  all: unset; position: relative; display: flex; flex-direction: column; align-items: center;
+  min-width: var(--ol-touch-min); padding: 0 0.015em 0.1em; border-radius: var(--ol-radius-sm);
+  cursor: default; transition: transform var(--ol-dur) var(--ol-ease), box-shadow var(--ol-dur) var(--ol-ease);
+}
+.ssw-letter:focus-visible { outline: 4px solid var(--ol-sky-soft); }
+.ssw-glyph { display: block; letter-spacing: 0; line-height: 1.3; } /* room for descenders (g, p, y) above the dot */
+.ssw-dot { width: 0.13em; height: 0.13em; border-radius: 50%; background: var(--ol-sky); opacity: 0.75; margin-top: 0.02em; cursor: pointer; }
+.ssw-letter:has(.ssw-dot) { cursor: pointer; }
+.ssw-letter.is-sounding { transform: translateY(-0.05em); box-shadow: 0 0 0 6px var(--ol-sky-soft); }
+.ssw-letter.is-sounding .ssw-dot { opacity: 1; transform: scale(1.3); }
+.ssw-letter.is-ringed { box-shadow: 0 0 0 5px var(--ol-clay); }
+
+/* Listening: a calm pulse, no countdown (R-9). */
+.ssw-mic { width: 56px; height: 56px; color: var(--ol-ink-faint); opacity: 0.35; transition: opacity var(--ol-dur) var(--ol-ease), color var(--ol-dur) var(--ol-ease); }
+.ssw-mic svg { width: 100%; height: 100%; }
+.ssw-mic.is-on { opacity: 1; color: var(--ol-sage); animation: ssw-pulse 1400ms var(--ol-ease) infinite alternate; }
+@keyframes ssw-pulse { from { transform: scale(1); } to { transform: scale(1.12); } }
+.ssw-area:has(.ssw-disc) .ssw-mic { display: none; }
+
+/* Tap step: three unprinted word discs (options are never printed, Otto 2026-11-22). */
+.ssw-options { display: flex; gap: clamp(20px, 5vmin, 48px); justify-content: center; flex-wrap: wrap; }
+.ssw-options:empty { display: none; }
+.ssw-disc {
+  all: unset; box-sizing: border-box; width: clamp(84px, 15vmin, 128px); height: clamp(84px, 15vmin, 128px);
+  border-radius: 50%; background: var(--ol-card); border: 3px solid var(--ol-card-edge); box-shadow: var(--ol-shadow);
+  display: grid; place-items: center; color: var(--ol-sky); cursor: pointer;
+  transition: transform var(--ol-dur) var(--ol-ease), border-color var(--ol-dur) var(--ol-ease), opacity var(--ol-dur) var(--ol-ease);
+}
+.ssw-disc svg { width: 42%; height: 42%; }
+.ssw-disc:focus-visible { outline: 4px solid var(--ol-sky-soft); outline-offset: 3px; }
+.ssw-disc.is-sounding { border-color: var(--ol-sky); transform: translateY(-4px); box-shadow: var(--ol-shadow-lift), 0 0 0 7px var(--ol-sky-soft); }
+.ssw-disc.is-highlight { border-color: var(--ol-sage); box-shadow: var(--ol-shadow-lift), 0 0 0 8px var(--ol-sage-soft); }
+.ssw-disc.is-confirm { border-color: var(--ol-sage); background: #f3f8f4; color: var(--ol-sage); }
+.ssw-disc.is-noted { border-color: var(--ol-plum); border-style: dashed; }
+.ssw-disc.is-dim { opacity: 0.4; }

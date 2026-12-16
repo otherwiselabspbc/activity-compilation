@@ -298,3 +298,165 @@ export function attemptLegacy({ listener, speak, windowMs = 6000, target, lex, l
     })();
   });
 }
+
+// ---------------------------------------------------------------- whole words (DEC-09 family)
+// Spec: Speech Capture Module Spec, applied to word reading. Whole words are the tractable case (Vision SR-1):
+// the browser's recognizer is built for words, so the target is accepted from any interim or final result at any
+// rank, and a misreading is named only when both attempts heard the same real word (R-1, R-2; Otto 2026-11-22).
+
+export async function loadWordLexicon(url) {
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`word lexicon: HTTP ${res.status}`);
+  return compileWordLexicon(await res.json());
+}
+
+export function compileWordLexicon(data) {
+  const words = new Set(data.words);
+  const variants = new Map(Object.entries(data.variants || {}));
+  for (const [v, w] of variants) if (!words.has(w)) throw new Error(`word lexicon: variant ${v} → ${w} is not a lexicon word`);
+  const amb = data.ambiguous || {};
+  const voicing = new Set((amb.final_voicing || []).flatMap(([a, b]) => [a + b, b + a]));
+  return { words, variants, fillers: new Set(data.fillers || []), voicing, eiNasal: !!amb.e_i_before_nasal };
+}
+
+const NUMBER_WORDS = { 10: "ten", 6: "six", 1: "one", 2: "two", 4: "four", 8: "eight" };
+
+/** Normalise one alternative into tokens: lower case, no punctuation, digits as words, variants mapped. */
+export function wordTokens(text, lex) {
+  const s = String(text ?? "").toLowerCase().replace(/\b([a-z])\.(?=[a-z]\.)/g, "$1").replace(/['’]/g, "")
+    .replace(/[^a-z0-9\s]/g, " ").replace(/\s+/g, " ").trim();
+  if (!s) return [];
+  return s.split(" ").map((t) => NUMBER_WORDS[t] || t).map((t) => lex.variants.get(t) || t);
+}
+
+/**
+ * Read one alternative. kind:
+ *   word       one reading (the last lexicon or unknown word that is not a filler): { word, known }
+ *   segmented  two or more single letters ("c a t") and no word: sounded out or spelled, not blended
+ *   fillers    only fillers ("um")
+ *   none       empty
+ */
+export function readWordAlternative(text, target, lex) {
+  const toks = wordTokens(text, lex);
+  if (!toks.length) return { kind: "none", tokens: toks };
+  if (toks.includes(target) && toks[toks.length - 1] === target) return { kind: "word", word: target, known: true, tokens: toks, sounded: toks.length > 1 && toks.slice(0, -1).every((t) => t.length === 1) };
+  const content = toks.filter((t) => t === target || !lex.fillers.has(t));
+  const singles = content.filter((t) => t.length === 1 && t !== target);
+  if (singles.length >= 2 && singles.length === content.length) return { kind: "segmented", tokens: toks };
+  if (!content.length) return { kind: "fillers", tokens: toks };
+  // Self-corrections end on the reading the child settled on: take the last word.
+  const known = [...content].reverse().find((t) => lex.words.has(t));
+  const word = known || content[content.length - 1];
+  return { kind: "word", word, known: !!known, tokens: toks, many: content.length > 1 };
+}
+
+/**
+ * How a misreading differs from the target, position by position (graphemes are single letters in VC/CVC).
+ * Returns { kind, position } with kind one of vowel | initial | final | reversal | insertion | omission |
+ * first_letter_guess | unrelated, and ambiguous: true for contrasts that are never scored as errors (R-5).
+ */
+export function classifyMisreading(heard, target, lex) {
+  const t = [...target], h = [...heard];
+  const VOWELS = new Set(["a", "e", "i", "o", "u"]);
+  const REV = new Set(["bd", "db", "bp", "pb", "dp", "pd", "qp", "pq", "bq", "qb", "dq", "qd"]);
+  if (h.length !== t.length) {
+    const kind = h.length > t.length ? "insertion" : "omission";
+    // The shorter must be the longer with one letter added/removed, otherwise it is a different word.
+    const [long, short] = h.length > t.length ? [h, t] : [t, h];
+    if (long.length - short.length === 1) for (let i = 0; i < long.length; i++) {
+      if ([...long.slice(0, i), ...long.slice(i + 1)].join("") === short.join("")) return { kind, position: i, ambiguous: false };
+    }
+    if (h[0] === t[0]) return { kind: "first_letter_guess", position: 1, ambiguous: false };
+    return { kind: "unrelated", position: null, ambiguous: false };
+  }
+  const diff = t.map((c, i) => (c === h[i] ? -1 : i)).filter((i) => i >= 0);
+  if (diff.length === 0) return { kind: "same", position: null, ambiguous: false };
+  if (diff.length === 1) {
+    const i = diff[0];
+    const pair = t[i] + h[i];
+    const last = i === t.length - 1;
+    const ambiguous = (last && lex.voicing.has(pair)) ||
+      (lex.eiNasal && VOWELS.has(t[i]) && ((t[i] === "e" && h[i] === "i") || (t[i] === "i" && h[i] === "e")) && ["m", "n"].includes(t[i + 1]));
+    if (REV.has(pair)) return { kind: "reversal", position: i, ambiguous };
+    if (VOWELS.has(t[i])) return { kind: "vowel", position: i, ambiguous };
+    return { kind: i === 0 ? "initial" : "final", position: i, ambiguous };
+  }
+  if (diff.length === 2 && t.length === 3 && t[0] === h[2] && t[2] === h[0] && t[1] === h[1]) return { kind: "reversal", position: 0, ambiguous: false }; // tip → pit
+  if (h[0] === t[0]) return { kind: "first_letter_guess", position: diff[0], ambiguous: false };
+  return { kind: "unrelated", position: null, ambiguous: false };
+}
+
+/**
+ * Score one attempt at reading `target` from all its captures. Returns { score, heard?, rank?, from?, confidence?,
+ * sounded? } with score one of: correct | different | segmented | no-word | silence.
+ */
+export function scoreWordAttempt(captures, target, lex) {
+  if (!captures.length) return { score: "silence", heard: null };
+  for (const c of captures) for (let i = 0; i < c.alts.length; i++) {
+    const r = readWordAlternative(c.alts[i].transcript, target, lex);
+    if (r.kind === "word" && r.word === target) return { score: "correct", heard: target, rank: i + 1, from: c.final ? "final" : "interim", confidence: num(c.alts[i].confidence), sounded: !!r.sounded };
+  }
+  const finals = captures.filter((c) => c.final);
+  const c = finals.length ? finals[finals.length - 1] : captures[captures.length - 1];
+  const top = c.alts[0] ? readWordAlternative(c.alts[0].transcript, target, lex) : { kind: "none" };
+  if (top.kind === "segmented") return { score: "segmented", heard: null };
+  if (top.kind === "word") return { score: "different", heard: top.word, known: top.known, confidence: num(c.alts[0].confidence), from: c.final ? "final" : "interim" };
+  return { score: "no-word", heard: null, transcript: (c.alts[0]?.transcript || "").slice(0, 40) };
+}
+
+/**
+ * Item decision from the scored speech attempts (item flow: attempt, neutral retry, decide).
+ *   correct      on either attempt
+ *   incorrect    both attempts heard the same real word, and the contrast is not an ambiguous one
+ *   no-response  silence on both
+ *   uncertain    anything else (never an error; the tap step follows) (R-1..R-4, SR-2)
+ */
+export function decideWordItem(attempts, target, lex) {
+  const [a1, a2] = attempts;
+  if (a1?.score === "correct") return { outcome: "correct", attempt: 1 };
+  if (!a2) return { outcome: "retry" };
+  if (a2.score === "correct") return { outcome: "correct", attempt: 2 };
+  if (a1.score === "different" && a2.score === "different" && a1.heard === a2.heard) {
+    const m = classifyMisreading(a2.heard, target, lex);
+    if (m.ambiguous) return { outcome: "uncertain", heard: a2.heard, reason: "ambiguous-contrast", misreading: m };
+    if (m.kind === "unrelated" && !a2.known) return { outcome: "uncertain", heard: a2.heard, reason: "out-of-set", misreading: m };
+    return { outcome: "incorrect", heard: a2.heard, known: !!a2.known, misreading: m, reason: "agreed" };
+  }
+  if (a1.score === "silence" && a2.score === "silence") return { outcome: "no-response" };
+  return { outcome: "uncertain", heard: a2.heard || a1.heard || null, reason: [a1.score, a2.score].join("+") };
+}
+
+/**
+ * One half-duplex attempt with a custom scorer (words, later phrases). Same turn-taking as attemptHalfDuplex:
+ * the listener is closed while speak() plays and opens the moment it ends; the try ends on a correct capture
+ * (interim or final), on the first final, on a fatal error, or when the window ends (+2 s once if an interim is
+ * still open). `interrupt` resolves early (a hint tap) with end "interrupted".
+ */
+export async function attemptWith({ listener, speak, windowMs = 9000, score, isCorrect, log = () => {}, onOpen, interrupt }) {
+  await listener.close();
+  if (speak) await speak();
+  return new Promise((resolve) => {
+    const caps = []; let onset = null; let done = false; let extended = false; let t0 = now();
+    const finish = (why) => {
+      if (done) return; done = true; clearTimeout(timer); listener.onEvent = () => {}; listener.close();
+      const s = !caps.length && onset != null && why !== "interrupted" ? { score: "no-word", heard: null, reason: "speech-without-result" } : score(caps);
+      resolve({ captures: caps, onset_ms: onset == null ? null : Math.round(onset - t0), end: why, score: s, fatal: why.startsWith("error:") ? why.slice(6) : null });
+    };
+    const expire = () => { if (!extended && caps.length && !caps.some((c) => c.final)) { extended = true; timer = setTimeout(expire, 2000); return; } finish("window"); };
+    let timer = setTimeout(expire, windowMs);
+    interrupt?.then?.(() => finish("interrupted"));
+    listener.onEvent = (ev) => {
+      log(ev);
+      if (ev.type === "start" && !caps.length && onset == null) { t0 = ev.t; onOpen?.(); }
+      if ((ev.type === "speechstart" || ev.type === "interim") && onset == null) onset = ev.t;
+      if (ev.type === "interim" || ev.type === "final") {
+        caps.push({ final: ev.type === "final", alts: ev.alts, t_ms: Math.round(ev.t - t0) });
+        if (isCorrect(caps[caps.length - 1])) return finish("correct");
+        if (ev.type === "final") return finish("final");
+      }
+      if (ev.type === "error" && FATAL.has(ev.error)) finish("error:" + ev.error);
+    };
+    listener.open();
+  });
+}
+const FATAL = new Set(["not-allowed", "service-not-allowed", "audio-capture", "network", "language-not-supported"]);

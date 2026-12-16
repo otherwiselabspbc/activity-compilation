@@ -1,0 +1,1778 @@
+{
+  "engine": "Kokoro-82M v1.0 ONNX q8 via kokoro-js (offline)",
+  "voice": "af_heart",
+  "speed": 0.9,
+  "sample_rate": 24000,
+  "format": "mp3 64 kbps mono",
+  "generated_at": "2026-12-16T18:07:13.344Z",
+  "utterances": [
+    {
+      "key": "again",
+      "text": "Say it again.",
+      "tts_text": "Say it again.",
+      "phoneme_mode": "misaki",
+      "phonemes": "sˈA ɪɾ əɡˈɛn.",
+      "duration_s": 1.16
+    },
+    {
+      "key": "done.3",
+      "text": "That's all three.",
+      "tts_text": "That's all three.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ˈɔl θɹˈi.",
+      "duration_s": 1.23
+    },
+    {
+      "key": "done.4",
+      "text": "That's all four.",
+      "tts_text": "That's all four.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ˈɔl fˈoɹ.",
+      "duration_s": 1.23
+    },
+    {
+      "key": "done.5",
+      "text": "That's all five.",
+      "tts_text": "That's all five.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ˈɔl fˈIv.",
+      "duration_s": 1.28
+    },
+    {
+      "key": "done.6",
+      "text": "That's all six.",
+      "tts_text": "That's all six.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ˈɔl sˈɪks.",
+      "duration_s": 1.31
+    },
+    {
+      "key": "done.7",
+      "text": "That's all seven.",
+      "tts_text": "That's all seven.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ˈɔl sˈɛvən.",
+      "duration_s": 1.32
+    },
+    {
+      "key": "heard.am",
+      "text": "That's am.",
+      "tts_text": "That's am.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðˈæts æm.",
+      "duration_s": 0.98
+    },
+    {
+      "key": "heard.an",
+      "text": "That's an.",
+      "tts_text": "That's an.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðˈæts æn.",
+      "duration_s": 1
+    },
+    {
+      "key": "heard.as",
+      "text": "That's as.",
+      "tts_text": "That's as.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðˈæts æz.",
+      "duration_s": 1.06
+    },
+    {
+      "key": "heard.at",
+      "text": "That's at.",
+      "tts_text": "That's at.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðˈæts æt.",
+      "duration_s": 1.02
+    },
+    {
+      "key": "heard.bad",
+      "text": "That's bad.",
+      "tts_text": "That's bad.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts bˈæd.",
+      "duration_s": 1.1
+    },
+    {
+      "key": "heard.bag",
+      "text": "That's bag.",
+      "tts_text": "That's bag.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts bˈæɡ.",
+      "duration_s": 1.1
+    },
+    {
+      "key": "heard.ban",
+      "text": "That's ban.",
+      "tts_text": "That's ban.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts bˈæn.",
+      "duration_s": 1.08
+    },
+    {
+      "key": "heard.bat",
+      "text": "That's bat.",
+      "tts_text": "That's bat.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts bˈæt.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.bed",
+      "text": "That's bed.",
+      "tts_text": "That's bed.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts bˈɛd.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.beg",
+      "text": "That's beg.",
+      "tts_text": "That's beg.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts bˈɛɡ.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.bet",
+      "text": "That's bet.",
+      "tts_text": "That's bet.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts bˈɛt.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.bib",
+      "text": "That's bib.",
+      "tts_text": "That's bib.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts bˈɪb.",
+      "duration_s": 1.06
+    },
+    {
+      "key": "heard.bid",
+      "text": "That's bid.",
+      "tts_text": "That's bid.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts bˈɪd.",
+      "duration_s": 1.06
+    },
+    {
+      "key": "heard.big",
+      "text": "That's big.",
+      "tts_text": "That's big.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts bˈɪɡ.",
+      "duration_s": 1.08
+    },
+    {
+      "key": "heard.bin",
+      "text": "That's bin.",
+      "tts_text": "That's bin.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts bˈɪn.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.bit",
+      "text": "That's bit.",
+      "tts_text": "That's bit.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts bˈɪt.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.bud",
+      "text": "That's bud.",
+      "tts_text": "That's bud.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts bˈʌd.",
+      "duration_s": 1.06
+    },
+    {
+      "key": "heard.bug",
+      "text": "That's bug.",
+      "tts_text": "That's bug.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts bˈʌɡ.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.bun",
+      "text": "That's bun.",
+      "tts_text": "That's bun.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts bˈʌn.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.bus",
+      "text": "That's bus.",
+      "tts_text": "That's bus.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts bˈʌs.",
+      "duration_s": 1.08
+    },
+    {
+      "key": "heard.but",
+      "text": "That's but.",
+      "tts_text": "That's but.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðˈæts bˌʌt.",
+      "duration_s": 1.1
+    },
+    {
+      "key": "heard.cab",
+      "text": "That's cab.",
+      "tts_text": "That's cab.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts kˈæb.",
+      "duration_s": 1.09
+    },
+    {
+      "key": "heard.can",
+      "text": "That's can.",
+      "tts_text": "That's can.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts kˈæn.",
+      "duration_s": 1.08
+    },
+    {
+      "key": "heard.cap",
+      "text": "That's cap.",
+      "tts_text": "That's cap.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts kˈæp.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.cat",
+      "text": "That's cat.",
+      "tts_text": "That's cat.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts kˈæt.",
+      "duration_s": 1.09
+    },
+    {
+      "key": "heard.cob",
+      "text": "That's cob.",
+      "tts_text": "That's cob.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts kˈɑb.",
+      "duration_s": 1.1
+    },
+    {
+      "key": "heard.cod",
+      "text": "That's cod.",
+      "tts_text": "That's cod.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts kˈɑd.",
+      "duration_s": 1.12
+    },
+    {
+      "key": "heard.cog",
+      "text": "That's cog.",
+      "tts_text": "That's cog.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts kˈɑɡ.",
+      "duration_s": 1.11
+    },
+    {
+      "key": "heard.cop",
+      "text": "That's cop.",
+      "tts_text": "That's cop.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts kˈɑp.",
+      "duration_s": 1.06
+    },
+    {
+      "key": "heard.cot",
+      "text": "That's cot.",
+      "tts_text": "That's cot.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts kˈɑt.",
+      "duration_s": 1.09
+    },
+    {
+      "key": "heard.cub",
+      "text": "That's cub.",
+      "tts_text": "That's cub.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts kˈʌb.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.cud",
+      "text": "That's cud.",
+      "tts_text": "That's cud.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts kˈʌd.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.cup",
+      "text": "That's cup.",
+      "tts_text": "That's cup.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts kˈʌp.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.cut",
+      "text": "That's cut.",
+      "tts_text": "That's cut.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts kˈʌt.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.dab",
+      "text": "That's dab.",
+      "tts_text": "That's dab.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts dˈæb.",
+      "duration_s": 1.12
+    },
+    {
+      "key": "heard.dad",
+      "text": "That's dad.",
+      "tts_text": "That's dad.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts dˈæd.",
+      "duration_s": 1.08
+    },
+    {
+      "key": "heard.dam",
+      "text": "That's dam.",
+      "tts_text": "That's dam.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts dˈæm.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.den",
+      "text": "That's den.",
+      "tts_text": "That's den.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts dˈɛn.",
+      "duration_s": 1.06
+    },
+    {
+      "key": "heard.did",
+      "text": "That's did.",
+      "tts_text": "That's did.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts dˈɪd.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.dig",
+      "text": "That's dig.",
+      "tts_text": "That's dig.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts dˈɪɡ.",
+      "duration_s": 1.04
+    },
+    {
+      "key": "heard.dim",
+      "text": "That's dim.",
+      "tts_text": "That's dim.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts dˈɪm.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.din",
+      "text": "That's din.",
+      "tts_text": "That's din.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts dˈɪn.",
+      "duration_s": 1.01
+    },
+    {
+      "key": "heard.dip",
+      "text": "That's dip.",
+      "tts_text": "That's dip.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts dˈɪp.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.dog",
+      "text": "That's dog.",
+      "tts_text": "That's dog.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts dˈɑɡ.",
+      "duration_s": 1.12
+    },
+    {
+      "key": "heard.dot",
+      "text": "That's dot.",
+      "tts_text": "That's dot.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts dˈɑt.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.dug",
+      "text": "That's dug.",
+      "tts_text": "That's dug.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts dˈʌɡ.",
+      "duration_s": 1.06
+    },
+    {
+      "key": "heard.fan",
+      "text": "That's fan.",
+      "tts_text": "That's fan.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts fˈæn.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.fed",
+      "text": "That's fed.",
+      "tts_text": "That's fed.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts fˈɛd.",
+      "duration_s": 1.04
+    },
+    {
+      "key": "heard.fib",
+      "text": "That's fib.",
+      "tts_text": "That's fib.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts fˈɪb.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.fig",
+      "text": "That's fig.",
+      "tts_text": "That's fig.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts fˈɪɡ.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.fin",
+      "text": "That's fin.",
+      "tts_text": "That's fin.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts fˈɪn.",
+      "duration_s": 1.04
+    },
+    {
+      "key": "heard.fit",
+      "text": "That's fit.",
+      "tts_text": "That's fit.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts fˈɪt.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.fog",
+      "text": "That's fog.",
+      "tts_text": "That's fog.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts fˈɑɡ.",
+      "duration_s": 1.12
+    },
+    {
+      "key": "heard.fun",
+      "text": "That's fun.",
+      "tts_text": "That's fun.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts fˈʌn.",
+      "duration_s": 1.03
+    },
+    {
+      "key": "heard.gap",
+      "text": "That's gap.",
+      "tts_text": "That's gap.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ɡˈæp.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.get",
+      "text": "That's get.",
+      "tts_text": "That's get.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ɡˈɛt.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.got",
+      "text": "That's got.",
+      "tts_text": "That's got.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ɡˈɑt.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.gum",
+      "text": "That's gum.",
+      "tts_text": "That's gum.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ɡˈʌm.",
+      "duration_s": 1.04
+    },
+    {
+      "key": "heard.gun",
+      "text": "That's gun.",
+      "tts_text": "That's gun.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ɡˈʌn.",
+      "duration_s": 1.04
+    },
+    {
+      "key": "heard.gut",
+      "text": "That's gut.",
+      "tts_text": "That's gut.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ɡˈʌt.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.had",
+      "text": "That's had.",
+      "tts_text": "That's had.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðˈæts hˌæd.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.ham",
+      "text": "That's ham.",
+      "tts_text": "That's ham.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts hˈæm.",
+      "duration_s": 1.06
+    },
+    {
+      "key": "heard.has",
+      "text": "That's has.",
+      "tts_text": "That's has.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts hˈæz.",
+      "duration_s": 1.1
+    },
+    {
+      "key": "heard.hat",
+      "text": "That's hat.",
+      "tts_text": "That's hat.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts hˈæt.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.hem",
+      "text": "That's hem.",
+      "tts_text": "That's hem.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts hˈɛm.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.hen",
+      "text": "That's hen.",
+      "tts_text": "That's hen.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts hˈɛn.",
+      "duration_s": 1.04
+    },
+    {
+      "key": "heard.hid",
+      "text": "That's hid.",
+      "tts_text": "That's hid.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts hˈɪd.",
+      "duration_s": 1.04
+    },
+    {
+      "key": "heard.him",
+      "text": "That's him.",
+      "tts_text": "That's him.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðˈæts hˌɪm.",
+      "duration_s": 1.1
+    },
+    {
+      "key": "heard.hip",
+      "text": "That's hip.",
+      "tts_text": "That's hip.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts hˈɪp.",
+      "duration_s": 1.04
+    },
+    {
+      "key": "heard.hit",
+      "text": "That's hit.",
+      "tts_text": "That's hit.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts hˈɪt.",
+      "duration_s": 1.04
+    },
+    {
+      "key": "heard.hog",
+      "text": "That's hog.",
+      "tts_text": "That's hog.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts hˈɑɡ.",
+      "duration_s": 1.09
+    },
+    {
+      "key": "heard.hop",
+      "text": "That's hop.",
+      "tts_text": "That's hop.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts hˈɑp.",
+      "duration_s": 1.04
+    },
+    {
+      "key": "heard.hot",
+      "text": "That's hot.",
+      "tts_text": "That's hot.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts hˈɑt.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.hub",
+      "text": "That's hub.",
+      "tts_text": "That's hub.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts hˈʌb.",
+      "duration_s": 1.06
+    },
+    {
+      "key": "heard.hug",
+      "text": "That's hug.",
+      "tts_text": "That's hug.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts hˈʌɡ.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.hum",
+      "text": "That's hum.",
+      "tts_text": "That's hum.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts hˈʌm.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.hut",
+      "text": "That's hut.",
+      "tts_text": "That's hut.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts hˈʌt.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.if",
+      "text": "That's if.",
+      "tts_text": "That's if.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðˈæts ɪf.",
+      "duration_s": 1.01
+    },
+    {
+      "key": "heard.in",
+      "text": "That's in.",
+      "tts_text": "That's in.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ˈɪn.",
+      "duration_s": 0.97
+    },
+    {
+      "key": "heard.is",
+      "text": "That's is.",
+      "tts_text": "That's is.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðˈæts ɪz.",
+      "duration_s": 1.03
+    },
+    {
+      "key": "heard.it",
+      "text": "That's it.",
+      "tts_text": "That's it.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðætsˈɪt.",
+      "duration_s": 1.06
+    },
+    {
+      "key": "heard.jab",
+      "text": "That's jab.",
+      "tts_text": "That's jab.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ʤˈæb.",
+      "duration_s": 1.16
+    },
+    {
+      "key": "heard.jam",
+      "text": "That's jam.",
+      "tts_text": "That's jam.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ʤˈæm.",
+      "duration_s": 1.09
+    },
+    {
+      "key": "heard.jet",
+      "text": "That's jet.",
+      "tts_text": "That's jet.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ʤˈɛt.",
+      "duration_s": 1.08
+    },
+    {
+      "key": "heard.jig",
+      "text": "That's jig.",
+      "tts_text": "That's jig.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ʤˈɪɡ.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.job",
+      "text": "That's job.",
+      "tts_text": "That's job.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ʤˈɑb.",
+      "duration_s": 1.08
+    },
+    {
+      "key": "heard.jog",
+      "text": "That's jog.",
+      "tts_text": "That's jog.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ʤˈɑɡ.",
+      "duration_s": 1.12
+    },
+    {
+      "key": "heard.jug",
+      "text": "That's jug.",
+      "tts_text": "That's jug.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ʤˈʌɡ.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.keg",
+      "text": "That's keg.",
+      "tts_text": "That's keg.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts kˈɛɡ.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.kid",
+      "text": "That's kid.",
+      "tts_text": "That's kid.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts kˈɪd.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.kin",
+      "text": "That's kin.",
+      "tts_text": "That's kin.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts kˈɪn.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.kit",
+      "text": "That's kit.",
+      "tts_text": "That's kit.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts kˈɪt.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.lab",
+      "text": "That's lab.",
+      "tts_text": "That's lab.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts lˈæb.",
+      "duration_s": 1.08
+    },
+    {
+      "key": "heard.lag",
+      "text": "That's lag.",
+      "tts_text": "That's lag.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts lˈæɡ.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.lap",
+      "text": "That's lap.",
+      "tts_text": "That's lap.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts lˈæp.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.led",
+      "text": "That's led.",
+      "tts_text": "That's led.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts lˈɛd.",
+      "duration_s": 1.03
+    },
+    {
+      "key": "heard.leg",
+      "text": "That's leg.",
+      "tts_text": "That's leg.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts lˈɛɡ.",
+      "duration_s": 1.04
+    },
+    {
+      "key": "heard.let",
+      "text": "That's let.",
+      "tts_text": "That's let.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts lˈɛt.",
+      "duration_s": 1.04
+    },
+    {
+      "key": "heard.lid",
+      "text": "That's lid.",
+      "tts_text": "That's lid.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts lˈɪd.",
+      "duration_s": 1.03
+    },
+    {
+      "key": "heard.lip",
+      "text": "That's lip.",
+      "tts_text": "That's lip.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts lˈɪp.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.lit",
+      "text": "That's lit.",
+      "tts_text": "That's lit.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts lˈɪt.",
+      "duration_s": 1.03
+    },
+    {
+      "key": "heard.log",
+      "text": "That's log.",
+      "tts_text": "That's log.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts lˈɔɡ.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.lot",
+      "text": "That's lot.",
+      "tts_text": "That's lot.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts lˈɑt.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.lug",
+      "text": "That's lug.",
+      "tts_text": "That's lug.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts lˈʌɡ.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.mad",
+      "text": "That's mad.",
+      "tts_text": "That's mad.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts mˈæd.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.man",
+      "text": "That's man.",
+      "tts_text": "That's man.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts mˈæn.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.map",
+      "text": "That's map.",
+      "tts_text": "That's map.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts mˈæp.",
+      "duration_s": 1.06
+    },
+    {
+      "key": "heard.mat",
+      "text": "That's mat.",
+      "tts_text": "That's mat.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts mˈæt.",
+      "duration_s": 1.06
+    },
+    {
+      "key": "heard.men",
+      "text": "That's men.",
+      "tts_text": "That's men.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts mˈɛn.",
+      "duration_s": 1.03
+    },
+    {
+      "key": "heard.met",
+      "text": "That's met.",
+      "tts_text": "That's met.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts mˈɛt.",
+      "duration_s": 1.02
+    },
+    {
+      "key": "heard.mid",
+      "text": "That's mid.",
+      "tts_text": "That's mid.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts mˈɪd.",
+      "duration_s": 1.02
+    },
+    {
+      "key": "heard.mom",
+      "text": "That's mom.",
+      "tts_text": "That's mom.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts mˈɑm.",
+      "duration_s": 1.04
+    },
+    {
+      "key": "heard.mop",
+      "text": "That's mop.",
+      "tts_text": "That's mop.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts mˈɑp.",
+      "duration_s": 1.06
+    },
+    {
+      "key": "heard.mud",
+      "text": "That's mud.",
+      "tts_text": "That's mud.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts mˈʌd.",
+      "duration_s": 1.03
+    },
+    {
+      "key": "heard.mug",
+      "text": "That's mug.",
+      "tts_text": "That's mug.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts mˈʌɡ.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.nag",
+      "text": "That's nag.",
+      "tts_text": "That's nag.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts nˈæɡ.",
+      "duration_s": 1.1
+    },
+    {
+      "key": "heard.nap",
+      "text": "That's nap.",
+      "tts_text": "That's nap.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts nˈæp.",
+      "duration_s": 1.08
+    },
+    {
+      "key": "heard.net",
+      "text": "That's net.",
+      "tts_text": "That's net.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts nˈɛt.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.nip",
+      "text": "That's nip.",
+      "tts_text": "That's nip.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts nˈɪp.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.nod",
+      "text": "That's nod.",
+      "tts_text": "That's nod.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts nˈɑd.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.not",
+      "text": "That's not.",
+      "tts_text": "That's not.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts nˈɑt.",
+      "duration_s": 1.06
+    },
+    {
+      "key": "heard.nut",
+      "text": "That's nut.",
+      "tts_text": "That's nut.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts nˈʌt.",
+      "duration_s": 1.04
+    },
+    {
+      "key": "heard.on",
+      "text": "That's on.",
+      "tts_text": "That's on.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ˈɔn.",
+      "duration_s": 1.04
+    },
+    {
+      "key": "heard.ox",
+      "text": "That's ox.",
+      "tts_text": "That's ox.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ˈɑks.",
+      "duration_s": 1.09
+    },
+    {
+      "key": "heard.pad",
+      "text": "That's pad.",
+      "tts_text": "That's pad.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts pˈæd.",
+      "duration_s": 1.1
+    },
+    {
+      "key": "heard.pan",
+      "text": "That's pan.",
+      "tts_text": "That's pan.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts pˈæn.",
+      "duration_s": 1.09
+    },
+    {
+      "key": "heard.pat",
+      "text": "That's pat.",
+      "tts_text": "That's pat.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts pˈæt.",
+      "duration_s": 1.09
+    },
+    {
+      "key": "heard.peg",
+      "text": "That's peg.",
+      "tts_text": "That's peg.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts pˈɛɡ.",
+      "duration_s": 1.09
+    },
+    {
+      "key": "heard.pen",
+      "text": "That's pen.",
+      "tts_text": "That's pen.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts pˈɛn.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.pet",
+      "text": "That's pet.",
+      "tts_text": "That's pet.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts pˈɛt.",
+      "duration_s": 1.06
+    },
+    {
+      "key": "heard.pig",
+      "text": "That's pig.",
+      "tts_text": "That's pig.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts pˈɪɡ.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.pin",
+      "text": "That's pin.",
+      "tts_text": "That's pin.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts pˈɪn.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.pip",
+      "text": "That's pip.",
+      "tts_text": "That's pip.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts pˈɪp.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.pit",
+      "text": "That's pit.",
+      "tts_text": "That's pit.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts pˈɪt.",
+      "duration_s": 1.09
+    },
+    {
+      "key": "heard.pod",
+      "text": "That's pod.",
+      "tts_text": "That's pod.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts pˈɑd.",
+      "duration_s": 1.12
+    },
+    {
+      "key": "heard.pop",
+      "text": "That's pop.",
+      "tts_text": "That's pop.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts pˈɑp.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.pot",
+      "text": "That's pot.",
+      "tts_text": "That's pot.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts pˈɑt.",
+      "duration_s": 1.09
+    },
+    {
+      "key": "heard.pug",
+      "text": "That's pug.",
+      "tts_text": "That's pug.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts pˈʌɡ.",
+      "duration_s": 1.09
+    },
+    {
+      "key": "heard.pun",
+      "text": "That's pun.",
+      "tts_text": "That's pun.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts pˈʌn.",
+      "duration_s": 1.08
+    },
+    {
+      "key": "heard.pup",
+      "text": "That's pup.",
+      "tts_text": "That's pup.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts pˈʌp.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.rag",
+      "text": "That's rag.",
+      "tts_text": "That's rag.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ɹˈæɡ.",
+      "duration_s": 1.09
+    },
+    {
+      "key": "heard.ram",
+      "text": "That's ram.",
+      "tts_text": "That's ram.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ɹˈæm.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.ran",
+      "text": "That's ran.",
+      "tts_text": "That's ran.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ɹˈæn.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.rap",
+      "text": "That's rap.",
+      "tts_text": "That's rap.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ɹˈæp.",
+      "duration_s": 1.06
+    },
+    {
+      "key": "heard.rat",
+      "text": "That's rat.",
+      "tts_text": "That's rat.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ɹˈæt.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.red",
+      "text": "That's red.",
+      "tts_text": "That's red.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ɹˈɛd.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.rib",
+      "text": "That's rib.",
+      "tts_text": "That's rib.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ɹˈɪb.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.rid",
+      "text": "That's rid.",
+      "tts_text": "That's rid.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ɹˈɪd.",
+      "duration_s": 1.04
+    },
+    {
+      "key": "heard.rig",
+      "text": "That's rig.",
+      "tts_text": "That's rig.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ɹˈɪɡ.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.rim",
+      "text": "That's rim.",
+      "tts_text": "That's rim.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ɹˈɪm.",
+      "duration_s": 1.04
+    },
+    {
+      "key": "heard.rip",
+      "text": "That's rip.",
+      "tts_text": "That's rip.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ɹˈɪp.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.rob",
+      "text": "That's rob.",
+      "tts_text": "That's rob.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ɹˈɑb.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.rod",
+      "text": "That's rod.",
+      "tts_text": "That's rod.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ɹˈɑd.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.rot",
+      "text": "That's rot.",
+      "tts_text": "That's rot.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ɹˈɑt.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.rub",
+      "text": "That's rub.",
+      "tts_text": "That's rub.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ɹˈʌb.",
+      "duration_s": 1.04
+    },
+    {
+      "key": "heard.rug",
+      "text": "That's rug.",
+      "tts_text": "That's rug.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ɹˈʌɡ.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.run",
+      "text": "That's run.",
+      "tts_text": "That's run.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ɹˈʌn.",
+      "duration_s": 1.03
+    },
+    {
+      "key": "heard.rut",
+      "text": "That's rut.",
+      "tts_text": "That's rut.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ɹˈʌt.",
+      "duration_s": 1.04
+    },
+    {
+      "key": "heard.sad",
+      "text": "That's sad.",
+      "tts_text": "That's sad.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts sˈæd.",
+      "duration_s": 1.09
+    },
+    {
+      "key": "heard.sag",
+      "text": "That's sag.",
+      "tts_text": "That's sag.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts sˈæɡ.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.sap",
+      "text": "That's sap.",
+      "tts_text": "That's sap.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts sˈæp.",
+      "duration_s": 1.06
+    },
+    {
+      "key": "heard.sat",
+      "text": "That's sat.",
+      "tts_text": "That's sat.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts sˈæt.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.set",
+      "text": "That's set.",
+      "tts_text": "That's set.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts sˈɛt.",
+      "duration_s": 1.02
+    },
+    {
+      "key": "heard.sin",
+      "text": "That's sin.",
+      "tts_text": "That's sin.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts sˈɪn.",
+      "duration_s": 1.03
+    },
+    {
+      "key": "heard.sip",
+      "text": "That's sip.",
+      "tts_text": "That's sip.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts sˈɪp.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.sit",
+      "text": "That's sit.",
+      "tts_text": "That's sit.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts sˈɪt.",
+      "duration_s": 1.06
+    },
+    {
+      "key": "heard.sob",
+      "text": "That's sob.",
+      "tts_text": "That's sob.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts sˈɑb.",
+      "duration_s": 1.08
+    },
+    {
+      "key": "heard.sub",
+      "text": "That's sub.",
+      "tts_text": "That's sub.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts sˈʌb.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.sum",
+      "text": "That's sum.",
+      "tts_text": "That's sum.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts sˈʌm.",
+      "duration_s": 1.01
+    },
+    {
+      "key": "heard.sun",
+      "text": "That's sun.",
+      "tts_text": "That's sun.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts sˈʌn.",
+      "duration_s": 1.01
+    },
+    {
+      "key": "heard.sup",
+      "text": "That's sup.",
+      "tts_text": "That's sup.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts sˈʌp.",
+      "duration_s": 1.01
+    },
+    {
+      "key": "heard.tab",
+      "text": "That's tab.",
+      "tts_text": "That's tab.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts tˈæb.",
+      "duration_s": 1.09
+    },
+    {
+      "key": "heard.tag",
+      "text": "That's tag.",
+      "tts_text": "That's tag.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts tˈæɡ.",
+      "duration_s": 1.1
+    },
+    {
+      "key": "heard.tan",
+      "text": "That's tan.",
+      "tts_text": "That's tan.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts tˈæn.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.tap",
+      "text": "That's tap.",
+      "tts_text": "That's tap.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts tˈæp.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.ten",
+      "text": "That's ten.",
+      "tts_text": "That's ten.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts tˈɛn.",
+      "duration_s": 1.08
+    },
+    {
+      "key": "heard.tin",
+      "text": "That's tin.",
+      "tts_text": "That's tin.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts tˈɪn.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.tip",
+      "text": "That's tip.",
+      "tts_text": "That's tip.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts tˈɪp.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.top",
+      "text": "That's top.",
+      "tts_text": "That's top.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts tˈɑp.",
+      "duration_s": 1.09
+    },
+    {
+      "key": "heard.tot",
+      "text": "That's tot.",
+      "tts_text": "That's tot.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts tˈɑt.",
+      "duration_s": 1.09
+    },
+    {
+      "key": "heard.tub",
+      "text": "That's tub.",
+      "tts_text": "That's tub.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts tˈʌb.",
+      "duration_s": 1.1
+    },
+    {
+      "key": "heard.tug",
+      "text": "That's tug.",
+      "tts_text": "That's tug.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts tˈʌɡ.",
+      "duration_s": 1.09
+    },
+    {
+      "key": "heard.up",
+      "text": "That's up.",
+      "tts_text": "That's up.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ˈʌp.",
+      "duration_s": 0.98
+    },
+    {
+      "key": "heard.us",
+      "text": "That's us.",
+      "tts_text": "That's us.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðˈæts ˌʌs.",
+      "duration_s": 1.04
+    },
+    {
+      "key": "heard.van",
+      "text": "That's van.",
+      "tts_text": "That's van.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts vˈæn.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.vat",
+      "text": "That's vat.",
+      "tts_text": "That's vat.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts vˈæt.",
+      "duration_s": 1.08
+    },
+    {
+      "key": "heard.vet",
+      "text": "That's vet.",
+      "tts_text": "That's vet.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts vˈɛt.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "heard.wag",
+      "text": "That's wag.",
+      "tts_text": "That's wag.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts wˈæɡ.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.web",
+      "text": "That's web.",
+      "tts_text": "That's web.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts wˈɛb.",
+      "duration_s": 1.06
+    },
+    {
+      "key": "heard.wed",
+      "text": "That's wed.",
+      "tts_text": "That's wed.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts wˈɛd.",
+      "duration_s": 1.04
+    },
+    {
+      "key": "heard.wet",
+      "text": "That's wet.",
+      "tts_text": "That's wet.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts wˈɛt.",
+      "duration_s": 1.04
+    },
+    {
+      "key": "heard.wig",
+      "text": "That's wig.",
+      "tts_text": "That's wig.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts wˈɪɡ.",
+      "duration_s": 1.04
+    },
+    {
+      "key": "heard.win",
+      "text": "That's win.",
+      "tts_text": "That's win.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts wˈɪn.",
+      "duration_s": 0.99
+    },
+    {
+      "key": "heard.wit",
+      "text": "That's wit.",
+      "tts_text": "That's wit.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts wˈɪt.",
+      "duration_s": 1.04
+    },
+    {
+      "key": "heard.yak",
+      "text": "That's yak.",
+      "tts_text": "That's yak.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts jˈæk.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.yam",
+      "text": "That's yam.",
+      "tts_text": "That's yam.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts jˈæm.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.yap",
+      "text": "That's yap.",
+      "tts_text": "That's yap.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts jˈæp.",
+      "duration_s": 1.1
+    },
+    {
+      "key": "heard.yes",
+      "text": "That's yes.",
+      "tts_text": "That's yes.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts jˈɛs.",
+      "duration_s": 1.11
+    },
+    {
+      "key": "heard.yet",
+      "text": "That's yet.",
+      "tts_text": "That's yet.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts jˈɛt.",
+      "duration_s": 1.07
+    },
+    {
+      "key": "heard.zag",
+      "text": "That's zag.",
+      "tts_text": "That's zag.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts zˈæɡ.",
+      "duration_s": 1.11
+    },
+    {
+      "key": "heard.zap",
+      "text": "That's zap.",
+      "tts_text": "That's zap.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts zˈæp.",
+      "duration_s": 1.06
+    },
+    {
+      "key": "heard.zip",
+      "text": "That's zip.",
+      "tts_text": "That's zip.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts zˈɪp.",
+      "duration_s": 1.05
+    },
+    {
+      "key": "intro",
+      "text": "Read each word out loud.",
+      "tts_text": "Read each word out loud.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ɹˈid ˈiʧ wˈɜɹd ˈWt lˈWd.",
+      "duration_s": 1.75
+    },
+    {
+      "key": "intro_tap",
+      "text": "Listen, then tap the word you see.",
+      "tts_text": "Listen, then tap the word you see.",
+      "phoneme_mode": "misaki",
+      "phonemes": "lˈɪsən, ðˈɛn tˈæp ðə wˈɜɹd ju sˈi.",
+      "duration_s": 2.2
+    },
+    {
+      "key": "listen",
+      "text": "Listen to the sounds.",
+      "tts_text": "Listen to the sounds.",
+      "phoneme_mode": "misaki",
+      "phonemes": "lˈɪsən tə ðə sˈWndz.",
+      "duration_s": 1.5
+    },
+    {
+      "key": "look",
+      "text": "Look at every letter.",
+      "tts_text": "Look at every letter.",
+      "phoneme_mode": "misaki",
+      "phonemes": "lˈʊk æɾ ˈɛvɹi lˈɛɾəɹ.",
+      "duration_s": 1.47
+    },
+    {
+      "key": "prompt",
+      "text": "Read the word.",
+      "tts_text": "Read the word.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ɹˈid ðə wˈɜɹd.",
+      "duration_s": 1.23
+    },
+    {
+      "key": "reread",
+      "text": "Read it again.",
+      "tts_text": "Read it again.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ɹˈid ɪɾ əɡˈɛn.",
+      "duration_s": 1.16
+    },
+    {
+      "key": "stop_now",
+      "text": "That's all for now.",
+      "tts_text": "That's all for now.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ˈɔl fɔɹ nˈW.",
+      "duration_s": 1.31
+    },
+    {
+      "key": "switch_tap",
+      "text": "We'll tap the words instead.",
+      "tts_text": "We'll tap the words instead.",
+      "phoneme_mode": "misaki",
+      "phonemes": "wil tˈæp ðə wˈɜɹdz ɪnstˈɛd.",
+      "duration_s": 1.76
+    },
+    {
+      "key": "tap_it",
+      "text": "Tap it.",
+      "tts_text": "Tap it.",
+      "phoneme_mode": "misaki",
+      "phonemes": "tˈæp ɪt.",
+      "duration_s": 1.01
+    },
+    {
+      "key": "tap_prompt",
+      "text": "Tap the word you see.",
+      "tts_text": "Tap the word you see.",
+      "phoneme_mode": "misaki",
+      "phonemes": "tˈæp ðə wˈɜɹd ju sˈi.",
+      "duration_s": 1.48
+    },
+    {
+      "key": "together",
+      "text": "Let's do it together.",
+      "tts_text": "Let's do it together.",
+      "phoneme_mode": "misaki",
+      "phonemes": "lˈɛts dˈu ɪt təɡˈɛðəɹ.",
+      "duration_s": 1.48
+    },
+    {
+      "key": "whole",
+      "text": "Say the whole word.",
+      "tts_text": "Say the whole word.",
+      "phoneme_mode": "misaki",
+      "phonemes": "sˈA ðə hˈOl wˈɜɹd.",
+      "duration_s": 1.31
+    },
+    {
+      "key": "your_turn",
+      "text": "Your turn.",
+      "tts_text": "Your turn.",
+      "phoneme_mode": "misaki",
+      "phonemes": "jʊɹ tˈɜɹn.",
+      "duration_s": 1.04
+    }
+  ]
+}
