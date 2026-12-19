@@ -63,13 +63,18 @@ async function main() {
     ? Object.fromEntries(Object.entries(TIMING).map(([k, v]) => [k, /ceiling|Cap/.test(k) ? v : Math.max(30, Math.round(v * 0.1))]))
     : TIMING;
 
-  const [bank, soundManifest, lexData] = await Promise.all([
+  const [bank, soundManifest, lexData, excludedData] = await Promise.all([
     fetch("../shared/data/words-cvc.json").then((r) => r.json()),
     fetch("../shared/sounds/manifest.json").then((r) => r.json()),
     fetch("../shared/data/word-reading-lexicon.json").then((r) => r.json()),
+    fetch("../shared/data/speech-excluded-words.json").then((r) => r.json()),
   ]);
   const lex = compileWordLexicon(lexData);
-  const allowed = new Set(Object.keys(bank.words));
+  // Words the current speech set-up can't catch are never targets here (shared/data/speech-excluded-words.json,
+  // Otto 2026-12-19). They stay in the lexicon, so a child who says one is still understood, and as spoken tap options.
+  const excluded = new Set(Object.keys(excludedData.words));
+  const allowed = new Set(Object.keys(bank.words).filter((w) => !excluded.has(w)));
+  const patternWords = (p) => bank.patterns[p].words.filter((w) => allowed.has(w));
   const cvcPatterns = Object.keys(bank.patterns).filter((p) => p.startsWith("cvc-"));
   const phase = PHASES.has(params.phase) ? params.phase : "guided";
   // heard=1 (guided only, Otto 2026-12-16): a box beside the word shows the word the recognizer heard, so the
@@ -87,8 +92,8 @@ async function main() {
   // Units: an explicit list, one pattern, or "cvc" = drawn round-robin across the five short vowels.
   function drawUnits() {
     const r = makeRng(seed);
-    if (pattern !== "cvc") return r.shuffle(bank.patterns[pattern].words).slice(0, count);
-    const pools = r.shuffle(cvcPatterns).map((p) => r.shuffle(bank.patterns[p].words));
+    if (pattern !== "cvc") return r.shuffle(patternWords(pattern)).slice(0, count);
+    const pools = r.shuffle(cvcPatterns).map((p) => r.shuffle(patternWords(p)));
     return Array.from({ length: count }, (_, i) => pools[i % pools.length][Math.floor(i / pools.length)]);
   }
   const units = saved?.units ?? (params.units ? parseUnits(params.units, allowed, { min: 3, max: 7 }) : drawUnits());
@@ -532,7 +537,7 @@ async function main() {
     telemetry.start({
       corpus_entry_id: "DEC-09",
       corpus_entry: "Decoding Knowledge › Speech › See, Say › See Word, Say Word",
-      phase, heard_display: showHeard, pattern: params.units ? null : pattern, units, passes, seed, resumes, word_bank: `words-cvc ${bank.version}`, lexicon: `word-reading-lexicon ${lexData.version}`,
+      phase, heard_display: showHeard, speech_excluded: [...excluded], speech_excluded_version: excludedData.version, pattern: params.units ? null : pattern, units, passes, seed, resumes, word_bank: `words-cvc ${bank.version}`, lexicon: `word-reading-lexicon ${lexData.version}`,
       band: "K-1", latency_multiplier: 1.5, acceptable_ms: timing.acceptableMs, timeout_ms: timing.windowMs,
       response_mode: tapReason ? "tap" : "speech",
       corpus_deviations: tapReason ? [{ rule: "SR-9", reason: tapReason, replaces: "speech production", with: "Decoding › See, Hear, Tap (3 spoken words)" }] : [],

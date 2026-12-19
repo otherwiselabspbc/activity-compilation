@@ -30,6 +30,7 @@ shared/                        the shared component library (Vision VZ-8, RP-10)
   data/words-cvc.json          Word Units: 143 VC/CVC short-vowel words with their sound IDs (approved 2026-11-22)
   sounds/                      Otto's recorded letter sounds, level-matched (manifest.json, levels.json)
   js/speech-capture.js         speech listener + letter-name and whole-word scorers (Speech Capture Module Spec); speech-bench/ tests it
+  data/speech-excluded-words.json  words the current speech set-up can't catch: never targets the child must SAY
   data/word-reading-lexicon.json  words a reader may say for a bank word + recognizer variants (son→sun) + ambiguous contrasts
   fonts/                       Andika (SIL OFL): single-story a and g, designed for literacy learners
   data/letters-group1.json     Target Units Letter Group 1: names, key words, confusions, shape lines
@@ -126,3 +127,11 @@ verifies that Chromium decodes every preloaded clip.
 4. Author every spoken line in the narration manifest (`A-8`: one clause, ≤ 8 words for K–1, imperative, identical
    wording for an identical interaction), record and check the audio, then test headless.
 5. Add the row to `README.md`. Cite rule IDs in comments and commit messages so the rationale survives.
+
+## Words the speech set-up can't catch
+
+`shared/data/speech-excluded-words.json` lists words the current recognizer does not pick up (found by testing, with
+date, who found it, where and the symptom). Any activity where the child must **say** a word reads this file and never
+uses a listed word as a target. Activities where only the page says the word (tiles, tapping, listening) keep it.
+To add a word, add an entry and bump `version`; nothing else changes. Decided by Otto, 2026-12-19, for the
+demonstration stage; recheck the list whenever the recognizer or set-up changes.

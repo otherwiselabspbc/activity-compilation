@@ -1,0 +1,10 @@
+{
+ "schema": "speech-excluded-words/v1",
+ "version": "1.0.0",
+ "note": "Words the current speech set-up (Chrome's Web Speech recognizer, half-duplex, continuous sessions) does not pick up reliably. Activities where the CHILD must say a word never use these as targets. Activities where only the page says the word (tiles, tap, listening) keep them. This is a demonstration-stage workaround, decided by Otto 2026-12-16/19; recheck when the recognizer or set-up changes.",
+ "setup": "Chrome on Windows, Web Speech API (cloud), en-US, see-say-words with heard=1",
+ "words": {
+  "let": { "added": "2026-12-19", "by": "Otto", "found_in": "see-say-words (DEC-09)", "symptom": "nothing registered in the heard box (two sessions)" },
+  "lit": { "added": "2026-12-19", "by": "Otto", "found_in": "see-say-words (DEC-09)", "symptom": "nothing registered in the heard box" }
+ }
+}
