@@ -30,6 +30,9 @@ scorer read from each interim and final result, letters that differ from the pri
 sage when the reading matches; sounded-out letters show as "c a t". It clears when the microphone opens for a new try.
 `heard_display: true` is stamped on the start record and every item.
 
+**Words speech can't catch.** Targets never include words in `shared/data/speech-excluded-words.json` (let, lit so
+far; Otto 2026-12-19), whether drawn or listed in `units=`. They stay in the lexicon and can still be spoken tap options.
+
 ## Scoring (shared/js/speech-capture.js, word section)
 
 - `wordTokens`: lower case, punctuation dropped, digits as words, recognizer variants mapped (son→sun, 10→ten, U.S.→us,

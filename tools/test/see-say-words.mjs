@@ -224,6 +224,24 @@ try {
     check("H: no heard box in the independent phase", (await page.$(".ssw-heard")) === null);
     await page.close();
   }
+  // I. Excluded words (shared/data/speech-excluded-words.json) are never targets, even when asked for or drawn.
+  {
+    const excluded = Object.keys(JSON.parse(fs.readFileSync(path.join(root, "shared/data/speech-excluded-words.json"), "utf8")).words);
+    const drawn = [];
+    for (const seed of [1, 2, 3, 4, 5, 6]) {
+      const { page, events } = await open(browser, base, `fast=1&narration=text&seed=${seed}&phase=guided&pattern=cvc-e&count=7`, {});
+      await page.waitForSelector(".ssw-card");
+      for (let i = 0; i < 40 && !startOf(events); i++) await page.waitForTimeout(50);
+      drawn.push(...(startOf(events)?.units || []));
+      await page.close();
+    }
+    check("I: excluded words never drawn as targets", drawn.length > 0 && !drawn.some((w) => excluded.includes(w)), `drawn ${[...new Set(drawn)].join(",")}`);
+    const { page, events } = await open(browser, base, `${Q}&phase=guided&units=let,cat,hen,sun`, {});
+    await page.waitForSelector(".ssw-card");
+    for (let i = 0; i < 40 && !startOf(events); i++) await page.waitForTimeout(50);
+    check("I: an excluded word in units= is dropped", !(startOf(events)?.units || []).includes("let") && startOf(events)?.speech_excluded.includes("let"), JSON.stringify(startOf(events)?.units));
+    await page.close();
+  }
   // F. speech=off with real audio: every clip decodes.
   {
     const { page, events, errors } = await open(browser, base, `fast=1&seed=3&speech=off&phase=guided&count=3&pattern=cvc-u`, {});
