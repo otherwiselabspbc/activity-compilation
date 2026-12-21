@@ -5,7 +5,7 @@
   "launch": "hear-sounds-say-word/index.html",
   "launch_params": {
     "phase": "model | guided | independent",
-    "pattern": "cvc (default, across the five short vowels) | vc | cvc-a … cvc-e",
+    "pattern": "cvc (default) | ccvc | cvcc (mixed short vowels) | ccvcc | vcc | one group, e.g. cvc-a, ccvc-i, cvcc-e",
     "onset": "continuous (default: first sound can be held, corpus 'continuous sounds first') | any",
     "count": "3–7 (default 5)",
     "units": "optional 3–7 words from shared/data/words-cvc.json",
@@ -21,7 +21,7 @@
   "target_skill": "blending spoken phonemes into a word (oral, no print)",
   "domain": "phonological",
   "unit_type": "word (spoken)",
-  "unit_group": "Spoken Word Units: VC/CVC short-vowel words (2–3 phonemes) from the approved bank; 4–5 phoneme words wait for a blends bank",
+  "unit_group": "Spoken Word Units: VC/CVC (2–3 phonemes, words-cvc.json) and VCC/CCVC/CVCC/CCVCC (3–5 phonemes, words-blends.json, approved 2026-12-21)",
   "modalities": [
     "auditory",
     "speech"
@@ -47,11 +47,6 @@
       "rule": "SR-9",
       "deviation": "Conditional tap fallback",
       "reason": "family fallback"
-    },
-    {
-      "rule": "unit scope",
-      "deviation": "VC/CVC only; CCVC/CVCC/CCVCC (4–5 phonemes) not yet available",
-      "reason": "no approved blends word bank or blend sound clips yet"
     }
   ],
   "latency": {

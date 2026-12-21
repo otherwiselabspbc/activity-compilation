@@ -68,25 +68,30 @@ async function main() {
     ? Object.fromEntries(Object.entries(TIMING).map(([k, v]) => [k, /ceiling|Cap/.test(k) ? v : Math.max(30, Math.round(v * 0.1))]))
     : TIMING;
 
-  const [bank, soundManifest, lexData, excludedData] = await Promise.all([
+  const [cvcBank, blendBank, soundManifest, lexData, excludedData] = await Promise.all([
     fetch("../shared/data/words-cvc.json").then((r) => r.json()),
+    fetch("../shared/data/words-blends.json").then((r) => r.json()),
     fetch("../shared/sounds/manifest.json").then((r) => r.json()),
     fetch("../shared/data/word-reading-lexicon.json").then((r) => r.json()),
     fetch("../shared/data/speech-excluded-words.json").then((r) => r.json()),
   ]);
   const lex = compileWordLexicon(lexData);
+  // One bank view over the short-vowel CVC words and the longer words (blends, final clusters; approved 2026-12-21).
+  const bank = { words: { ...cvcBank.words, ...blendBank.words }, patterns: { ...cvcBank.patterns, ...blendBank.patterns }, version: `cvc ${cvcBank.version} + blends ${blendBank.version}` };
+  // Mixed-vowel families: "cvc", "ccvc", "cvcc" draw round-robin across their short-vowel groups.
+  const FAMILIES = { cvc: "cvc-", ccvc: "ccvc-", cvcc: "cvcc-" };
   // The child must SAY the word, so words the speech set-up can't catch are never targets (Otto 2026-12-19).
   const excluded = new Set(Object.keys(excludedData.words));
   const allowed = new Set(Object.keys(bank.words).filter((w) => !excluded.has(w)));
   const phase = PHASES.has(params.phase) ? params.phase : "guided";
   const showHeard = params.heard === "1" && phase === "guided"; // grown-up demonstration aid, as in see-say-words
-  const pattern = params.pattern === "cvc" || bank.patterns[params.pattern] ? params.pattern : "cvc";
+  const pattern = FAMILIES[params.pattern] || bank.patterns[params.pattern] ? params.pattern : "cvc";
   const onsetRule = params.onset === "any" ? "any" : "continuous";
   const count = Math.max(3, Math.min(7, Number(params.count) || 5)); // AC-1
   const patternOf = (w) => Object.keys(bank.patterns).find((p) => bank.patterns[p].words.includes(w));
   const usable = (w) => allowed.has(w) && (onsetRule === "any" || CONTINUOUS.has(w[0]));
   const patternWords = (p) => bank.patterns[p].words.filter(usable);
-  const cvcPatterns = Object.keys(bank.patterns).filter((p) => p.startsWith("cvc-"));
+  const familyPatterns = (f) => Object.keys(bank.patterns).filter((p) => p.startsWith(FAMILIES[f]));
 
   const runKey = runKeyFor({ ...params, phase, pattern });
   const saved = RunState.load(ACTIVITY_ID, runKey);
@@ -95,8 +100,8 @@ async function main() {
 
   function drawUnits() {
     const r = makeRng(seed);
-    if (pattern !== "cvc") return r.shuffle(patternWords(pattern)).slice(0, count);
-    const pools = r.shuffle(cvcPatterns).map((p) => r.shuffle(patternWords(p))).filter((p) => p.length);
+    if (!FAMILIES[pattern]) return r.shuffle(patternWords(pattern)).slice(0, count);
+    const pools = r.shuffle(familyPatterns(pattern)).map((p) => r.shuffle(patternWords(p))).filter((p) => p.length);
     const out = [];
     for (let i = 0; out.length < count && i < 40; i++) { const w = pools[i % pools.length][Math.floor(i / pools.length)]; if (w) out.push(w); }
     return out;
@@ -141,8 +146,11 @@ async function main() {
 
   const keysForRun = ["intro", "intro_model", "together_model", "prompt", "again", "smooth", "vowel", "listen", "together", "your_turn",
     "tap_prompt", "tap_it", "switch_tap", "stop_now", `done.${units.length}`];
-  for (const w of Object.keys(bank.words)) keysForRun.push(`word.${w}`); // tap options can be any bank word
-  for (const w of lexData.words) keysForRun.push(`heard.${w}`);
+  // Tap options are bank words of the same length as a run word; "That's …" lines cover lexicon words one letter
+  // either side. Preloading only those keeps a run to a few MB.
+  const lens = new Set(units.flatMap((w) => [w.length - 1, w.length, w.length + 1]));
+  for (const w of Object.keys(bank.words)) if (lens.has(w.length)) keysForRun.push(`word.${w}`);
+  for (const w of lexData.words) if (lens.has(w.length)) keysForRun.push(`heard.${w}`);
 
   let queue = saved?.queue ?? buildQueue();
   const plannedTotal = saved?.plannedTotal ?? queue.length;
@@ -516,7 +524,7 @@ async function main() {
       corpus_entry_id: "PHO-17",
       corpus_entry: "Phonological Knowledge › Audio, Speech › Hear, Say › Hear Sounds, Say Word (Blending Phonemes)",
       phase, heard_display: showHeard, pattern: params.units ? null : pattern, onset: onsetRule, units, passes, seed, resumes,
-      word_bank: `words-cvc ${bank.version}`, lexicon: `word-reading-lexicon ${lexData.version}`,
+      word_bank: bank.version, lexicon: `word-reading-lexicon ${lexData.version}`,
       speech_excluded: [...excluded], speech_excluded_version: excludedData.version,
       band: "K-1", latency_multiplier: 1.5, acceptable_ms: timing.acceptableMs, timeout_ms: timing.windowMs, sound_gap_ms: timing.soundGapMs,
       response_mode: phase === "model" ? "echo" : tapReason ? "tap" : "speech",

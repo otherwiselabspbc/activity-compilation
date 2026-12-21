@@ -1,8 +1,10 @@
 # Hear the Sounds, Say the Word (PHO-17)
 
 Activity Corpus **PHO-17 Hear Sounds, Say Word (Blending Phonemes)** (Phonological Knowledge › Audio, Speech › Hear, Say).
-Audio only: no letters are shown. Units are spoken VC/CVC words from `shared/data/words-cvc.json` (Otto's 143 approved
-words, minus `shared/data/speech-excluded-words.json`). By default the first sound can be held (m, s, f, l, n, r, v, z,
+Audio only: no letters are shown. Units are spoken words from `shared/data/words-cvc.json` (143 VC/CVC words) and
+`shared/data/words-blends.json` (170 VCC/CCVC/CVCC/CCVCC words, approved by Otto 2026-12-21), minus
+`shared/data/speech-excluded-words.json`. `pattern=cvc` (default), `ccvc` (4 sounds, blend first), `cvcc` (4 sounds,
+cluster last) draw across the short vowels; `ccvcc` (5 sounds), `vcc`, or one group such as `ccvc-i` also work. By default the first sound can be held (m, s, f, l, n, r, v, z,
 w, y, or a vowel), as the corpus says to start; `onset=any` adds words starting with stops (b, d, g, k, p, t, h, j).
 
 ## What the tutor does, and what the page does
@@ -30,6 +32,9 @@ hear-sounds-say-word/?phase=guided&heard=1
 hear-sounds-say-word/?phase=independent&onset=any
 hear-sounds-say-word/?phase=model
 hear-sounds-say-word/?speech=off
+hear-sounds-say-word/?phase=guided&pattern=ccvc     # 4 sounds: clap, frog, drum
+hear-sounds-say-word/?phase=guided&pattern=cvcc     # 4 sounds: lamp, nest, jump
+hear-sounds-say-word/?phase=guided&pattern=ccvcc    # 5 sounds: stamp, frost
 ```
 
 Narration: `node tools/build-narration-hear-sounds-say-word.mjs` then `node tools/generate-narration.mjs --activity hear-sounds-say-word`
@@ -38,6 +43,5 @@ Narration: `node tools/build-narration-hear-sounds-say-word.mjs` then `node tool
 ## Not verified / open for Otto
 
 - Scripted recognizer only; not tried with a voice in Chrome. Nobody has listened to the 19 new lines.
-- 4–5 phoneme words (CCVC, CVCC) need a blends word bank first.
-- "Continuous" includes w and y (glides) and leaves out h; say if you want them the other way.
+- w and y count as continuous (Otto 2026-12-21); h does not.
 - Model phase echo needs the microphone when the browser has one; it is never scored.

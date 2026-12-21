@@ -14,7 +14,9 @@ const root = path.resolve(here, "../..");
 const headed = process.argv.includes("--headed");
 const results = [];
 const check = (name, ok, detail = "") => { results.push(ok); console.log(`${ok ? "PASS" : "FAIL"}  ${name}${detail ? `  — ${detail}` : ""}`); };
-const bank = JSON.parse(fs.readFileSync(path.join(root, "shared/data/words-cvc.json"), "utf8"));
+const cvc = JSON.parse(fs.readFileSync(path.join(root, "shared/data/words-cvc.json"), "utf8"));
+const blends = JSON.parse(fs.readFileSync(path.join(root, "shared/data/words-blends.json"), "utf8"));
+const bank = { words: { ...cvc.words, ...blends.words } };
 // ---------------------------------------------------------------- 2. browser
 async function loadPlaywright() {
   try { return await import("playwright"); } catch { /* fall through */ }
@@ -170,6 +172,28 @@ try {
     check("D: default draw starts every word with a continuous sound", drawn.length > 0 && drawn.every((w) => CONT.has(w[0])), drawn.join(","));
     check("D: onset=any also draws stop-initial words", drawnAny.some((w) => !CONT.has(w[0])), drawnAny.join(","));
     check("D: excluded words never drawn", ![...drawn, ...drawnAny].some((w) => excluded.includes(w)));
+  }
+  // F. Longer words: a CCVC blend with four sounds; a CVCC misheard on its last sound → demonstration.
+  {
+    const { page, events, errors } = await open(browser, base, `${Q}&phase=guided&units=frog,lamp,stamp`, { frog: ["frog"], lamp: ["lap", "lap", "lamp"], stamp: ["stamp"] });
+    await done(page);
+    const it = items(events); const by = (w) => it.filter((r) => r.unit === w);
+    check("F: frog has 4 sounds, 4 beads, correct", by("frog")[0]?.phonemes === 4 && by("frog")[0]?.outcome === "correct");
+    check("F: lamp heard as lap twice → omission → demonstration → repaired", by("lamp")[0]?.error_class === "omission" && by("lamp")[0]?.repair_kind === "demonstration" && by("lamp")[0]?.final_outcome === "repaired", JSON.stringify(by("lamp")[0] && [by("lamp")[0].error_class, by("lamp")[0].final_outcome]));
+    check("F: stamp has 5 sounds", by("stamp")[0]?.phonemes === 5 && by("stamp")[0]?.outcome === "correct");
+    check("F: clean console", errors.length === 0, errors.join(" | "));
+    await page.close();
+  }
+  {
+    let drawn = [];
+    for (const [seed, pat] of [[1, "ccvc"], [2, "cvcc"], [3, "ccvcc"]]) {
+      const { page, events } = await open(browser, base, `fast=1&narration=text&seed=${seed}&phase=guided&count=5&pattern=${pat}`, {});
+      for (let i = 0; i < 60 && !startOf(events); i++) await page.waitForTimeout(50);
+      drawn.push([pat, startOf(events)?.units || []]);
+      await page.close();
+    }
+    const shape = (w) => w.replace(/[aeiou]/g, "V").replace(/[^V]/g, "C");
+    check("F: pattern=ccvc / cvcc / ccvcc draw the right shapes", drawn.every(([p, ws]) => ws.length === 5 && ws.every((w) => shape(w) === p.toUpperCase())), JSON.stringify(drawn));
   }
   // E. Microphone refused → tap run with real audio decoding.
   {

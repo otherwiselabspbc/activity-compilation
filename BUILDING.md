@@ -28,6 +28,7 @@ shared/                        the shared component library (Vision VZ-8, RP-10)
   css/tiles.css                tiles, build line, sound boxes, Done button
   data/letter-sound-confusions.json  letters whose sounds are easy to mix up (b/p, m/n, e/i …), c/k same-sound rule
   data/words-cvc.json          Word Units: 143 VC/CVC short-vowel words with their sound IDs (approved 2026-11-22)
+  data/words-blends.json       Word Units: 170 VCC/CCVC/CVCC/CCVCC short-vowel words, single-letter graphemes (approved 2026-12-21)
   sounds/                      Otto's recorded letter sounds, level-matched (manifest.json, levels.json)
   js/speech-capture.js         speech listener + letter-name and whole-word scorers (Speech Capture Module Spec); speech-bench/ tests it
   data/speech-excluded-words.json  words the current speech set-up can't catch: never targets the child must SAY
