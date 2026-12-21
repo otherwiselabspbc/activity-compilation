@@ -126,6 +126,7 @@ try {
     check("A: mop came back later", by("mop").length === 2 && by("mop")[1].attempt === 2);
     check("A: sun unclear then right → correct on try 2", by("sun")[0]?.correct_on_try === 2);
     check("A: fin said in parts → 'Smooth the sounds together.' → correct", by("fin")[0]?.outcome === "correct" && by("fin")[0]?.smooth_hint === true);
+    check("A: completion shows the words written out", JSON.stringify(await page.$$eval(".ol-complete__letter", (l) => l.map((x) => x.textContent).sort())) === JSON.stringify(["fin", "man", "mop", "sun"]));
     check("A: no letters on screen", (await page.$$eval(".hsw-area", (a) => a.map((x) => x.textContent.trim()).join(""))) === "");
     check("A: clean console", errors.length === 0, errors.join(" | "));
     await page.close();

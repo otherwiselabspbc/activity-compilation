@@ -51,3 +51,6 @@
 .hsw-heard__word { font-size: clamp(40px, 8vmin, 76px); line-height: 1.25; min-height: 1.25em; letter-spacing: 0.04em; }
 .hsw-heard[data-kind="match"] { border-style: solid; border-color: var(--ol-sage); }
 .hsw-heard[data-kind="word"] { border-color: var(--ol-plum); }
+
+/* Completion shows whole words, not single letters (as in hear-build-words). */
+.ol-complete__letter { width: auto; min-width: clamp(64px, 11vmin, 104px); padding: 0 0.45em; }

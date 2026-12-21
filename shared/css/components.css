@@ -13,6 +13,9 @@ html, body {
   color: var(--ol-ink);
   font-family: var(--ol-font);
   letter-spacing: var(--ol-tracking);
+  /* Never join letters (Andika draws "fi" and "fl" as one glyph): a beginning reader must see every letter. */
+  font-variant-ligatures: none;
+  font-feature-settings: "liga" 0, "clig" 0;
   line-height: var(--ol-leading);
   -webkit-text-size-adjust: 100%;
   -webkit-tap-highlight-color: transparent;
