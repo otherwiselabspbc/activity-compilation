@@ -44,6 +44,8 @@ tools/                         build tooling (Node 22; run `npm install` here on
   test/hear-sound-tap-letters.mjs  Node (option and error rules) + headless Chromium test for hear-sound-tap-letters
   test/hear-build-words.mjs    Node (F-10 rules) + headless Chromium test for hear-build-words
   build-narration-see-say-words.mjs  DEC-09 tutor lines + "That's cot." per lexicon word → see-say-words/narration/manifest.json
+  build-narration-hear-sounds-say-word.mjs  PHO-17 tutor lines (+ shared word and "That's …" clips)
+  test/hear-sounds-say-word.mjs  headless Chromium with a scripted recognizer for hear-sounds-say-word
   test/see-say-words.mjs       Node (word scorer) + headless Chromium with a scripted recognizer for see-say-words
   test/run.mjs                 headless Chromium test: flow, feedback loop, requeue, resume, telemetry
   kokoro/                      tokenizer/config for the TTS model (the weights come from npm at install)

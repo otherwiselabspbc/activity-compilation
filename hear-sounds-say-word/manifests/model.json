@@ -1,0 +1,68 @@
+{
+  "id": "pho-17-hear-sounds-say-word-cvc-model",
+  "version": "1.0.0",
+  "schema": "Vision RP-2 activity manifest",
+  "launch": "hear-sounds-say-word/index.html",
+  "launch_params": {
+    "phase": "model | guided | independent",
+    "pattern": "cvc (default, across the five short vowels) | vc | cvc-a … cvc-e",
+    "onset": "continuous (default: first sound can be held, corpus 'continuous sounds first') | any",
+    "count": "3–7 (default 5)",
+    "units": "optional 3–7 words from shared/data/words-cvc.json",
+    "speech": "off = tap version",
+    "heard": "1 = guided only: shows the word the recognizer heard (grown-up demonstration aid)",
+    "seed": "optional",
+    "hand": "right | left",
+    "sfx": "1 | 0",
+    "return": "optional"
+  },
+  "corpus_entry_id": "PHO-17",
+  "corpus_entry": "Phonological Knowledge › Audio, Speech › Hear, Say › Hear Sounds, Say Word (Blending Phonemes)",
+  "target_skill": "blending spoken phonemes into a word (oral, no print)",
+  "domain": "phonological",
+  "unit_type": "word (spoken)",
+  "unit_group": "Spoken Word Units: VC/CVC short-vowel words (2–3 phonemes) from the approved bank; 4–5 phoneme words wait for a blends bank",
+  "modalities": [
+    "auditory",
+    "speech"
+  ],
+  "response_modes": [
+    "echo (logged, not scored)"
+  ],
+  "fallback_response_modes": [
+    "tap: three spoken words (R-7, SR-9)"
+  ],
+  "requires_microphone": false,
+  "band_default": "K-1",
+  "narration_manifest": "narration/manifest.json",
+  "assets": [
+    "../shared/sounds/otto/*.mp3 (stimulus)",
+    "../hear-build-words/narration/audio/word_*.mp3",
+    "../see-say-words/narration/audio/heard_*.mp3",
+    "../shared/data/speech-excluded-words.json"
+  ],
+  "evaluation": "Standard E-SPEECH with the shared word scorer (see see-say-words); uncertain never an error.",
+  "corpus_deviations": [
+    {
+      "rule": "SR-9",
+      "deviation": "Conditional tap fallback",
+      "reason": "family fallback"
+    },
+    {
+      "rule": "unit scope",
+      "deviation": "VC/CVC only; CCVC/CVCC/CCVCC (4–5 phonemes) not yet available",
+      "reason": "no approved blends word bank or blend sound clips yet"
+    }
+  ],
+  "latency": {
+    "acceptable_ms": 4500,
+    "multiplier": 1.5,
+    "timeout_ms": 9000
+  },
+  "phase": "model",
+  "scaffold": "system blends aloud first",
+  "est_duration_sec": 90,
+  "prerequisites": [
+    "hearing single phonemes (PHO-01)"
+  ]
+}

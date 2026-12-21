@@ -1,0 +1,162 @@
+{
+  "engine": "Kokoro-82M v1.0 ONNX q8 via kokoro-js (offline)",
+  "voice": "af_heart",
+  "speed": 0.9,
+  "sample_rate": 24000,
+  "format": "mp3 64 kbps mono",
+  "generated_at": "2026-12-21T03:45:23.009Z",
+  "utterances": [
+    {
+      "key": "again",
+      "text": "Say it again.",
+      "tts_text": "Say it again.",
+      "phoneme_mode": "misaki",
+      "phonemes": "sˈA ɪɾ əɡˈɛn.",
+      "duration_s": 1.16
+    },
+    {
+      "key": "done.3",
+      "text": "That's all three.",
+      "tts_text": "That's all three.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ˈɔl θɹˈi.",
+      "duration_s": 1.23
+    },
+    {
+      "key": "done.4",
+      "text": "That's all four.",
+      "tts_text": "That's all four.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ˈɔl fˈoɹ.",
+      "duration_s": 1.23
+    },
+    {
+      "key": "done.5",
+      "text": "That's all five.",
+      "tts_text": "That's all five.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ˈɔl fˈIv.",
+      "duration_s": 1.28
+    },
+    {
+      "key": "done.6",
+      "text": "That's all six.",
+      "tts_text": "That's all six.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ˈɔl sˈɪks.",
+      "duration_s": 1.31
+    },
+    {
+      "key": "done.7",
+      "text": "That's all seven.",
+      "tts_text": "That's all seven.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ˈɔl sˈɛvən.",
+      "duration_s": 1.32
+    },
+    {
+      "key": "intro",
+      "text": "Listen to the sounds. Say the word.",
+      "tts_text": "Listen to the sounds. Say the word.",
+      "phoneme_mode": "misaki",
+      "phonemes": "lˈɪsən tə ðə sˈWndz. sˈA ðə wˈɜɹd.",
+      "duration_s": 2.39
+    },
+    {
+      "key": "intro_model",
+      "text": "Listen. I put the sounds together.",
+      "tts_text": "Listen. I put the sounds together.",
+      "phoneme_mode": "misaki",
+      "phonemes": "lˈɪsən. I pˌʊt ðə sˈWndz təɡˈɛðəɹ.",
+      "duration_s": 2.11
+    },
+    {
+      "key": "listen",
+      "text": "Listen again.",
+      "tts_text": "Listen again.",
+      "phoneme_mode": "misaki",
+      "phonemes": "lˈɪsən əɡˈɛn.",
+      "duration_s": 1.2
+    },
+    {
+      "key": "prompt",
+      "text": "What's the word?",
+      "tts_text": "What's the word?",
+      "phoneme_mode": "misaki",
+      "phonemes": "wˌʌts ðə wˈɜɹd?",
+      "duration_s": 1.23
+    },
+    {
+      "key": "smooth",
+      "text": "Smooth the sounds together.",
+      "tts_text": "Smooth the sounds together.",
+      "phoneme_mode": "misaki",
+      "phonemes": "smˈuð ðə sˈWndz təɡˈɛðəɹ.",
+      "duration_s": 1.72
+    },
+    {
+      "key": "stop_now",
+      "text": "That's all for now.",
+      "tts_text": "That's all for now.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ˈɔl fɔɹ nˈW.",
+      "duration_s": 1.31
+    },
+    {
+      "key": "switch_tap",
+      "text": "We'll tap the words instead.",
+      "tts_text": "We'll tap the words instead.",
+      "phoneme_mode": "misaki",
+      "phonemes": "wil tˈæp ðə wˈɜɹdz ɪnstˈɛd.",
+      "duration_s": 1.76
+    },
+    {
+      "key": "tap_it",
+      "text": "Tap it.",
+      "tts_text": "Tap it.",
+      "phoneme_mode": "misaki",
+      "phonemes": "tˈæp ɪt.",
+      "duration_s": 1.01
+    },
+    {
+      "key": "tap_prompt",
+      "text": "Tap the word the sounds make.",
+      "tts_text": "Tap the word the sounds make.",
+      "phoneme_mode": "misaki",
+      "phonemes": "tˈæp ðə wˈɜɹd ðə sˈWndz mˈAk.",
+      "duration_s": 1.83
+    },
+    {
+      "key": "together",
+      "text": "Let's do it together.",
+      "tts_text": "Let's do it together.",
+      "phoneme_mode": "misaki",
+      "phonemes": "lˈɛts dˈu ɪt təɡˈɛðəɹ.",
+      "duration_s": 1.48
+    },
+    {
+      "key": "together_model",
+      "text": "Now I put them together.",
+      "tts_text": "Now I put them together.",
+      "phoneme_mode": "misaki",
+      "phonemes": "nˈW I pˌʊt ðˌɛm təɡˈɛðəɹ.",
+      "duration_s": 1.76
+    },
+    {
+      "key": "vowel",
+      "text": "Listen to this sound.",
+      "tts_text": "Listen to this sound.",
+      "phoneme_mode": "misaki",
+      "phonemes": "lˈɪsən tə ðɪs sˈWnd.",
+      "duration_s": 1.47
+    },
+    {
+      "key": "your_turn",
+      "text": "Your turn.",
+      "tts_text": "Your turn.",
+      "phoneme_mode": "misaki",
+      "phonemes": "jʊɹ tˈɜɹn.",
+      "duration_s": 1.04
+    }
+  ]
+}
