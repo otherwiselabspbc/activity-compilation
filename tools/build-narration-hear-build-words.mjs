@@ -37,7 +37,10 @@ const utterances = [
   line("stop_now", "That's all for now.", ["3-minute ceiling reached (Vision AC-3)"]),
   ...[3, 4, 5, 6, 7].map((n) => line(`done.${n}`, `That's all ${NUM[n]}.`, ["activity complete; factual, no praise (TN-2, TN-3)"])),
 ];
-for (const [p, def] of Object.entries(bank.patterns)) {
+// Longer words (words-blends.json, approved 2026-12-21) live here too, so there is one recording per word for every
+// activity; hear-build-words itself only dictates words from words-cvc.json.
+const blends = JSON.parse(fs.readFileSync(path.join(root, "shared/data/words-blends.json"), "utf8"));
+for (const [p, def] of [...Object.entries(bank.patterns), ...Object.entries(blends.patterns)]) {
   for (const w of def.words) utterances.push(line(`word.${w}`, w, [`dictated word, prompt and replay (${p})`], "word", { tts_text: `${w}.`, pattern: p, caption: false }));
 }
 for (const u of utterances) {

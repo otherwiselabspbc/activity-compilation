@@ -1,0 +1,53 @@
+/* Hear Sounds, Say Word (PHO-17). Audio only: beads stand for sounds, no letters. Shared tokens (VZ-8), no red (VZ-7). */
+.hsw-area { display: flex; flex-direction: column; align-items: center; gap: clamp(18px, 4vmin, 36px); width: 100%; }
+
+.hsw-beads {
+  display: flex; align-items: center; justify-content: center; gap: clamp(28px, 6vmin, 64px);
+  padding: clamp(18px, 4vmin, 34px) clamp(28px, 6vmin, 56px); min-height: clamp(110px, 20vmin, 170px);
+  background: var(--ol-card); border: 3px solid var(--ol-card-edge); border-radius: 999px; box-shadow: var(--ol-shadow);
+  transition: gap 420ms var(--ol-ease), border-color var(--ol-dur) var(--ol-ease), background var(--ol-dur) var(--ol-ease);
+}
+.hsw-bead {
+  width: clamp(54px, 10vmin, 92px); height: clamp(54px, 10vmin, 92px); border-radius: 50%;
+  background: var(--ol-ground-2); border: 3px solid var(--ol-card-edge);
+  transition: transform var(--ol-dur) var(--ol-ease), background var(--ol-dur) var(--ol-ease), box-shadow var(--ol-dur) var(--ol-ease);
+}
+.hsw-bead.is-heard { background: var(--ol-sky-soft); border-color: var(--ol-sky-soft); }
+.hsw-bead.is-sounding { background: var(--ol-sky); border-color: var(--ol-sky); transform: translateY(-6px) scale(1.08); box-shadow: 0 0 0 8px var(--ol-sky-soft); }
+/* Blended: the beads slide together into one word. */
+.hsw-beads.is-blended { gap: 0; }
+.hsw-beads.is-blended .hsw-bead { background: var(--ol-sky); border-color: var(--ol-sky); }
+.hsw-beads.is-confirm { border-color: var(--ol-sage); background: #f3f8f4; }
+.hsw-beads.is-confirm.is-blended .hsw-bead { background: var(--ol-sage); border-color: var(--ol-sage); }
+
+.hsw-mic { width: 56px; height: 56px; color: var(--ol-ink-faint); opacity: 0.35; transition: opacity var(--ol-dur) var(--ol-ease), color var(--ol-dur) var(--ol-ease); }
+.hsw-mic svg { width: 100%; height: 100%; }
+.hsw-mic.is-on { opacity: 1; color: var(--ol-sage); animation: hsw-pulse 1400ms var(--ol-ease) infinite alternate; }
+@keyframes hsw-pulse { from { transform: scale(1); } to { transform: scale(1.12); } }
+.hsw-area:has(.hsw-disc) .hsw-mic { display: none; }
+
+.hsw-options { display: flex; gap: clamp(20px, 5vmin, 48px); justify-content: center; flex-wrap: wrap; }
+.hsw-options:empty { display: none; }
+.hsw-disc {
+  all: unset; box-sizing: border-box; width: clamp(84px, 15vmin, 128px); height: clamp(84px, 15vmin, 128px);
+  border-radius: 50%; background: var(--ol-card); border: 3px solid var(--ol-card-edge); box-shadow: var(--ol-shadow);
+  display: grid; place-items: center; color: var(--ol-sky); cursor: pointer;
+  transition: transform var(--ol-dur) var(--ol-ease), border-color var(--ol-dur) var(--ol-ease), opacity var(--ol-dur) var(--ol-ease);
+}
+.hsw-disc svg { width: 42%; height: 42%; }
+.hsw-disc:focus-visible { outline: 4px solid var(--ol-sky-soft); outline-offset: 3px; }
+.hsw-disc.is-sounding { border-color: var(--ol-sky); transform: translateY(-4px); box-shadow: var(--ol-shadow-lift), 0 0 0 7px var(--ol-sky-soft); }
+.hsw-disc.is-highlight { border-color: var(--ol-sage); box-shadow: var(--ol-shadow-lift), 0 0 0 8px var(--ol-sage-soft); }
+.hsw-disc.is-confirm { border-color: var(--ol-sage); background: #f3f8f4; color: var(--ol-sage); }
+.hsw-disc.is-noted { border-color: var(--ol-plum); border-style: dashed; }
+.hsw-disc.is-dim { opacity: 0.4; }
+
+/* heard=1 (guided): the word the recognizer heard, for grown-ups demonstrating the activity. */
+.hsw-heard {
+  display: flex; flex-direction: column; align-items: center; min-width: clamp(150px, 26vmin, 260px); padding: 6px 20px 10px;
+  border: 3px dashed var(--ol-card-edge); border-radius: var(--ol-radius); font-family: var(--ol-font); color: var(--ol-ink);
+}
+.hsw-heard__label { font-size: clamp(14px, 2.2vmin, 18px); letter-spacing: var(--ol-tracking); color: var(--ol-ink-soft); }
+.hsw-heard__word { font-size: clamp(40px, 8vmin, 76px); line-height: 1.25; min-height: 1.25em; letter-spacing: 0.04em; }
+.hsw-heard[data-kind="match"] { border-style: solid; border-color: var(--ol-sage); }
+.hsw-heard[data-kind="word"] { border-color: var(--ol-plum); }

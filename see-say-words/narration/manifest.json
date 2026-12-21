@@ -254,10 +254,46 @@
       "caption": false
     },
     {
+      "key": "heard.and",
+      "text": "That's and.",
+      "tts_text": "That's and.",
+      "audio": "audio/heard_and.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.ant",
+      "text": "That's ant.",
+      "tts_text": "That's ant.",
+      "audio": "audio/heard_ant.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.as",
       "text": "That's as.",
       "tts_text": "That's as.",
       "audio": "audio/heard_as.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.ask",
+      "text": "That's ask.",
+      "tts_text": "That's ask.",
+      "audio": "audio/heard_ask.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"
@@ -314,6 +350,18 @@
       "caption": false
     },
     {
+      "key": "heard.band",
+      "text": "That's band.",
+      "tts_text": "That's band.",
+      "audio": "audio/heard_band.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.bat",
       "text": "That's bat.",
       "tts_text": "That's bat.",
@@ -342,6 +390,42 @@
       "text": "That's beg.",
       "tts_text": "That's beg.",
       "audio": "audio/heard_beg.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.belt",
+      "text": "That's belt.",
+      "tts_text": "That's belt.",
+      "audio": "audio/heard_belt.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.bend",
+      "text": "That's bend.",
+      "tts_text": "That's bend.",
+      "audio": "audio/heard_bend.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.best",
+      "text": "That's best.",
+      "tts_text": "That's best.",
+      "audio": "audio/heard_best.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"
@@ -422,6 +506,78 @@
       "caption": false
     },
     {
+      "key": "heard.blast",
+      "text": "That's blast.",
+      "tts_text": "That's blast.",
+      "audio": "audio/heard_blast.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.bled",
+      "text": "That's bled.",
+      "tts_text": "That's bled.",
+      "audio": "audio/heard_bled.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.blend",
+      "text": "That's blend.",
+      "tts_text": "That's blend.",
+      "audio": "audio/heard_blend.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.blob",
+      "text": "That's blob.",
+      "tts_text": "That's blob.",
+      "audio": "audio/heard_blob.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.bond",
+      "text": "That's bond.",
+      "tts_text": "That's bond.",
+      "audio": "audio/heard_bond.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.brag",
+      "text": "That's brag.",
+      "tts_text": "That's brag.",
+      "audio": "audio/heard_brag.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.bud",
       "text": "That's bud.",
       "tts_text": "That's bud.",
@@ -438,6 +594,18 @@
       "text": "That's bug.",
       "tts_text": "That's bug.",
       "audio": "audio/heard_bug.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.bump",
+      "text": "That's bump.",
+      "tts_text": "That's bump.",
+      "audio": "audio/heard_bump.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"
@@ -494,6 +662,18 @@
       "caption": false
     },
     {
+      "key": "heard.camp",
+      "text": "That's camp.",
+      "tts_text": "That's camp.",
+      "audio": "audio/heard_camp.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.can",
       "text": "That's can.",
       "tts_text": "That's can.",
@@ -518,10 +698,94 @@
       "caption": false
     },
     {
+      "key": "heard.cast",
+      "text": "That's cast.",
+      "tts_text": "That's cast.",
+      "audio": "audio/heard_cast.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.cat",
       "text": "That's cat.",
       "tts_text": "That's cat.",
       "audio": "audio/heard_cat.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.clam",
+      "text": "That's clam.",
+      "tts_text": "That's clam.",
+      "audio": "audio/heard_clam.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.clamp",
+      "text": "That's clamp.",
+      "tts_text": "That's clamp.",
+      "audio": "audio/heard_clamp.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.clap",
+      "text": "That's clap.",
+      "tts_text": "That's clap.",
+      "audio": "audio/heard_clap.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.clip",
+      "text": "That's clip.",
+      "tts_text": "That's clip.",
+      "audio": "audio/heard_clip.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.clog",
+      "text": "That's clog.",
+      "tts_text": "That's clog.",
+      "audio": "audio/heard_clog.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.club",
+      "text": "That's club.",
+      "tts_text": "That's club.",
+      "audio": "audio/heard_club.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"
@@ -578,10 +842,70 @@
       "caption": false
     },
     {
+      "key": "heard.cost",
+      "text": "That's cost.",
+      "tts_text": "That's cost.",
+      "audio": "audio/heard_cost.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.cot",
       "text": "That's cot.",
       "tts_text": "That's cot.",
       "audio": "audio/heard_cot.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.crab",
+      "text": "That's crab.",
+      "tts_text": "That's crab.",
+      "audio": "audio/heard_crab.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.crisp",
+      "text": "That's crisp.",
+      "tts_text": "That's crisp.",
+      "audio": "audio/heard_crisp.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.crop",
+      "text": "That's crop.",
+      "tts_text": "That's crop.",
+      "audio": "audio/heard_crop.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.crust",
+      "text": "That's crust.",
+      "tts_text": "That's crust.",
+      "audio": "audio/heard_crust.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"
@@ -674,10 +998,46 @@
       "caption": false
     },
     {
+      "key": "heard.damp",
+      "text": "That's damp.",
+      "tts_text": "That's damp.",
+      "audio": "audio/heard_damp.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.den",
       "text": "That's den.",
       "tts_text": "That's den.",
       "audio": "audio/heard_den.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.dent",
+      "text": "That's dent.",
+      "tts_text": "That's dent.",
+      "audio": "audio/heard_dent.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.desk",
+      "text": "That's desk.",
+      "tts_text": "That's desk.",
+      "audio": "audio/heard_desk.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"
@@ -746,6 +1106,18 @@
       "caption": false
     },
     {
+      "key": "heard.disk",
+      "text": "That's disk.",
+      "tts_text": "That's disk.",
+      "audio": "audio/heard_disk.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.dog",
       "text": "That's dog.",
       "tts_text": "That's dog.",
@@ -770,10 +1142,130 @@
       "caption": false
     },
     {
+      "key": "heard.drag",
+      "text": "That's drag.",
+      "tts_text": "That's drag.",
+      "audio": "audio/heard_drag.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.drift",
+      "text": "That's drift.",
+      "tts_text": "That's drift.",
+      "audio": "audio/heard_drift.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.drip",
+      "text": "That's drip.",
+      "tts_text": "That's drip.",
+      "audio": "audio/heard_drip.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.drop",
+      "text": "That's drop.",
+      "tts_text": "That's drop.",
+      "audio": "audio/heard_drop.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.drum",
+      "text": "That's drum.",
+      "tts_text": "That's drum.",
+      "audio": "audio/heard_drum.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.dug",
       "text": "That's dug.",
       "tts_text": "That's dug.",
       "audio": "audio/heard_dug.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.dump",
+      "text": "That's dump.",
+      "tts_text": "That's dump.",
+      "audio": "audio/heard_dump.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.dust",
+      "text": "That's dust.",
+      "tts_text": "That's dust.",
+      "audio": "audio/heard_dust.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.elf",
+      "text": "That's elf.",
+      "tts_text": "That's elf.",
+      "audio": "audio/heard_elf.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.end",
+      "text": "That's end.",
+      "tts_text": "That's end.",
+      "audio": "audio/heard_end.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.fact",
+      "text": "That's fact.",
+      "tts_text": "That's fact.",
+      "audio": "audio/heard_fact.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"
@@ -794,10 +1286,34 @@
       "caption": false
     },
     {
+      "key": "heard.fast",
+      "text": "That's fast.",
+      "tts_text": "That's fast.",
+      "audio": "audio/heard_fast.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.fed",
       "text": "That's fed.",
       "tts_text": "That's fed.",
       "audio": "audio/heard_fed.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.felt",
+      "text": "That's felt.",
+      "tts_text": "That's felt.",
+      "audio": "audio/heard_felt.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"
@@ -830,10 +1346,34 @@
       "caption": false
     },
     {
+      "key": "heard.film",
+      "text": "That's film.",
+      "tts_text": "That's film.",
+      "audio": "audio/heard_film.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.fin",
       "text": "That's fin.",
       "tts_text": "That's fin.",
       "audio": "audio/heard_fin.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.fist",
+      "text": "That's fist.",
+      "tts_text": "That's fist.",
+      "audio": "audio/heard_fist.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"
@@ -854,10 +1394,118 @@
       "caption": false
     },
     {
+      "key": "heard.flag",
+      "text": "That's flag.",
+      "tts_text": "That's flag.",
+      "audio": "audio/heard_flag.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.flap",
+      "text": "That's flap.",
+      "tts_text": "That's flap.",
+      "audio": "audio/heard_flap.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.flat",
+      "text": "That's flat.",
+      "tts_text": "That's flat.",
+      "audio": "audio/heard_flat.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.fled",
+      "text": "That's fled.",
+      "tts_text": "That's fled.",
+      "audio": "audio/heard_fled.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.flip",
+      "text": "That's flip.",
+      "tts_text": "That's flip.",
+      "audio": "audio/heard_flip.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.flop",
+      "text": "That's flop.",
+      "tts_text": "That's flop.",
+      "audio": "audio/heard_flop.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.fog",
       "text": "That's fog.",
       "tts_text": "That's fog.",
       "audio": "audio/heard_fog.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.fond",
+      "text": "That's fond.",
+      "tts_text": "That's fond.",
+      "audio": "audio/heard_fond.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.frog",
+      "text": "That's frog.",
+      "tts_text": "That's frog.",
+      "audio": "audio/heard_frog.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.frost",
+      "text": "That's frost.",
+      "tts_text": "That's frost.",
+      "audio": "audio/heard_frost.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"
@@ -878,10 +1526,34 @@
       "caption": false
     },
     {
+      "key": "heard.fund",
+      "text": "That's fund.",
+      "tts_text": "That's fund.",
+      "audio": "audio/heard_fund.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.gap",
       "text": "That's gap.",
       "tts_text": "That's gap.",
       "audio": "audio/heard_gap.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.gasp",
+      "text": "That's gasp.",
+      "tts_text": "That's gasp.",
+      "audio": "audio/heard_gasp.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"
@@ -902,10 +1574,130 @@
       "caption": false
     },
     {
+      "key": "heard.gift",
+      "text": "That's gift.",
+      "tts_text": "That's gift.",
+      "audio": "audio/heard_gift.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.glad",
+      "text": "That's glad.",
+      "tts_text": "That's glad.",
+      "audio": "audio/heard_glad.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.golf",
+      "text": "That's golf.",
+      "tts_text": "That's golf.",
+      "audio": "audio/heard_golf.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.got",
       "text": "That's got.",
       "tts_text": "That's got.",
       "audio": "audio/heard_got.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.grab",
+      "text": "That's grab.",
+      "tts_text": "That's grab.",
+      "audio": "audio/heard_grab.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.grand",
+      "text": "That's grand.",
+      "tts_text": "That's grand.",
+      "audio": "audio/heard_grand.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.grid",
+      "text": "That's grid.",
+      "tts_text": "That's grid.",
+      "audio": "audio/heard_grid.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.grin",
+      "text": "That's grin.",
+      "tts_text": "That's grin.",
+      "audio": "audio/heard_grin.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.grip",
+      "text": "That's grip.",
+      "tts_text": "That's grip.",
+      "audio": "audio/heard_grip.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.grub",
+      "text": "That's grub.",
+      "tts_text": "That's grub.",
+      "audio": "audio/heard_grub.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.gulp",
+      "text": "That's gulp.",
+      "tts_text": "That's gulp.",
+      "audio": "audio/heard_gulp.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"
@@ -930,6 +1722,18 @@
       "text": "That's gun.",
       "tts_text": "That's gun.",
       "audio": "audio/heard_gun.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.gust",
+      "text": "That's gust.",
+      "tts_text": "That's gust.",
+      "audio": "audio/heard_gust.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"
@@ -974,6 +1778,18 @@
       "caption": false
     },
     {
+      "key": "heard.hand",
+      "text": "That's hand.",
+      "tts_text": "That's hand.",
+      "audio": "audio/heard_hand.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.has",
       "text": "That's has.",
       "tts_text": "That's has.",
@@ -990,6 +1806,30 @@
       "text": "That's hat.",
       "tts_text": "That's hat.",
       "audio": "audio/heard_hat.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.held",
+      "text": "That's held.",
+      "tts_text": "That's held.",
+      "audio": "audio/heard_held.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.help",
+      "text": "That's help.",
+      "tts_text": "That's help.",
+      "audio": "audio/heard_help.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"
@@ -1038,6 +1878,18 @@
       "text": "That's him.",
       "tts_text": "That's him.",
       "audio": "audio/heard_him.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.hint",
+      "text": "That's hint.",
+      "tts_text": "That's hint.",
+      "audio": "audio/heard_hint.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"
@@ -1134,6 +1986,18 @@
       "text": "That's hum.",
       "tts_text": "That's hum.",
       "audio": "audio/heard_hum.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.hunt",
+      "text": "That's hunt.",
+      "tts_text": "That's hunt.",
+      "audio": "audio/heard_hunt.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"
@@ -1286,10 +2150,46 @@
       "caption": false
     },
     {
+      "key": "heard.jump",
+      "text": "That's jump.",
+      "tts_text": "That's jump.",
+      "audio": "audio/heard_jump.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.just",
+      "text": "That's just.",
+      "tts_text": "That's just.",
+      "audio": "audio/heard_just.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.keg",
       "text": "That's keg.",
       "tts_text": "That's keg.",
       "audio": "audio/heard_keg.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.kept",
+      "text": "That's kept.",
+      "tts_text": "That's kept.",
+      "audio": "audio/heard_kept.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"
@@ -1358,10 +2258,46 @@
       "caption": false
     },
     {
+      "key": "heard.lamp",
+      "text": "That's lamp.",
+      "tts_text": "That's lamp.",
+      "audio": "audio/heard_lamp.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.land",
+      "text": "That's land.",
+      "tts_text": "That's land.",
+      "audio": "audio/heard_land.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.lap",
       "text": "That's lap.",
       "tts_text": "That's lap.",
       "audio": "audio/heard_lap.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.last",
+      "text": "That's last.",
+      "tts_text": "That's last.",
+      "audio": "audio/heard_last.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"
@@ -1382,10 +2318,34 @@
       "caption": false
     },
     {
+      "key": "heard.left",
+      "text": "That's left.",
+      "tts_text": "That's left.",
+      "audio": "audio/heard_left.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.leg",
       "text": "That's leg.",
       "tts_text": "That's leg.",
       "audio": "audio/heard_leg.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.lend",
+      "text": "That's lend.",
+      "tts_text": "That's lend.",
+      "audio": "audio/heard_lend.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"
@@ -1418,10 +2378,46 @@
       "caption": false
     },
     {
+      "key": "heard.lift",
+      "text": "That's lift.",
+      "tts_text": "That's lift.",
+      "audio": "audio/heard_lift.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.limp",
+      "text": "That's limp.",
+      "tts_text": "That's limp.",
+      "audio": "audio/heard_limp.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.lip",
       "text": "That's lip.",
       "tts_text": "That's lip.",
       "audio": "audio/heard_lip.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.list",
+      "text": "That's list.",
+      "tts_text": "That's list.",
+      "audio": "audio/heard_list.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"
@@ -1454,6 +2450,18 @@
       "caption": false
     },
     {
+      "key": "heard.lost",
+      "text": "That's lost.",
+      "tts_text": "That's lost.",
+      "audio": "audio/heard_lost.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.lot",
       "text": "That's lot.",
       "tts_text": "That's lot.",
@@ -1470,6 +2478,18 @@
       "text": "That's lug.",
       "tts_text": "That's lug.",
       "audio": "audio/heard_lug.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.lump",
+      "text": "That's lump.",
+      "tts_text": "That's lump.",
+      "audio": "audio/heard_lump.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"
@@ -1514,6 +2534,18 @@
       "caption": false
     },
     {
+      "key": "heard.mask",
+      "text": "That's mask.",
+      "tts_text": "That's mask.",
+      "audio": "audio/heard_mask.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.mat",
       "text": "That's mat.",
       "tts_text": "That's mat.",
@@ -1526,10 +2558,34 @@
       "caption": false
     },
     {
+      "key": "heard.melt",
+      "text": "That's melt.",
+      "tts_text": "That's melt.",
+      "audio": "audio/heard_melt.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.men",
       "text": "That's men.",
       "tts_text": "That's men.",
       "audio": "audio/heard_men.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.mend",
+      "text": "That's mend.",
+      "tts_text": "That's mend.",
+      "audio": "audio/heard_mend.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"
@@ -1554,6 +2610,42 @@
       "text": "That's mid.",
       "tts_text": "That's mid.",
       "audio": "audio/heard_mid.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.milk",
+      "text": "That's milk.",
+      "tts_text": "That's milk.",
+      "audio": "audio/heard_milk.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.mint",
+      "text": "That's mint.",
+      "tts_text": "That's mint.",
+      "audio": "audio/heard_mint.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.mist",
+      "text": "That's mist.",
+      "tts_text": "That's mist.",
+      "audio": "audio/heard_mist.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"
@@ -1610,6 +2702,18 @@
       "caption": false
     },
     {
+      "key": "heard.must",
+      "text": "That's must.",
+      "tts_text": "That's must.",
+      "audio": "audio/heard_must.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.nag",
       "text": "That's nag.",
       "tts_text": "That's nag.",
@@ -1626,6 +2730,18 @@
       "text": "That's nap.",
       "tts_text": "That's nap.",
       "audio": "audio/heard_nap.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.nest",
+      "text": "That's nest.",
+      "tts_text": "That's nest.",
+      "audio": "audio/heard_nest.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"
@@ -1742,6 +2858,30 @@
       "caption": false
     },
     {
+      "key": "heard.pant",
+      "text": "That's pant.",
+      "tts_text": "That's pant.",
+      "audio": "audio/heard_pant.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.past",
+      "text": "That's past.",
+      "tts_text": "That's past.",
+      "audio": "audio/heard_past.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.pat",
       "text": "That's pat.",
       "tts_text": "That's pat.",
@@ -1838,10 +2978,94 @@
       "caption": false
     },
     {
+      "key": "heard.plan",
+      "text": "That's plan.",
+      "tts_text": "That's plan.",
+      "audio": "audio/heard_plan.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.plant",
+      "text": "That's plant.",
+      "tts_text": "That's plant.",
+      "audio": "audio/heard_plant.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.plop",
+      "text": "That's plop.",
+      "tts_text": "That's plop.",
+      "audio": "audio/heard_plop.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.plot",
+      "text": "That's plot.",
+      "tts_text": "That's plot.",
+      "audio": "audio/heard_plot.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.plug",
+      "text": "That's plug.",
+      "tts_text": "That's plug.",
+      "audio": "audio/heard_plug.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.plum",
+      "text": "That's plum.",
+      "tts_text": "That's plum.",
+      "audio": "audio/heard_plum.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.pod",
       "text": "That's pod.",
       "tts_text": "That's pod.",
       "audio": "audio/heard_pod.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.pond",
+      "text": "That's pond.",
+      "tts_text": "That's pond.",
+      "audio": "audio/heard_pond.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"
@@ -1874,10 +3098,46 @@
       "caption": false
     },
     {
+      "key": "heard.print",
+      "text": "That's print.",
+      "tts_text": "That's print.",
+      "audio": "audio/heard_print.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.prop",
+      "text": "That's prop.",
+      "tts_text": "That's prop.",
+      "audio": "audio/heard_prop.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.pug",
       "text": "That's pug.",
       "tts_text": "That's pug.",
       "audio": "audio/heard_pug.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.pump",
+      "text": "That's pump.",
+      "tts_text": "That's pump.",
+      "audio": "audio/heard_pump.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"
@@ -1910,6 +3170,18 @@
       "caption": false
     },
     {
+      "key": "heard.raft",
+      "text": "That's raft.",
+      "tts_text": "That's raft.",
+      "audio": "audio/heard_raft.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.rag",
       "text": "That's rag.",
       "tts_text": "That's rag.",
@@ -1926,6 +3198,18 @@
       "text": "That's ram.",
       "tts_text": "That's ram.",
       "audio": "audio/heard_ram.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.ramp",
+      "text": "That's ramp.",
+      "tts_text": "That's ramp.",
+      "audio": "audio/heard_ramp.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"
@@ -1974,6 +3258,30 @@
       "text": "That's red.",
       "tts_text": "That's red.",
       "audio": "audio/heard_red.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.rent",
+      "text": "That's rent.",
+      "tts_text": "That's rent.",
+      "audio": "audio/heard_rent.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.rest",
+      "text": "That's rest.",
+      "tts_text": "That's rest.",
+      "audio": "audio/heard_rest.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"
@@ -2034,6 +3342,18 @@
       "text": "That's rip.",
       "tts_text": "That's rip.",
       "audio": "audio/heard_rip.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.risk",
+      "text": "That's risk.",
+      "tts_text": "That's risk.",
+      "audio": "audio/heard_risk.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"
@@ -2114,6 +3434,18 @@
       "caption": false
     },
     {
+      "key": "heard.rust",
+      "text": "That's rust.",
+      "tts_text": "That's rust.",
+      "audio": "audio/heard_rust.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.rut",
       "text": "That's rut.",
       "tts_text": "That's rut.",
@@ -2150,6 +3482,18 @@
       "caption": false
     },
     {
+      "key": "heard.sand",
+      "text": "That's sand.",
+      "tts_text": "That's sand.",
+      "audio": "audio/heard_sand.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.sap",
       "text": "That's sap.",
       "tts_text": "That's sap.",
@@ -2174,10 +3518,70 @@
       "caption": false
     },
     {
+      "key": "heard.scan",
+      "text": "That's scan.",
+      "tts_text": "That's scan.",
+      "audio": "audio/heard_scan.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.self",
+      "text": "That's self.",
+      "tts_text": "That's self.",
+      "audio": "audio/heard_self.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.send",
+      "text": "That's send.",
+      "tts_text": "That's send.",
+      "audio": "audio/heard_send.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.sent",
+      "text": "That's sent.",
+      "tts_text": "That's sent.",
+      "audio": "audio/heard_sent.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.set",
       "text": "That's set.",
       "tts_text": "That's set.",
       "audio": "audio/heard_set.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.silk",
+      "text": "That's silk.",
+      "tts_text": "That's silk.",
+      "audio": "audio/heard_silk.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"
@@ -2222,10 +3626,418 @@
       "caption": false
     },
     {
+      "key": "heard.skid",
+      "text": "That's skid.",
+      "tts_text": "That's skid.",
+      "audio": "audio/heard_skid.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.skin",
+      "text": "That's skin.",
+      "tts_text": "That's skin.",
+      "audio": "audio/heard_skin.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.skip",
+      "text": "That's skip.",
+      "tts_text": "That's skip.",
+      "audio": "audio/heard_skip.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.slam",
+      "text": "That's slam.",
+      "tts_text": "That's slam.",
+      "audio": "audio/heard_slam.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.slap",
+      "text": "That's slap.",
+      "tts_text": "That's slap.",
+      "audio": "audio/heard_slap.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.sled",
+      "text": "That's sled.",
+      "tts_text": "That's sled.",
+      "audio": "audio/heard_sled.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.slid",
+      "text": "That's slid.",
+      "tts_text": "That's slid.",
+      "audio": "audio/heard_slid.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.slim",
+      "text": "That's slim.",
+      "tts_text": "That's slim.",
+      "audio": "audio/heard_slim.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.slip",
+      "text": "That's slip.",
+      "tts_text": "That's slip.",
+      "audio": "audio/heard_slip.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.slot",
+      "text": "That's slot.",
+      "tts_text": "That's slot.",
+      "audio": "audio/heard_slot.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.slug",
+      "text": "That's slug.",
+      "tts_text": "That's slug.",
+      "audio": "audio/heard_slug.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.slump",
+      "text": "That's slump.",
+      "tts_text": "That's slump.",
+      "audio": "audio/heard_slump.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.smug",
+      "text": "That's smug.",
+      "tts_text": "That's smug.",
+      "audio": "audio/heard_smug.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.snap",
+      "text": "That's snap.",
+      "tts_text": "That's snap.",
+      "audio": "audio/heard_snap.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.snip",
+      "text": "That's snip.",
+      "tts_text": "That's snip.",
+      "audio": "audio/heard_snip.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.snug",
+      "text": "That's snug.",
+      "tts_text": "That's snug.",
+      "audio": "audio/heard_snug.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.sob",
       "text": "That's sob.",
       "tts_text": "That's sob.",
       "audio": "audio/heard_sob.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.soft",
+      "text": "That's soft.",
+      "tts_text": "That's soft.",
+      "audio": "audio/heard_soft.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.span",
+      "text": "That's span.",
+      "tts_text": "That's span.",
+      "audio": "audio/heard_span.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.sped",
+      "text": "That's sped.",
+      "tts_text": "That's sped.",
+      "audio": "audio/heard_sped.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.spend",
+      "text": "That's spend.",
+      "tts_text": "That's spend.",
+      "audio": "audio/heard_spend.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.spin",
+      "text": "That's spin.",
+      "tts_text": "That's spin.",
+      "audio": "audio/heard_spin.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.spit",
+      "text": "That's spit.",
+      "tts_text": "That's spit.",
+      "audio": "audio/heard_spit.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.spot",
+      "text": "That's spot.",
+      "tts_text": "That's spot.",
+      "audio": "audio/heard_spot.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.spun",
+      "text": "That's spun.",
+      "tts_text": "That's spun.",
+      "audio": "audio/heard_spun.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.stab",
+      "text": "That's stab.",
+      "tts_text": "That's stab.",
+      "audio": "audio/heard_stab.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.stamp",
+      "text": "That's stamp.",
+      "tts_text": "That's stamp.",
+      "audio": "audio/heard_stamp.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.stand",
+      "text": "That's stand.",
+      "tts_text": "That's stand.",
+      "audio": "audio/heard_stand.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.stem",
+      "text": "That's stem.",
+      "tts_text": "That's stem.",
+      "audio": "audio/heard_stem.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.step",
+      "text": "That's step.",
+      "tts_text": "That's step.",
+      "audio": "audio/heard_step.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.stomp",
+      "text": "That's stomp.",
+      "tts_text": "That's stomp.",
+      "audio": "audio/heard_stomp.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.stop",
+      "text": "That's stop.",
+      "tts_text": "That's stop.",
+      "audio": "audio/heard_stop.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.stub",
+      "text": "That's stub.",
+      "tts_text": "That's stub.",
+      "audio": "audio/heard_stub.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.stump",
+      "text": "That's stump.",
+      "tts_text": "That's stump.",
+      "audio": "audio/heard_stump.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.stun",
+      "text": "That's stun.",
+      "tts_text": "That's stun.",
+      "audio": "audio/heard_stun.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"
@@ -2282,6 +4094,42 @@
       "caption": false
     },
     {
+      "key": "heard.swam",
+      "text": "That's swam.",
+      "tts_text": "That's swam.",
+      "audio": "audio/heard_swam.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.swift",
+      "text": "That's swift.",
+      "tts_text": "That's swift.",
+      "audio": "audio/heard_swift.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.swim",
+      "text": "That's swim.",
+      "tts_text": "That's swim.",
+      "audio": "audio/heard_swim.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.tab",
       "text": "That's tab.",
       "tts_text": "That's tab.",
@@ -2330,10 +4178,58 @@
       "caption": false
     },
     {
+      "key": "heard.task",
+      "text": "That's task.",
+      "tts_text": "That's task.",
+      "audio": "audio/heard_task.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.ten",
       "text": "That's ten.",
       "tts_text": "That's ten.",
       "audio": "audio/heard_ten.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.tend",
+      "text": "That's tend.",
+      "tts_text": "That's tend.",
+      "audio": "audio/heard_tend.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.tent",
+      "text": "That's tent.",
+      "tts_text": "That's tent.",
+      "audio": "audio/heard_tent.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.test",
+      "text": "That's test.",
+      "tts_text": "That's test.",
+      "audio": "audio/heard_test.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"
@@ -2390,6 +4286,66 @@
       "caption": false
     },
     {
+      "key": "heard.trap",
+      "text": "That's trap.",
+      "tts_text": "That's trap.",
+      "audio": "audio/heard_trap.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.trim",
+      "text": "That's trim.",
+      "tts_text": "That's trim.",
+      "audio": "audio/heard_trim.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.trip",
+      "text": "That's trip.",
+      "tts_text": "That's trip.",
+      "audio": "audio/heard_trip.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.trot",
+      "text": "That's trot.",
+      "tts_text": "That's trot.",
+      "audio": "audio/heard_trot.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.trust",
+      "text": "That's trust.",
+      "tts_text": "That's trust.",
+      "audio": "audio/heard_trust.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.tub",
       "text": "That's tub.",
       "tts_text": "That's tub.",
@@ -2406,6 +4362,54 @@
       "text": "That's tug.",
       "tts_text": "That's tug.",
       "audio": "audio/heard_tug.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.tusk",
+      "text": "That's tusk.",
+      "tts_text": "That's tusk.",
+      "audio": "audio/heard_tusk.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.twig",
+      "text": "That's twig.",
+      "tts_text": "That's twig.",
+      "audio": "audio/heard_twig.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.twin",
+      "text": "That's twin.",
+      "tts_text": "That's twin.",
+      "audio": "audio/heard_twin.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.twist",
+      "text": "That's twist.",
+      "tts_text": "That's twist.",
+      "audio": "audio/heard_twist.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"
@@ -2462,6 +4466,18 @@
       "caption": false
     },
     {
+      "key": "heard.vest",
+      "text": "That's vest.",
+      "tts_text": "That's vest.",
+      "audio": "audio/heard_vest.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
       "key": "heard.vet",
       "text": "That's vet.",
       "tts_text": "That's vet.",
@@ -2502,6 +4518,30 @@
       "text": "That's wed.",
       "tts_text": "That's wed.",
       "audio": "audio/heard_wed.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.went",
+      "text": "That's went.",
+      "tts_text": "That's went.",
+      "audio": "audio/heard_went.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "agreed misreading: names the word the child read (F-1 verification)"
+      ],
+      "group": "heard",
+      "caption": false
+    },
+    {
+      "key": "heard.west",
+      "text": "That's west.",
+      "tts_text": "That's west.",
+      "audio": "audio/heard_west.mp3",
       "source": "kokoro",
       "contexts": [
         "agreed misreading: names the word the child read (F-1 verification)"

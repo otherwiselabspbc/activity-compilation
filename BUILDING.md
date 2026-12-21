@@ -28,6 +28,7 @@ shared/                        the shared component library (Vision VZ-8, RP-10)
   css/tiles.css                tiles, build line, sound boxes, Done button
   data/letter-sound-confusions.json  letters whose sounds are easy to mix up (b/p, m/n, e/i …), c/k same-sound rule
   data/words-cvc.json          Word Units: 143 VC/CVC short-vowel words with their sound IDs (approved 2026-11-22)
+  data/words-blends.json       Word Units: 170 VCC/CCVC/CVCC/CCVCC short-vowel words, single-letter graphemes (approved 2026-12-21)
   sounds/                      Otto's recorded letter sounds, level-matched (manifest.json, levels.json)
   js/speech-capture.js         speech listener + letter-name and whole-word scorers (Speech Capture Module Spec); speech-bench/ tests it
   data/speech-excluded-words.json  words the current speech set-up can't catch: never targets the child must SAY
@@ -44,6 +45,8 @@ tools/                         build tooling (Node 22; run `npm install` here on
   test/hear-sound-tap-letters.mjs  Node (option and error rules) + headless Chromium test for hear-sound-tap-letters
   test/hear-build-words.mjs    Node (F-10 rules) + headless Chromium test for hear-build-words
   build-narration-see-say-words.mjs  DEC-09 tutor lines + "That's cot." per lexicon word → see-say-words/narration/manifest.json
+  build-narration-hear-sounds-say-word.mjs  PHO-17 tutor lines (+ shared word and "That's …" clips)
+  test/hear-sounds-say-word.mjs  headless Chromium with a scripted recognizer for hear-sounds-say-word
   test/see-say-words.mjs       Node (word scorer) + headless Chromium with a scripted recognizer for see-say-words
   test/run.mjs                 headless Chromium test: flow, feedback loop, requeue, resume, telemetry
   kokoro/                      tokenizer/config for the TTS model (the weights come from npm at install)

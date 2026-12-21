@@ -4,7 +4,7 @@
   "speed": 0.9,
   "sample_rate": 24000,
   "format": "mp3 64 kbps mono",
-  "generated_at": "2026-12-14T18:31:39.743Z",
+  "generated_at": "2026-12-21T04:30:19.800Z",
   "utterances": [
     {
       "key": "check_first",
@@ -167,6 +167,30 @@
       "duration_s": 0.84
     },
     {
+      "key": "word.and",
+      "text": "and",
+      "tts_text": "and.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ˈænd.",
+      "duration_s": 0.84
+    },
+    {
+      "key": "word.ant",
+      "text": "ant",
+      "tts_text": "ant.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ˈænt.",
+      "duration_s": 0.87
+    },
+    {
+      "key": "word.ask",
+      "text": "ask",
+      "tts_text": "ask.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ˈæsk.",
+      "duration_s": 0.86
+    },
+    {
       "key": "word.at",
       "text": "at",
       "tts_text": "at.",
@@ -191,6 +215,14 @@
       "duration_s": 0.86
     },
     {
+      "key": "word.band",
+      "text": "band",
+      "tts_text": "band.",
+      "phoneme_mode": "misaki",
+      "phonemes": "bˈænd.",
+      "duration_s": 0.91
+    },
+    {
       "key": "word.bat",
       "text": "bat",
       "tts_text": "bat.",
@@ -213,6 +245,30 @@
       "phoneme_mode": "misaki",
       "phonemes": "bˈɛɡ.",
       "duration_s": 0.86
+    },
+    {
+      "key": "word.belt",
+      "text": "belt",
+      "tts_text": "belt.",
+      "phoneme_mode": "misaki",
+      "phonemes": "bˈɛlt.",
+      "duration_s": 0.89
+    },
+    {
+      "key": "word.bend",
+      "text": "bend",
+      "tts_text": "bend.",
+      "phoneme_mode": "misaki",
+      "phonemes": "bˈɛnd.",
+      "duration_s": 0.92
+    },
+    {
+      "key": "word.best",
+      "text": "best",
+      "tts_text": "best.",
+      "phoneme_mode": "misaki",
+      "phonemes": "bˈɛst.",
+      "duration_s": 0.9
     },
     {
       "key": "word.bet",
@@ -247,6 +303,54 @@
       "duration_s": 0.86
     },
     {
+      "key": "word.blast",
+      "text": "blast",
+      "tts_text": "blast.",
+      "phoneme_mode": "misaki",
+      "phonemes": "blˈæst.",
+      "duration_s": 0.97
+    },
+    {
+      "key": "word.bled",
+      "text": "bled",
+      "tts_text": "bled.",
+      "phoneme_mode": "misaki",
+      "phonemes": "blˈɛd.",
+      "duration_s": 0.91
+    },
+    {
+      "key": "word.blend",
+      "text": "blend",
+      "tts_text": "blend.",
+      "phoneme_mode": "misaki",
+      "phonemes": "blˈɛnd.",
+      "duration_s": 0.91
+    },
+    {
+      "key": "word.blob",
+      "text": "blob",
+      "tts_text": "blob.",
+      "phoneme_mode": "misaki",
+      "phonemes": "blˈɑb.",
+      "duration_s": 0.91
+    },
+    {
+      "key": "word.bond",
+      "text": "bond",
+      "tts_text": "bond.",
+      "phoneme_mode": "misaki",
+      "phonemes": "bˈɑnd.",
+      "duration_s": 0.94
+    },
+    {
+      "key": "word.brag",
+      "text": "brag",
+      "tts_text": "brag.",
+      "phoneme_mode": "misaki",
+      "phonemes": "bɹˈæɡ.",
+      "duration_s": 0.91
+    },
+    {
       "key": "word.bud",
       "text": "bud",
       "tts_text": "bud.",
@@ -261,6 +365,14 @@
       "phoneme_mode": "misaki",
       "phonemes": "bˈʌɡ.",
       "duration_s": 0.86
+    },
+    {
+      "key": "word.bump",
+      "text": "bump",
+      "tts_text": "bump.",
+      "phoneme_mode": "misaki",
+      "phonemes": "bˈʌmp.",
+      "duration_s": 0.87
     },
     {
       "key": "word.bun",
@@ -287,6 +399,14 @@
       "duration_s": 0.86
     },
     {
+      "key": "word.camp",
+      "text": "camp",
+      "tts_text": "camp.",
+      "phoneme_mode": "misaki",
+      "phonemes": "kˈæmp.",
+      "duration_s": 0.88
+    },
+    {
       "key": "word.can",
       "text": "can",
       "tts_text": "can.",
@@ -303,12 +423,68 @@
       "duration_s": 0.85
     },
     {
+      "key": "word.cast",
+      "text": "cast",
+      "tts_text": "cast.",
+      "phoneme_mode": "misaki",
+      "phonemes": "kˈæst.",
+      "duration_s": 0.93
+    },
+    {
       "key": "word.cat",
       "text": "cat",
       "tts_text": "cat.",
       "phoneme_mode": "misaki",
       "phonemes": "kˈæt.",
       "duration_s": 0.87
+    },
+    {
+      "key": "word.clam",
+      "text": "clam",
+      "tts_text": "clam.",
+      "phoneme_mode": "misaki",
+      "phonemes": "klˈæm.",
+      "duration_s": 0.91
+    },
+    {
+      "key": "word.clamp",
+      "text": "clamp",
+      "tts_text": "clamp.",
+      "phoneme_mode": "misaki",
+      "phonemes": "klˈæmp.",
+      "duration_s": 0.91
+    },
+    {
+      "key": "word.clap",
+      "text": "clap",
+      "tts_text": "clap.",
+      "phoneme_mode": "misaki",
+      "phonemes": "klˈæp.",
+      "duration_s": 0.9
+    },
+    {
+      "key": "word.clip",
+      "text": "clip",
+      "tts_text": "clip.",
+      "phoneme_mode": "misaki",
+      "phonemes": "klˈɪp.",
+      "duration_s": 0.88
+    },
+    {
+      "key": "word.clog",
+      "text": "clog",
+      "tts_text": "clog.",
+      "phoneme_mode": "misaki",
+      "phonemes": "klˈɑɡ.",
+      "duration_s": 0.92
+    },
+    {
+      "key": "word.club",
+      "text": "club",
+      "tts_text": "club.",
+      "phoneme_mode": "misaki",
+      "phonemes": "klˈʌb.",
+      "duration_s": 0.88
     },
     {
       "key": "word.cob",
@@ -327,12 +503,52 @@
       "duration_s": 0.85
     },
     {
+      "key": "word.cost",
+      "text": "cost",
+      "tts_text": "cost.",
+      "phoneme_mode": "misaki",
+      "phonemes": "kˈɔst.",
+      "duration_s": 0.92
+    },
+    {
       "key": "word.cot",
       "text": "cot",
       "tts_text": "cot.",
       "phoneme_mode": "misaki",
       "phonemes": "kˈɑt.",
       "duration_s": 0.86
+    },
+    {
+      "key": "word.crab",
+      "text": "crab",
+      "tts_text": "crab.",
+      "phoneme_mode": "misaki",
+      "phonemes": "kɹˈæb.",
+      "duration_s": 0.92
+    },
+    {
+      "key": "word.crisp",
+      "text": "crisp",
+      "tts_text": "crisp.",
+      "phoneme_mode": "misaki",
+      "phonemes": "kɹˈɪsp.",
+      "duration_s": 0.93
+    },
+    {
+      "key": "word.crop",
+      "text": "crop",
+      "tts_text": "crop.",
+      "phoneme_mode": "misaki",
+      "phonemes": "kɹˈɑp.",
+      "duration_s": 0.9
+    },
+    {
+      "key": "word.crust",
+      "text": "crust",
+      "tts_text": "crust.",
+      "phoneme_mode": "misaki",
+      "phonemes": "kɹˈʌst.",
+      "duration_s": 0.93
     },
     {
       "key": "word.cub",
@@ -367,12 +583,36 @@
       "duration_s": 0.86
     },
     {
+      "key": "word.damp",
+      "text": "damp",
+      "tts_text": "damp.",
+      "phoneme_mode": "misaki",
+      "phonemes": "dˈæmp.",
+      "duration_s": 0.88
+    },
+    {
       "key": "word.den",
       "text": "den",
       "tts_text": "den.",
       "phoneme_mode": "misaki",
       "phonemes": "dˈɛn.",
       "duration_s": 0.86
+    },
+    {
+      "key": "word.dent",
+      "text": "dent",
+      "tts_text": "dent.",
+      "phoneme_mode": "misaki",
+      "phonemes": "dˈɛnt.",
+      "duration_s": 0.89
+    },
+    {
+      "key": "word.desk",
+      "text": "desk",
+      "tts_text": "desk.",
+      "phoneme_mode": "misaki",
+      "phonemes": "dˈɛsk.",
+      "duration_s": 0.91
     },
     {
       "key": "word.did",
@@ -399,6 +639,14 @@
       "duration_s": 0.84
     },
     {
+      "key": "word.disk",
+      "text": "disk",
+      "tts_text": "disk.",
+      "phoneme_mode": "misaki",
+      "phonemes": "dˈɪsk.",
+      "duration_s": 0.89
+    },
+    {
       "key": "word.dog",
       "text": "dog",
       "tts_text": "dog.",
@@ -415,12 +663,92 @@
       "duration_s": 0.86
     },
     {
+      "key": "word.drag",
+      "text": "drag",
+      "tts_text": "drag.",
+      "phoneme_mode": "misaki",
+      "phonemes": "dɹˈæɡ.",
+      "duration_s": 0.91
+    },
+    {
+      "key": "word.drift",
+      "text": "drift",
+      "tts_text": "drift.",
+      "phoneme_mode": "misaki",
+      "phonemes": "dɹˈɪft.",
+      "duration_s": 0.93
+    },
+    {
+      "key": "word.drip",
+      "text": "drip",
+      "tts_text": "drip.",
+      "phoneme_mode": "misaki",
+      "phonemes": "dɹˈɪp.",
+      "duration_s": 0.88
+    },
+    {
+      "key": "word.drop",
+      "text": "drop",
+      "tts_text": "drop.",
+      "phoneme_mode": "misaki",
+      "phonemes": "dɹˈɑp.",
+      "duration_s": 0.91
+    },
+    {
+      "key": "word.drum",
+      "text": "drum",
+      "tts_text": "drum.",
+      "phoneme_mode": "misaki",
+      "phonemes": "dɹˈʌm.",
+      "duration_s": 0.88
+    },
+    {
       "key": "word.dug",
       "text": "dug",
       "tts_text": "dug.",
       "phoneme_mode": "misaki",
       "phonemes": "dˈʌɡ.",
       "duration_s": 0.86
+    },
+    {
+      "key": "word.dump",
+      "text": "dump",
+      "tts_text": "dump.",
+      "phoneme_mode": "misaki",
+      "phonemes": "dˈʌmp.",
+      "duration_s": 0.88
+    },
+    {
+      "key": "word.dust",
+      "text": "dust",
+      "tts_text": "dust.",
+      "phoneme_mode": "misaki",
+      "phonemes": "dˈʌst.",
+      "duration_s": 0.88
+    },
+    {
+      "key": "word.elf",
+      "text": "elf",
+      "tts_text": "elf.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ˈɛlf.",
+      "duration_s": 0.85
+    },
+    {
+      "key": "word.end",
+      "text": "end",
+      "tts_text": "end.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ˈɛnd.",
+      "duration_s": 0.87
+    },
+    {
+      "key": "word.fact",
+      "text": "fact",
+      "tts_text": "fact.",
+      "phoneme_mode": "misaki",
+      "phonemes": "fˈækt.",
+      "duration_s": 0.94
     },
     {
       "key": "word.fan",
@@ -431,12 +759,28 @@
       "duration_s": 0.87
     },
     {
+      "key": "word.fast",
+      "text": "fast",
+      "tts_text": "fast.",
+      "phoneme_mode": "misaki",
+      "phonemes": "fˈæst.",
+      "duration_s": 0.95
+    },
+    {
       "key": "word.fed",
       "text": "fed",
       "tts_text": "fed.",
       "phoneme_mode": "misaki",
       "phonemes": "fˈɛd.",
       "duration_s": 0.86
+    },
+    {
+      "key": "word.felt",
+      "text": "felt",
+      "tts_text": "felt.",
+      "phoneme_mode": "misaki",
+      "phonemes": "fˈɛlt.",
+      "duration_s": 0.89
     },
     {
       "key": "word.fig",
@@ -447,12 +791,28 @@
       "duration_s": 0.87
     },
     {
+      "key": "word.film",
+      "text": "film",
+      "tts_text": "film.",
+      "phoneme_mode": "misaki",
+      "phonemes": "fˈɪlm.",
+      "duration_s": 0.89
+    },
+    {
       "key": "word.fin",
       "text": "fin",
       "tts_text": "fin.",
       "phoneme_mode": "misaki",
       "phonemes": "fˈɪn.",
       "duration_s": 0.84
+    },
+    {
+      "key": "word.fist",
+      "text": "fist",
+      "tts_text": "fist.",
+      "phoneme_mode": "misaki",
+      "phonemes": "fˈɪst.",
+      "duration_s": 0.91
     },
     {
       "key": "word.fit",
@@ -463,12 +823,84 @@
       "duration_s": 0.84
     },
     {
+      "key": "word.flag",
+      "text": "flag",
+      "tts_text": "flag.",
+      "phoneme_mode": "misaki",
+      "phonemes": "flˈæɡ.",
+      "duration_s": 0.91
+    },
+    {
+      "key": "word.flap",
+      "text": "flap",
+      "tts_text": "flap.",
+      "phoneme_mode": "misaki",
+      "phonemes": "flˈæp.",
+      "duration_s": 0.89
+    },
+    {
+      "key": "word.flat",
+      "text": "flat",
+      "tts_text": "flat.",
+      "phoneme_mode": "misaki",
+      "phonemes": "flˈæt.",
+      "duration_s": 0.9
+    },
+    {
+      "key": "word.fled",
+      "text": "fled",
+      "tts_text": "fled.",
+      "phoneme_mode": "misaki",
+      "phonemes": "flˈɛd.",
+      "duration_s": 0.91
+    },
+    {
+      "key": "word.flip",
+      "text": "flip",
+      "tts_text": "flip.",
+      "phoneme_mode": "misaki",
+      "phonemes": "flˈɪp.",
+      "duration_s": 0.9
+    },
+    {
+      "key": "word.flop",
+      "text": "flop",
+      "tts_text": "flop.",
+      "phoneme_mode": "misaki",
+      "phonemes": "flˈɑp.",
+      "duration_s": 0.91
+    },
+    {
       "key": "word.fog",
       "text": "fog",
       "tts_text": "fog.",
       "phoneme_mode": "misaki",
       "phonemes": "fˈɑɡ.",
       "duration_s": 0.91
+    },
+    {
+      "key": "word.fond",
+      "text": "fond",
+      "tts_text": "fond.",
+      "phoneme_mode": "misaki",
+      "phonemes": "fˈɑnd.",
+      "duration_s": 0.91
+    },
+    {
+      "key": "word.frog",
+      "text": "frog",
+      "tts_text": "frog.",
+      "phoneme_mode": "misaki",
+      "phonemes": "fɹˈɑɡ.",
+      "duration_s": 0.95
+    },
+    {
+      "key": "word.frost",
+      "text": "frost",
+      "tts_text": "frost.",
+      "phoneme_mode": "misaki",
+      "phonemes": "fɹˈɔst.",
+      "duration_s": 0.98
     },
     {
       "key": "word.fun",
@@ -479,12 +911,28 @@
       "duration_s": 0.85
     },
     {
+      "key": "word.fund",
+      "text": "fund",
+      "tts_text": "fund.",
+      "phoneme_mode": "misaki",
+      "phonemes": "fˈʌnd.",
+      "duration_s": 0.89
+    },
+    {
       "key": "word.gap",
       "text": "gap",
       "tts_text": "gap.",
       "phoneme_mode": "misaki",
       "phonemes": "ɡˈæp.",
       "duration_s": 0.86
+    },
+    {
+      "key": "word.gasp",
+      "text": "gasp",
+      "tts_text": "gasp.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ɡˈæsp.",
+      "duration_s": 0.95
     },
     {
       "key": "word.get",
@@ -495,6 +943,30 @@
       "duration_s": 0.86
     },
     {
+      "key": "word.gift",
+      "text": "gift",
+      "tts_text": "gift.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ɡˈɪft.",
+      "duration_s": 0.9
+    },
+    {
+      "key": "word.glad",
+      "text": "glad",
+      "tts_text": "glad.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ɡlˈæd.",
+      "duration_s": 0.88
+    },
+    {
+      "key": "word.golf",
+      "text": "golf",
+      "tts_text": "golf.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ɡˈɑlf.",
+      "duration_s": 0.92
+    },
+    {
       "key": "word.got",
       "text": "got",
       "tts_text": "got.",
@@ -503,12 +975,76 @@
       "duration_s": 0.87
     },
     {
+      "key": "word.grab",
+      "text": "grab",
+      "tts_text": "grab.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ɡɹˈæb.",
+      "duration_s": 0.91
+    },
+    {
+      "key": "word.grand",
+      "text": "grand",
+      "tts_text": "grand.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ɡɹˈænd.",
+      "duration_s": 0.94
+    },
+    {
+      "key": "word.grid",
+      "text": "grid",
+      "tts_text": "grid.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ɡɹˈɪd.",
+      "duration_s": 0.88
+    },
+    {
+      "key": "word.grin",
+      "text": "grin",
+      "tts_text": "grin.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ɡɹˈɪn.",
+      "duration_s": 0.87
+    },
+    {
+      "key": "word.grip",
+      "text": "grip",
+      "tts_text": "grip.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ɡɹˈɪp.",
+      "duration_s": 0.89
+    },
+    {
+      "key": "word.grub",
+      "text": "grub",
+      "tts_text": "grub.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ɡɹˈʌb.",
+      "duration_s": 0.88
+    },
+    {
+      "key": "word.gulp",
+      "text": "gulp",
+      "tts_text": "gulp.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ɡˈʌlp.",
+      "duration_s": 0.89
+    },
+    {
       "key": "word.gum",
       "text": "gum",
       "tts_text": "gum.",
       "phoneme_mode": "misaki",
       "phonemes": "ɡˈʌm.",
       "duration_s": 0.84
+    },
+    {
+      "key": "word.gust",
+      "text": "gust",
+      "tts_text": "gust.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ɡˈʌst.",
+      "duration_s": 0.91
     },
     {
       "key": "word.had",
@@ -527,12 +1063,36 @@
       "duration_s": 0.85
     },
     {
+      "key": "word.hand",
+      "text": "hand",
+      "tts_text": "hand.",
+      "phoneme_mode": "misaki",
+      "phonemes": "hˈænd.",
+      "duration_s": 0.89
+    },
+    {
       "key": "word.hat",
       "text": "hat",
       "tts_text": "hat.",
       "phoneme_mode": "misaki",
       "phonemes": "hˈæt.",
       "duration_s": 0.83
+    },
+    {
+      "key": "word.held",
+      "text": "held",
+      "tts_text": "held.",
+      "phoneme_mode": "misaki",
+      "phonemes": "hˈɛld.",
+      "duration_s": 0.87
+    },
+    {
+      "key": "word.help",
+      "text": "help",
+      "tts_text": "help.",
+      "phoneme_mode": "misaki",
+      "phonemes": "hˈɛlp.",
+      "duration_s": 0.89
     },
     {
       "key": "word.hen",
@@ -557,6 +1117,14 @@
       "phoneme_mode": "misaki",
       "phonemes": "hˈɪm.",
       "duration_s": 0.81
+    },
+    {
+      "key": "word.hint",
+      "text": "hint",
+      "tts_text": "hint.",
+      "phoneme_mode": "misaki",
+      "phonemes": "hˈɪnt.",
+      "duration_s": 0.9
     },
     {
       "key": "word.hip",
@@ -613,6 +1181,14 @@
       "phoneme_mode": "misaki",
       "phonemes": "hˈʌm.",
       "duration_s": 0.82
+    },
+    {
+      "key": "word.hunt",
+      "text": "hunt",
+      "tts_text": "hunt.",
+      "phoneme_mode": "misaki",
+      "phonemes": "hˈʌnt.",
+      "duration_s": 0.9
     },
     {
       "key": "word.hut",
@@ -679,6 +1255,30 @@
       "duration_s": 0.86
     },
     {
+      "key": "word.jump",
+      "text": "jump",
+      "tts_text": "jump.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ʤˈʌmp.",
+      "duration_s": 0.88
+    },
+    {
+      "key": "word.just",
+      "text": "just",
+      "tts_text": "just.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ʤˈʌst.",
+      "duration_s": 0.88
+    },
+    {
+      "key": "word.kept",
+      "text": "kept",
+      "tts_text": "kept.",
+      "phoneme_mode": "misaki",
+      "phonemes": "kˈɛpt.",
+      "duration_s": 0.9
+    },
+    {
       "key": "word.kid",
       "text": "kid",
       "tts_text": "kid.",
@@ -695,12 +1295,36 @@
       "duration_s": 0.87
     },
     {
+      "key": "word.lamp",
+      "text": "lamp",
+      "tts_text": "lamp.",
+      "phoneme_mode": "misaki",
+      "phonemes": "lˈæmp.",
+      "duration_s": 0.88
+    },
+    {
+      "key": "word.land",
+      "text": "land",
+      "tts_text": "land.",
+      "phoneme_mode": "misaki",
+      "phonemes": "lˈænd.",
+      "duration_s": 0.91
+    },
+    {
       "key": "word.lap",
       "text": "lap",
       "tts_text": "lap.",
       "phoneme_mode": "misaki",
       "phonemes": "lˈæp.",
       "duration_s": 0.86
+    },
+    {
+      "key": "word.last",
+      "text": "last",
+      "tts_text": "last.",
+      "phoneme_mode": "misaki",
+      "phonemes": "lˈæst.",
+      "duration_s": 0.97
     },
     {
       "key": "word.led",
@@ -711,12 +1335,28 @@
       "duration_s": 0.83
     },
     {
+      "key": "word.left",
+      "text": "left",
+      "tts_text": "left.",
+      "phoneme_mode": "misaki",
+      "phonemes": "lˈɛft.",
+      "duration_s": 0.93
+    },
+    {
       "key": "word.leg",
       "text": "leg",
       "tts_text": "leg.",
       "phoneme_mode": "misaki",
       "phonemes": "lˈɛɡ.",
       "duration_s": 0.88
+    },
+    {
+      "key": "word.lend",
+      "text": "lend",
+      "tts_text": "lend.",
+      "phoneme_mode": "misaki",
+      "phonemes": "lˈɛnd.",
+      "duration_s": 0.91
     },
     {
       "key": "word.let",
@@ -735,12 +1375,36 @@
       "duration_s": 0.85
     },
     {
+      "key": "word.lift",
+      "text": "lift",
+      "tts_text": "lift.",
+      "phoneme_mode": "misaki",
+      "phonemes": "lˈɪft.",
+      "duration_s": 0.9
+    },
+    {
+      "key": "word.limp",
+      "text": "limp",
+      "tts_text": "limp.",
+      "phoneme_mode": "misaki",
+      "phonemes": "lˈɪmp.",
+      "duration_s": 0.89
+    },
+    {
       "key": "word.lip",
       "text": "lip",
       "tts_text": "lip.",
       "phoneme_mode": "misaki",
       "phonemes": "lˈɪp.",
       "duration_s": 0.85
+    },
+    {
+      "key": "word.list",
+      "text": "list",
+      "tts_text": "list.",
+      "phoneme_mode": "misaki",
+      "phonemes": "lˈɪst.",
+      "duration_s": 0.87
     },
     {
       "key": "word.lit",
@@ -759,12 +1423,28 @@
       "duration_s": 0.91
     },
     {
+      "key": "word.lost",
+      "text": "lost",
+      "tts_text": "lost.",
+      "phoneme_mode": "misaki",
+      "phonemes": "lˈɔst.",
+      "duration_s": 0.91
+    },
+    {
       "key": "word.lot",
       "text": "lot",
       "tts_text": "lot.",
       "phoneme_mode": "misaki",
       "phonemes": "lˈɑt.",
       "duration_s": 0.87
+    },
+    {
+      "key": "word.lump",
+      "text": "lump",
+      "tts_text": "lump.",
+      "phoneme_mode": "misaki",
+      "phonemes": "lˈʌmp.",
+      "duration_s": 0.89
     },
     {
       "key": "word.mad",
@@ -791,12 +1471,28 @@
       "duration_s": 0.86
     },
     {
+      "key": "word.mask",
+      "text": "mask",
+      "tts_text": "mask.",
+      "phoneme_mode": "misaki",
+      "phonemes": "mˈæsk.",
+      "duration_s": 0.97
+    },
+    {
       "key": "word.mat",
       "text": "mat",
       "tts_text": "mat.",
       "phoneme_mode": "misaki",
       "phonemes": "mˈæt.",
       "duration_s": 0.86
+    },
+    {
+      "key": "word.melt",
+      "text": "melt",
+      "tts_text": "melt.",
+      "phoneme_mode": "misaki",
+      "phonemes": "mˈɛlt.",
+      "duration_s": 0.91
     },
     {
       "key": "word.men",
@@ -807,12 +1503,44 @@
       "duration_s": 0.86
     },
     {
+      "key": "word.mend",
+      "text": "mend",
+      "tts_text": "mend.",
+      "phoneme_mode": "misaki",
+      "phonemes": "mˈɛnd.",
+      "duration_s": 0.91
+    },
+    {
       "key": "word.met",
       "text": "met",
       "tts_text": "met.",
       "phoneme_mode": "misaki",
       "phonemes": "mˈɛt.",
       "duration_s": 0.85
+    },
+    {
+      "key": "word.milk",
+      "text": "milk",
+      "tts_text": "milk.",
+      "phoneme_mode": "misaki",
+      "phonemes": "mˈɪlk.",
+      "duration_s": 0.89
+    },
+    {
+      "key": "word.mint",
+      "text": "mint",
+      "tts_text": "mint.",
+      "phoneme_mode": "misaki",
+      "phonemes": "mˈɪnt.",
+      "duration_s": 0.89
+    },
+    {
+      "key": "word.mist",
+      "text": "mist",
+      "tts_text": "mist.",
+      "phoneme_mode": "misaki",
+      "phonemes": "mˈɪst.",
+      "duration_s": 0.89
     },
     {
       "key": "word.mom",
@@ -847,12 +1575,28 @@
       "duration_s": 0.87
     },
     {
+      "key": "word.must",
+      "text": "must",
+      "tts_text": "must.",
+      "phoneme_mode": "misaki",
+      "phonemes": "mˈʌst.",
+      "duration_s": 0.85
+    },
+    {
       "key": "word.nap",
       "text": "nap",
       "tts_text": "nap.",
       "phoneme_mode": "misaki",
       "phonemes": "nˈæp.",
       "duration_s": 0.85
+    },
+    {
+      "key": "word.nest",
+      "text": "nest",
+      "tts_text": "nest.",
+      "phoneme_mode": "misaki",
+      "phonemes": "nˈɛst.",
+      "duration_s": 0.89
     },
     {
       "key": "word.net",
@@ -901,6 +1645,22 @@
       "phoneme_mode": "misaki",
       "phonemes": "pˈæn.",
       "duration_s": 0.84
+    },
+    {
+      "key": "word.pant",
+      "text": "pant",
+      "tts_text": "pant.",
+      "phoneme_mode": "misaki",
+      "phonemes": "pˈænt.",
+      "duration_s": 0.88
+    },
+    {
+      "key": "word.past",
+      "text": "past",
+      "tts_text": "past.",
+      "phoneme_mode": "misaki",
+      "phonemes": "pˈæst.",
+      "duration_s": 0.92
     },
     {
       "key": "word.pat",
@@ -959,12 +1719,68 @@
       "duration_s": 0.87
     },
     {
+      "key": "word.plan",
+      "text": "plan",
+      "tts_text": "plan.",
+      "phoneme_mode": "misaki",
+      "phonemes": "plˈæn.",
+      "duration_s": 0.88
+    },
+    {
+      "key": "word.plant",
+      "text": "plant",
+      "tts_text": "plant.",
+      "phoneme_mode": "misaki",
+      "phonemes": "plˈænt.",
+      "duration_s": 0.92
+    },
+    {
+      "key": "word.plop",
+      "text": "plop",
+      "tts_text": "plop.",
+      "phoneme_mode": "misaki",
+      "phonemes": "plˈɑp.",
+      "duration_s": 0.89
+    },
+    {
+      "key": "word.plot",
+      "text": "plot",
+      "tts_text": "plot.",
+      "phoneme_mode": "misaki",
+      "phonemes": "plˈɑt.",
+      "duration_s": 0.88
+    },
+    {
+      "key": "word.plug",
+      "text": "plug",
+      "tts_text": "plug.",
+      "phoneme_mode": "misaki",
+      "phonemes": "plˈʌɡ.",
+      "duration_s": 0.88
+    },
+    {
+      "key": "word.plum",
+      "text": "plum",
+      "tts_text": "plum.",
+      "phoneme_mode": "misaki",
+      "phonemes": "plˈʌm.",
+      "duration_s": 0.89
+    },
+    {
       "key": "word.pod",
       "text": "pod",
       "tts_text": "pod.",
       "phoneme_mode": "misaki",
       "phonemes": "pˈɑd.",
       "duration_s": 0.87
+    },
+    {
+      "key": "word.pond",
+      "text": "pond",
+      "tts_text": "pond.",
+      "phoneme_mode": "misaki",
+      "phonemes": "pˈɑnd.",
+      "duration_s": 0.89
     },
     {
       "key": "word.pop",
@@ -983,6 +1799,30 @@
       "duration_s": 0.84
     },
     {
+      "key": "word.print",
+      "text": "print",
+      "tts_text": "print.",
+      "phoneme_mode": "misaki",
+      "phonemes": "pɹˈɪnt.",
+      "duration_s": 0.9
+    },
+    {
+      "key": "word.prop",
+      "text": "prop",
+      "tts_text": "prop.",
+      "phoneme_mode": "misaki",
+      "phonemes": "pɹˈɑp.",
+      "duration_s": 0.9
+    },
+    {
+      "key": "word.pump",
+      "text": "pump",
+      "tts_text": "pump.",
+      "phoneme_mode": "misaki",
+      "phonemes": "pˈʌmp.",
+      "duration_s": 0.88
+    },
+    {
       "key": "word.pup",
       "text": "pup",
       "tts_text": "pup.",
@@ -991,12 +1831,28 @@
       "duration_s": 0.83
     },
     {
+      "key": "word.raft",
+      "text": "raft",
+      "tts_text": "raft.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ɹˈæft.",
+      "duration_s": 0.91
+    },
+    {
       "key": "word.rag",
       "text": "rag",
       "tts_text": "rag.",
       "phoneme_mode": "misaki",
       "phonemes": "ɹˈæɡ.",
       "duration_s": 0.89
+    },
+    {
+      "key": "word.ramp",
+      "text": "ramp",
+      "tts_text": "ramp.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ɹˈæmp.",
+      "duration_s": 0.9
     },
     {
       "key": "word.ran",
@@ -1023,6 +1879,22 @@
       "duration_s": 0.87
     },
     {
+      "key": "word.rent",
+      "text": "rent",
+      "tts_text": "rent.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ɹˈɛnt.",
+      "duration_s": 0.87
+    },
+    {
+      "key": "word.rest",
+      "text": "rest",
+      "tts_text": "rest.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ɹˈɛst.",
+      "duration_s": 0.89
+    },
+    {
       "key": "word.rib",
       "text": "rib",
       "tts_text": "rib.",
@@ -1037,6 +1909,14 @@
       "phoneme_mode": "misaki",
       "phonemes": "ɹˈɪp.",
       "duration_s": 0.84
+    },
+    {
+      "key": "word.risk",
+      "text": "risk",
+      "tts_text": "risk.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ɹˈɪsk.",
+      "duration_s": 0.9
     },
     {
       "key": "word.rod",
@@ -1079,12 +1959,28 @@
       "duration_s": 0.85
     },
     {
+      "key": "word.rust",
+      "text": "rust",
+      "tts_text": "rust.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ɹˈʌst.",
+      "duration_s": 0.89
+    },
+    {
       "key": "word.sad",
       "text": "sad",
       "tts_text": "sad.",
       "phoneme_mode": "misaki",
       "phonemes": "sˈæd.",
       "duration_s": 0.85
+    },
+    {
+      "key": "word.sand",
+      "text": "sand",
+      "tts_text": "sand.",
+      "phoneme_mode": "misaki",
+      "phonemes": "sˈænd.",
+      "duration_s": 0.93
     },
     {
       "key": "word.sat",
@@ -1095,12 +1991,52 @@
       "duration_s": 0.87
     },
     {
+      "key": "word.scan",
+      "text": "scan",
+      "tts_text": "scan.",
+      "phoneme_mode": "misaki",
+      "phonemes": "skˈæn.",
+      "duration_s": 0.94
+    },
+    {
+      "key": "word.self",
+      "text": "self",
+      "tts_text": "self.",
+      "phoneme_mode": "misaki",
+      "phonemes": "sˈɛlf.",
+      "duration_s": 0.91
+    },
+    {
+      "key": "word.send",
+      "text": "send",
+      "tts_text": "send.",
+      "phoneme_mode": "misaki",
+      "phonemes": "sˈɛnd.",
+      "duration_s": 0.91
+    },
+    {
+      "key": "word.sent",
+      "text": "sent",
+      "tts_text": "sent.",
+      "phoneme_mode": "misaki",
+      "phonemes": "sˈɛnt.",
+      "duration_s": 0.88
+    },
+    {
       "key": "word.set",
       "text": "set",
       "tts_text": "set.",
       "phoneme_mode": "misaki",
       "phonemes": "sˈɛt.",
       "duration_s": 0.86
+    },
+    {
+      "key": "word.silk",
+      "text": "silk",
+      "tts_text": "silk.",
+      "phoneme_mode": "misaki",
+      "phonemes": "sˈɪlk.",
+      "duration_s": 0.93
     },
     {
       "key": "word.sip",
@@ -1119,12 +2055,284 @@
       "duration_s": 0.85
     },
     {
+      "key": "word.skid",
+      "text": "skid",
+      "tts_text": "skid.",
+      "phoneme_mode": "misaki",
+      "phonemes": "skˈɪd.",
+      "duration_s": 0.94
+    },
+    {
+      "key": "word.skin",
+      "text": "skin",
+      "tts_text": "skin.",
+      "phoneme_mode": "misaki",
+      "phonemes": "skˈɪn.",
+      "duration_s": 0.93
+    },
+    {
+      "key": "word.skip",
+      "text": "skip",
+      "tts_text": "skip.",
+      "phoneme_mode": "misaki",
+      "phonemes": "skˈɪp.",
+      "duration_s": 0.92
+    },
+    {
+      "key": "word.slam",
+      "text": "slam",
+      "tts_text": "slam.",
+      "phoneme_mode": "misaki",
+      "phonemes": "slˈæm.",
+      "duration_s": 0.93
+    },
+    {
+      "key": "word.slap",
+      "text": "slap",
+      "tts_text": "slap.",
+      "phoneme_mode": "misaki",
+      "phonemes": "slˈæp.",
+      "duration_s": 0.92
+    },
+    {
+      "key": "word.sled",
+      "text": "sled",
+      "tts_text": "sled.",
+      "phoneme_mode": "misaki",
+      "phonemes": "slˈɛd.",
+      "duration_s": 0.9
+    },
+    {
+      "key": "word.slid",
+      "text": "slid",
+      "tts_text": "slid.",
+      "phoneme_mode": "misaki",
+      "phonemes": "slˈɪd.",
+      "duration_s": 0.89
+    },
+    {
+      "key": "word.slim",
+      "text": "slim",
+      "tts_text": "slim.",
+      "phoneme_mode": "misaki",
+      "phonemes": "slˈɪm.",
+      "duration_s": 0.91
+    },
+    {
+      "key": "word.slip",
+      "text": "slip",
+      "tts_text": "slip.",
+      "phoneme_mode": "misaki",
+      "phonemes": "slˈɪp.",
+      "duration_s": 0.89
+    },
+    {
+      "key": "word.slot",
+      "text": "slot",
+      "tts_text": "slot.",
+      "phoneme_mode": "misaki",
+      "phonemes": "slˈɑt.",
+      "duration_s": 0.92
+    },
+    {
+      "key": "word.slug",
+      "text": "slug",
+      "tts_text": "slug.",
+      "phoneme_mode": "misaki",
+      "phonemes": "slˈʌɡ.",
+      "duration_s": 0.9
+    },
+    {
+      "key": "word.slump",
+      "text": "slump",
+      "tts_text": "slump.",
+      "phoneme_mode": "misaki",
+      "phonemes": "slˈʌmp.",
+      "duration_s": 0.9
+    },
+    {
+      "key": "word.smug",
+      "text": "smug",
+      "tts_text": "smug.",
+      "phoneme_mode": "misaki",
+      "phonemes": "smˈʌɡ.",
+      "duration_s": 0.9
+    },
+    {
+      "key": "word.snap",
+      "text": "snap",
+      "tts_text": "snap.",
+      "phoneme_mode": "misaki",
+      "phonemes": "snˈæp.",
+      "duration_s": 0.94
+    },
+    {
+      "key": "word.snip",
+      "text": "snip",
+      "tts_text": "snip.",
+      "phoneme_mode": "misaki",
+      "phonemes": "snˈɪp.",
+      "duration_s": 0.89
+    },
+    {
+      "key": "word.snug",
+      "text": "snug",
+      "tts_text": "snug.",
+      "phoneme_mode": "misaki",
+      "phonemes": "snˈʌɡ.",
+      "duration_s": 0.9
+    },
+    {
       "key": "word.sob",
       "text": "sob",
       "tts_text": "sob.",
       "phoneme_mode": "misaki",
       "phonemes": "sˈɑb.",
       "duration_s": 0.91
+    },
+    {
+      "key": "word.soft",
+      "text": "soft",
+      "tts_text": "soft.",
+      "phoneme_mode": "misaki",
+      "phonemes": "sˈɔft.",
+      "duration_s": 0.94
+    },
+    {
+      "key": "word.span",
+      "text": "span",
+      "tts_text": "span.",
+      "phoneme_mode": "misaki",
+      "phonemes": "spˈæn.",
+      "duration_s": 0.95
+    },
+    {
+      "key": "word.sped",
+      "text": "sped",
+      "tts_text": "sped.",
+      "phoneme_mode": "misaki",
+      "phonemes": "spˈɛd.",
+      "duration_s": 0.93
+    },
+    {
+      "key": "word.spend",
+      "text": "spend",
+      "tts_text": "spend.",
+      "phoneme_mode": "misaki",
+      "phonemes": "spˈɛnd.",
+      "duration_s": 0.94
+    },
+    {
+      "key": "word.spin",
+      "text": "spin",
+      "tts_text": "spin.",
+      "phoneme_mode": "misaki",
+      "phonemes": "spˈɪn.",
+      "duration_s": 0.93
+    },
+    {
+      "key": "word.spit",
+      "text": "spit",
+      "tts_text": "spit.",
+      "phoneme_mode": "misaki",
+      "phonemes": "spˈɪt.",
+      "duration_s": 0.9
+    },
+    {
+      "key": "word.spot",
+      "text": "spot",
+      "tts_text": "spot.",
+      "phoneme_mode": "misaki",
+      "phonemes": "spˈɑt.",
+      "duration_s": 0.95
+    },
+    {
+      "key": "word.spun",
+      "text": "spun",
+      "tts_text": "spun.",
+      "phoneme_mode": "misaki",
+      "phonemes": "spˈʌn.",
+      "duration_s": 0.91
+    },
+    {
+      "key": "word.stab",
+      "text": "stab",
+      "tts_text": "stab.",
+      "phoneme_mode": "misaki",
+      "phonemes": "stˈæb.",
+      "duration_s": 0.92
+    },
+    {
+      "key": "word.stamp",
+      "text": "stamp",
+      "tts_text": "stamp.",
+      "phoneme_mode": "misaki",
+      "phonemes": "stˈæmp.",
+      "duration_s": 0.93
+    },
+    {
+      "key": "word.stand",
+      "text": "stand",
+      "tts_text": "stand.",
+      "phoneme_mode": "misaki",
+      "phonemes": "stˈænd.",
+      "duration_s": 0.95
+    },
+    {
+      "key": "word.stem",
+      "text": "stem",
+      "tts_text": "stem.",
+      "phoneme_mode": "misaki",
+      "phonemes": "stˈɛm.",
+      "duration_s": 0.9
+    },
+    {
+      "key": "word.step",
+      "text": "step",
+      "tts_text": "step.",
+      "phoneme_mode": "misaki",
+      "phonemes": "stˈɛp.",
+      "duration_s": 0.9
+    },
+    {
+      "key": "word.stomp",
+      "text": "stomp",
+      "tts_text": "stomp.",
+      "phoneme_mode": "misaki",
+      "phonemes": "stˈɑmp.",
+      "duration_s": 0.92
+    },
+    {
+      "key": "word.stop",
+      "text": "stop",
+      "tts_text": "stop.",
+      "phoneme_mode": "misaki",
+      "phonemes": "stˈɑp.",
+      "duration_s": 0.88
+    },
+    {
+      "key": "word.stub",
+      "text": "stub",
+      "tts_text": "stub.",
+      "phoneme_mode": "misaki",
+      "phonemes": "stˈʌb.",
+      "duration_s": 0.92
+    },
+    {
+      "key": "word.stump",
+      "text": "stump",
+      "tts_text": "stump.",
+      "phoneme_mode": "misaki",
+      "phonemes": "stˈʌmp.",
+      "duration_s": 0.88
+    },
+    {
+      "key": "word.stun",
+      "text": "stun",
+      "tts_text": "stun.",
+      "phoneme_mode": "misaki",
+      "phonemes": "stˈʌn.",
+      "duration_s": 0.88
     },
     {
       "key": "word.sub",
@@ -1151,6 +2359,30 @@
       "duration_s": 0.86
     },
     {
+      "key": "word.swam",
+      "text": "swam",
+      "tts_text": "swam.",
+      "phoneme_mode": "misaki",
+      "phonemes": "swˈæm.",
+      "duration_s": 0.94
+    },
+    {
+      "key": "word.swift",
+      "text": "swift",
+      "tts_text": "swift.",
+      "phoneme_mode": "misaki",
+      "phonemes": "swˈɪft.",
+      "duration_s": 0.94
+    },
+    {
+      "key": "word.swim",
+      "text": "swim",
+      "tts_text": "swim.",
+      "phoneme_mode": "misaki",
+      "phonemes": "swˈɪm.",
+      "duration_s": 0.9
+    },
+    {
       "key": "word.tag",
       "text": "tag",
       "tts_text": "tag.",
@@ -1167,12 +2399,44 @@
       "duration_s": 0.84
     },
     {
+      "key": "word.task",
+      "text": "task",
+      "tts_text": "task.",
+      "phoneme_mode": "misaki",
+      "phonemes": "tˈæsk.",
+      "duration_s": 0.95
+    },
+    {
       "key": "word.ten",
       "text": "ten",
       "tts_text": "ten.",
       "phoneme_mode": "misaki",
       "phonemes": "tˈɛn.",
       "duration_s": 0.84
+    },
+    {
+      "key": "word.tend",
+      "text": "tend",
+      "tts_text": "tend.",
+      "phoneme_mode": "misaki",
+      "phonemes": "tˈɛnd.",
+      "duration_s": 0.88
+    },
+    {
+      "key": "word.tent",
+      "text": "tent",
+      "tts_text": "tent.",
+      "phoneme_mode": "misaki",
+      "phonemes": "tˈɛnt.",
+      "duration_s": 0.9
+    },
+    {
+      "key": "word.test",
+      "text": "test",
+      "tts_text": "test.",
+      "phoneme_mode": "misaki",
+      "phonemes": "tˈɛst.",
+      "duration_s": 0.9
     },
     {
       "key": "word.tin",
@@ -1199,6 +2463,46 @@
       "duration_s": 0.86
     },
     {
+      "key": "word.trap",
+      "text": "trap",
+      "tts_text": "trap.",
+      "phoneme_mode": "misaki",
+      "phonemes": "tɹˈæp.",
+      "duration_s": 0.89
+    },
+    {
+      "key": "word.trim",
+      "text": "trim",
+      "tts_text": "trim.",
+      "phoneme_mode": "misaki",
+      "phonemes": "tɹˈɪm.",
+      "duration_s": 0.86
+    },
+    {
+      "key": "word.trip",
+      "text": "trip",
+      "tts_text": "trip.",
+      "phoneme_mode": "misaki",
+      "phonemes": "tɹˈɪp.",
+      "duration_s": 0.88
+    },
+    {
+      "key": "word.trot",
+      "text": "trot",
+      "tts_text": "trot.",
+      "phoneme_mode": "misaki",
+      "phonemes": "tɹˈɑt.",
+      "duration_s": 0.89
+    },
+    {
+      "key": "word.trust",
+      "text": "trust",
+      "tts_text": "trust.",
+      "phoneme_mode": "misaki",
+      "phonemes": "tɹˈʌst.",
+      "duration_s": 0.93
+    },
+    {
       "key": "word.tub",
       "text": "tub",
       "tts_text": "tub.",
@@ -1215,6 +2519,38 @@
       "duration_s": 0.87
     },
     {
+      "key": "word.tusk",
+      "text": "tusk",
+      "tts_text": "tusk.",
+      "phoneme_mode": "misaki",
+      "phonemes": "tˈʌsk.",
+      "duration_s": 0.9
+    },
+    {
+      "key": "word.twig",
+      "text": "twig",
+      "tts_text": "twig.",
+      "phoneme_mode": "misaki",
+      "phonemes": "twˈɪɡ.",
+      "duration_s": 0.91
+    },
+    {
+      "key": "word.twin",
+      "text": "twin",
+      "tts_text": "twin.",
+      "phoneme_mode": "misaki",
+      "phonemes": "twˈɪn.",
+      "duration_s": 0.88
+    },
+    {
+      "key": "word.twist",
+      "text": "twist",
+      "tts_text": "twist.",
+      "phoneme_mode": "misaki",
+      "phonemes": "twˈɪst.",
+      "duration_s": 0.91
+    },
+    {
       "key": "word.us",
       "text": "us",
       "tts_text": "us.",
@@ -1229,6 +2565,14 @@
       "phoneme_mode": "misaki",
       "phonemes": "vˈæn.",
       "duration_s": 0.86
+    },
+    {
+      "key": "word.vest",
+      "text": "vest",
+      "tts_text": "vest.",
+      "phoneme_mode": "misaki",
+      "phonemes": "vˈɛst.",
+      "duration_s": 0.9
     },
     {
       "key": "word.vet",
@@ -1253,6 +2597,22 @@
       "phoneme_mode": "misaki",
       "phonemes": "wˈɛb.",
       "duration_s": 0.85
+    },
+    {
+      "key": "word.went",
+      "text": "went",
+      "tts_text": "went.",
+      "phoneme_mode": "misaki",
+      "phonemes": "wˈɛnt.",
+      "duration_s": 0.86
+    },
+    {
+      "key": "word.west",
+      "text": "west",
+      "tts_text": "west.",
+      "phoneme_mode": "misaki",
+      "phonemes": "wˈɛst.",
+      "duration_s": 0.89
     },
     {
       "key": "word.wet",
