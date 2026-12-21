@@ -22,7 +22,7 @@ w, y, or a vowel), as the corpus says to start; `onset=any` adds words starting 
 
 Phases (corpus family): **model** (the page blends aloud: "Now I put them together.", then the child says it, logged
 only), **guided** (the speaker button replays the sounds slowly, logged as a hint), **independent** (one presentation;
-replays logged). `heard=1` in guided adds the "heard" box from see-say-words for grown-ups demonstrating it.
+replays logged). The completion screen shows the run's words written out. `heard=1` in guided adds the "heard" box from see-say-words for grown-ups demonstrating it.
 
 ## Run it
 

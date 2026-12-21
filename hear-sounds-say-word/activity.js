@@ -553,8 +553,8 @@ async function main() {
     const record = telemetry.end(status, { active_ms: Math.round(activeMs), planned_items: plannedTotal, items_done: planDone, response_mode_end: tapReason ? "tap" : "speech", tap_reason: tapReason, speech_events: speechLog.slice(-200) });
     RunState.clear(ACTIVITY_ID, runKey);
     const doneKey = status === "completed" && narrator.has(`done.${units.length}`) ? `done.${units.length}` : "stop_now";
-    // Audio only: the completion screen shows one bead group per word, never the printed words.
-    showComplete(root, { letters: units.map(() => "• • •"), line: narrator.text(doneKey), doneLabel: "Done", onDone: () => { telemetry.clear(); exitToHost(params); } });
+    // The completion screen shows the words the child blended, written out (Otto 2026-12-21), like the other activities.
+    showComplete(root, { letters: units, line: narrator.text(doneKey), doneLabel: "Done", onDone: () => { telemetry.clear(); exitToHost(params); } });
     await narrator.say(doneKey);
     if (debug) drawer.log(record);
   }
