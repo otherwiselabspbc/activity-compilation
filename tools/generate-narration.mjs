@@ -128,7 +128,8 @@ for (const u of manifest.utterances) {
   // the phoneme string comes from the same espeak-ng phonemizer kokoro-js uses, for the review table.
   let audio, phonemes;
   if (phonemeMode === "misaki") {
-    phonemes = toMisaki(u.phonemes_override || await espeakPhonemes(text));
+    // phonemes_raw: the override is already in misaki symbols and is used as written (e.g. "ʧˈAndʒ" keeps d + ʒ apart).
+    phonemes = u.phonemes_raw && u.phonemes_override ? u.phonemes_override : toMisaki(u.phonemes_override || await espeakPhonemes(text));
     const { input_ids } = tts.tokenizer(phonemes, { truncation: true });
     audio = await tts.generate_from_ids(input_ids, { voice, speed });
   } else {
