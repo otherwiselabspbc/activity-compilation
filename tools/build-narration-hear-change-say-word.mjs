@@ -20,7 +20,8 @@ const utterances = [
   line("intro", "Change one sound. Say the new word.", ["activity start (guided, independent)"]),
   line("intro_model", "Listen. I change one sound.", ["activity start (model)"]),
   line("say", "Say", ["guided: 'Say' + the first word; the child says it (rehearsal, not scored)"]),
-  line("change", "Change", ["the change: 'Change' + old sound (Otto) + 'to' + new sound (Otto)"]),
+  // Kokoro's own "ʧˈAnʤ" swallows the final /dʒ/ ("chain"); d + ʒ written apart sounds whole (Otto chose it 2026-12-22).
+  { ...line("change", "Change", ["the change: 'Change' + old sound (Otto) + 'to' + new sound (Otto)"]), phonemes_override: "ʧˈAndʒ", phonemes_raw: true },
   line("to", "to", ["the change: between the old and the new sound"]),
   line("prompt", "What's the new word?", ["after the change; re-prompt after a silent window (R-9); identical wording every time (A-8)"]),
   line("again", "Say it again.", ["first try not recognised: a neutral retry (SR-2)"]),

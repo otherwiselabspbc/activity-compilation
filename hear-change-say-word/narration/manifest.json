@@ -62,7 +62,9 @@
       "contexts": [
         "the change: 'Change' + old sound (Otto) + 'to' + new sound (Otto)"
       ],
-      "group": "generic"
+      "group": "generic",
+      "phonemes_override": "ʧˈAndʒ",
+      "phonemes_raw": true
     },
     {
       "key": "to",
