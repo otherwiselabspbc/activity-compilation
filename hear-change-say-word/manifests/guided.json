@@ -1,0 +1,64 @@
+{
+  "id": "pho-27-hear-change-say-word-guided",
+  "version": "1.0.0",
+  "schema": "Vision RP-2 activity manifest",
+  "launch": "hear-change-say-word/index.html",
+  "launch_params": {
+    "phase": "model | guided | independent",
+    "change": "first (default, Late K) | vowel | last | mixed",
+    "pattern": "cvc (default: VC/CVC) | longer (VCC/CCVC/CVCC/CCVCC) | any",
+    "count": "3–7 (default 5)",
+    "units": "optional 3–7 pairs as old>new, e.g. sun>run,map>mop (must differ by one sound)",
+    "speech": "off = tap version",
+    "heard": "1 = guided only: shows the word the recognizer heard (grown-up demonstration aid)",
+    "seed": "optional",
+    "hand": "right | left",
+    "sfx": "1 | 0",
+    "return": "optional"
+  },
+  "corpus_entry_id": "PHO-27",
+  "corpus_entry": "Phonological Knowledge › Audio, Speech › Hear, Hear, Say › Hear Word, Hear Change, Say Word (Substituting Phonemes)",
+  "target_skill": "substituting one phoneme in a spoken word and saying the new word (oral, no print)",
+  "domain": "phonological",
+  "unit_type": "word pair (spoken)",
+  "unit_group": "Spoken Word Units: pairs from words-cvc.json and words-blends.json differing by one sound; built at run time (no repeated changed sound, no x, no contrast the recognizer can't hear, no speech-excluded word)",
+  "modalities": [
+    "auditory",
+    "speech"
+  ],
+  "response_modes": [
+    "speech (Web Speech API, half-duplex)"
+  ],
+  "fallback_response_modes": [
+    "tap: three spoken words — new word, old word, one more change (R-7, SR-9)"
+  ],
+  "requires_microphone": true,
+  "band_default": "K-1",
+  "narration_manifest": "narration/manifest.json",
+  "assets": [
+    "../shared/sounds/otto/*.mp3 (stimulus)",
+    "../hear-build-words/narration/audio/word_*.mp3",
+    "../see-say-words/narration/audio/heard_*.mp3",
+    "../shared/data/speech-excluded-words.json"
+  ],
+  "evaluation": "Standard E-SPEECH with the shared word scorer (see see-say-words); uncertain never an error; saying the old word twice = same_word error → restate the change with beads.",
+  "corpus_deviations": [
+    {
+      "rule": "SR-9",
+      "deviation": "Conditional tap fallback",
+      "reason": "family fallback"
+    }
+  ],
+  "latency": {
+    "acceptable_ms": 4500,
+    "multiplier": 1.5,
+    "timeout_ms": 9000
+  },
+  "phase": "guided",
+  "scaffold": "the child says the first word before the change (rehearsal, logged); replay = word and change again (logged as a hint)",
+  "est_duration_sec": 120,
+  "prerequisites": [
+    "blending phonemes (PHO-17)",
+    "segmenting at the same grain size (PHO-20)"
+  ]
+}

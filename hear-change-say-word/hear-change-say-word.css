@@ -1,0 +1,64 @@
+/* Hear Word, Hear Change, Say Word (PHO-27). Audio only: one word bubble, beads only in a demonstration. Shared tokens (VZ-8), no red (VZ-7). */
+.hcs-area { display: flex; flex-direction: column; align-items: center; gap: clamp(18px, 4vmin, 36px); width: 100%; }
+.hcs-row { display: flex; align-items: center; justify-content: center; gap: clamp(18px, 4vmin, 40px); flex-wrap: wrap; }
+
+.hcs-word {
+  display: flex; align-items: center; justify-content: center; gap: clamp(22px, 5vmin, 52px);
+  min-width: clamp(200px, 34vmin, 320px); min-height: clamp(110px, 20vmin, 170px);
+  padding: clamp(18px, 4vmin, 34px) clamp(28px, 6vmin, 56px);
+  background: var(--ol-card); border: 3px solid var(--ol-card-edge); border-radius: 999px; box-shadow: var(--ol-shadow);
+  transition: gap 420ms var(--ol-ease), border-color var(--ol-dur) var(--ol-ease), background var(--ol-dur) var(--ol-ease), transform var(--ol-dur) var(--ol-ease);
+}
+/* No beads: the whole bubble lights while a word plays, and turns plum-edged once a sound is changed. */
+.hcs-word.is-sounding:not(.has-beads) { background: var(--ol-sky-soft); border-color: var(--ol-sky); transform: scale(1.04); }
+.hcs-word.is-changed:not(.has-beads) { border-color: var(--ol-plum); }
+.hcs-word.is-confirm { border-color: var(--ol-sage); background: #f3f8f4; }
+
+.hcs-bead {
+  width: clamp(54px, 10vmin, 92px); height: clamp(54px, 10vmin, 92px); border-radius: 50%;
+  background: var(--ol-ground-2); border: 3px solid var(--ol-card-edge);
+  transition: transform var(--ol-dur) var(--ol-ease), background var(--ol-dur) var(--ol-ease), box-shadow var(--ol-dur) var(--ol-ease);
+}
+.hcs-bead.is-heard { background: var(--ol-sky-soft); border-color: var(--ol-sky-soft); }
+.hcs-bead.is-sounding { background: var(--ol-sky); border-color: var(--ol-sky); transform: translateY(-6px) scale(1.08); box-shadow: 0 0 0 8px var(--ol-sky-soft); }
+/* The changed sound: a different colour, so the swap is visible. */
+.hcs-bead.is-changed { background: var(--ol-plum); border-color: var(--ol-plum); }
+.hcs-bead.is-changed.is-sounding { box-shadow: 0 0 0 8px var(--ol-clay-soft); }
+.hcs-word.is-blended { gap: 0; }
+.hcs-word.is-blended .hcs-bead:not(.is-changed) { background: var(--ol-sky); border-color: var(--ol-sky); }
+.hcs-word.is-confirm.is-blended .hcs-bead { background: var(--ol-sage); border-color: var(--ol-sage); }
+
+.hcs-mic { width: 56px; height: 56px; color: var(--ol-ink-faint); opacity: 0.35; transition: opacity var(--ol-dur) var(--ol-ease), color var(--ol-dur) var(--ol-ease); }
+.hcs-mic svg { width: 100%; height: 100%; }
+.hcs-mic.is-on { opacity: 1; color: var(--ol-sage); animation: hcs-pulse 1400ms var(--ol-ease) infinite alternate; }
+@keyframes hcs-pulse { from { transform: scale(1); } to { transform: scale(1.12); } }
+.hcs-area:has(.hcs-disc) .hcs-mic { display: none; }
+
+.hcs-options { display: flex; gap: clamp(20px, 5vmin, 48px); justify-content: center; flex-wrap: wrap; }
+.hcs-options:empty { display: none; }
+.hcs-disc {
+  all: unset; box-sizing: border-box; width: clamp(84px, 15vmin, 128px); height: clamp(84px, 15vmin, 128px);
+  border-radius: 50%; background: var(--ol-card); border: 3px solid var(--ol-card-edge); box-shadow: var(--ol-shadow);
+  display: grid; place-items: center; color: var(--ol-sky); cursor: pointer;
+  transition: transform var(--ol-dur) var(--ol-ease), border-color var(--ol-dur) var(--ol-ease), opacity var(--ol-dur) var(--ol-ease);
+}
+.hcs-disc svg { width: 42%; height: 42%; }
+.hcs-disc:focus-visible { outline: 4px solid var(--ol-sky-soft); outline-offset: 3px; }
+.hcs-disc.is-sounding { border-color: var(--ol-sky); transform: translateY(-4px); box-shadow: var(--ol-shadow-lift), 0 0 0 7px var(--ol-sky-soft); }
+.hcs-disc.is-highlight { border-color: var(--ol-sage); box-shadow: var(--ol-shadow-lift), 0 0 0 8px var(--ol-sage-soft); }
+.hcs-disc.is-confirm { border-color: var(--ol-sage); background: #f3f8f4; color: var(--ol-sage); }
+.hcs-disc.is-noted { border-color: var(--ol-plum); border-style: dashed; }
+.hcs-disc.is-dim { opacity: 0.4; }
+
+/* heard=1 (guided): the word the recognizer heard, for grown-ups demonstrating the activity. */
+.hcs-heard {
+  display: flex; flex-direction: column; align-items: center; min-width: clamp(150px, 26vmin, 260px); padding: 6px 20px 10px;
+  border: 3px dashed var(--ol-card-edge); border-radius: var(--ol-radius); font-family: var(--ol-font); color: var(--ol-ink);
+}
+.hcs-heard__label { font-size: clamp(14px, 2.2vmin, 18px); letter-spacing: var(--ol-tracking); color: var(--ol-ink-soft); }
+.hcs-heard__word { font-size: clamp(40px, 8vmin, 76px); line-height: 1.25; min-height: 1.25em; letter-spacing: 0.04em; }
+.hcs-heard[data-kind="match"] { border-style: solid; border-color: var(--ol-sage); }
+.hcs-heard[data-kind="word"] { border-color: var(--ol-plum); }
+
+/* Completion shows whole words, not single letters. */
+.ol-complete__letter { width: auto; min-width: clamp(64px, 11vmin, 104px); padding: 0 0.45em; }
