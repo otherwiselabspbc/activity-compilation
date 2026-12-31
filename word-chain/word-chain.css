@@ -1,0 +1,73 @@
+/* Word Chain (DEC-23). Shared tokens only (VZ-8); no red for an error (VZ-7, TN-1). */
+.wch-area { display: flex; flex-direction: column; align-items: center; gap: clamp(14px, 3vmin, 28px); width: 100%; }
+.wch-row { display: flex; align-items: center; justify-content: center; gap: clamp(16px, 4vmin, 40px); flex-wrap: wrap; }
+
+/* The chain so far, small and quiet above the card (the tutor's row of words already built). */
+.wch-trail { display: flex; gap: 0.6em; flex-wrap: wrap; justify-content: center; min-height: 1.4em;
+  font-family: var(--ol-font); font-size: clamp(20px, 3.4vmin, 30px); color: var(--ol-ink-soft); }
+.wch-trail__word { padding: 0 0.3em; border-bottom: 2px solid var(--ol-card-edge); }
+
+.wch-card {
+  display: flex; align-items: flex-start; justify-content: center; gap: 0.04em;
+  background: var(--ol-card); border: 3px solid var(--ol-card-edge); border-radius: var(--ol-radius);
+  box-shadow: var(--ol-shadow); padding: 0.05em 0.4em 0.18em;
+  font-family: var(--ol-font); font-size: clamp(88px, 19vmin, 180px); line-height: 1; color: var(--ol-ink);
+  transition: border-color var(--ol-dur) var(--ol-ease), background var(--ol-dur) var(--ol-ease);
+}
+.wch-card.is-confirm { border-color: var(--ol-sage); background: #f3f8f4; }
+.wch-card.is-blend { border-color: var(--ol-sky); }
+
+/* Each letter is a tile the child can touch: to hear it (guided, while reading) or to say "this one changed". */
+.wch-letter {
+  all: unset; position: relative; display: flex; flex-direction: column; align-items: center;
+  min-width: var(--ol-touch-min); padding: 0 0.04em 0.1em; border-radius: var(--ol-radius-sm); cursor: pointer;
+  transition: transform 210ms var(--ol-ease), box-shadow var(--ol-dur) var(--ol-ease), background var(--ol-dur) var(--ol-ease);
+}
+.wch-letter:focus-visible { outline: 4px solid var(--ol-sky-soft); }
+.wch-glyph { display: block; letter-spacing: 0; line-height: 1.3; }
+.wch-dot { width: 0.13em; height: 0.13em; border-radius: 50%; background: var(--ol-sky); opacity: 0.75; margin-top: 0.02em; }
+.wch-letter.is-sounding { transform: translateY(-0.05em); box-shadow: 0 0 0 6px var(--ol-sky-soft); }
+.wch-letter.is-ringed { box-shadow: 0 0 0 5px var(--ol-clay); }
+.wch-letter.is-changed { background: var(--ol-sage-soft); }
+.wch-letter.is-noted { box-shadow: 0 0 0 4px var(--ol-plum); }
+/* The change: the old letter turns away, the new one turns in (a tile swapped by the tutor). */
+.wch-letter.is-flip-out { transform: rotateX(90deg); }
+.wch-letter.is-flip-in { transform: rotateX(0deg); background: var(--ol-sky-soft); }
+
+.wch-mic { width: 56px; height: 56px; color: var(--ol-ink-faint); opacity: 0.35; transition: opacity var(--ol-dur) var(--ol-ease), color var(--ol-dur) var(--ol-ease); }
+.wch-mic svg { width: 100%; height: 100%; }
+.wch-mic.is-on { opacity: 1; color: var(--ol-sage); animation: wch-pulse 1400ms var(--ol-ease) infinite alternate; }
+@keyframes wch-pulse { from { transform: scale(1); } to { transform: scale(1.12); } }
+.wch-area:has(.wch-disc) .wch-mic { display: none; }
+
+.wch-options { display: flex; gap: clamp(20px, 5vmin, 48px); justify-content: center; flex-wrap: wrap; }
+.wch-options:empty { display: none; }
+.wch-disc {
+  all: unset; box-sizing: border-box; width: clamp(84px, 15vmin, 128px); height: clamp(84px, 15vmin, 128px);
+  border-radius: 50%; background: var(--ol-card); border: 3px solid var(--ol-card-edge); box-shadow: var(--ol-shadow);
+  display: grid; place-items: center; color: var(--ol-sky); cursor: pointer;
+  transition: transform var(--ol-dur) var(--ol-ease), border-color var(--ol-dur) var(--ol-ease), opacity var(--ol-dur) var(--ol-ease);
+}
+.wch-disc svg { width: 42%; height: 42%; }
+.wch-disc:focus-visible { outline: 4px solid var(--ol-sky-soft); outline-offset: 3px; }
+.wch-disc.is-sounding { border-color: var(--ol-sky); transform: translateY(-4px); box-shadow: var(--ol-shadow-lift), 0 0 0 7px var(--ol-sky-soft); }
+.wch-disc.is-highlight { border-color: var(--ol-sage); box-shadow: var(--ol-shadow-lift), 0 0 0 8px var(--ol-sage-soft); }
+.wch-disc.is-confirm { border-color: var(--ol-sage); background: #f3f8f4; color: var(--ol-sage); }
+.wch-disc.is-noted { border-color: var(--ol-plum); border-style: dashed; }
+.wch-disc.is-dim { opacity: 0.4; }
+
+/* heard=1 (guided): what the recognizer heard, beside the printed word (as in see-say-words). */
+.wch-heard {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  min-width: clamp(150px, 26vmin, 260px); min-height: clamp(110px, 20vmin, 180px); padding: 8px 20px 14px;
+  border: 3px dashed var(--ol-card-edge); border-radius: var(--ol-radius); font-family: var(--ol-font); color: var(--ol-ink-soft);
+}
+.wch-heard__label { font-size: clamp(14px, 2.2vmin, 18px); letter-spacing: var(--ol-tracking); color: var(--ol-ink-soft); }
+.wch-heard__word { font-size: clamp(48px, 10vmin, 96px); line-height: 1.25; min-height: 1.25em; letter-spacing: 0.04em; }
+.wch-heard__word .is-diff { text-decoration: underline dashed var(--ol-plum); text-decoration-thickness: 3px; text-underline-offset: 0.12em; }
+.wch-heard__raw { font-size: 0.6em; }
+.wch-heard[data-kind="match"] { border-style: solid; border-color: var(--ol-sage); color: var(--ol-ink); }
+.wch-heard[data-kind="word"] { border-color: var(--ol-plum); color: var(--ol-ink); }
+
+/* Completion shows whole words, not single letters. */
+.ol-complete__letter { width: auto; min-width: clamp(64px, 11vmin, 104px); padding: 0 0.45em; }

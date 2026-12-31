@@ -1,0 +1,170 @@
+{
+  "engine": "Kokoro-82M v1.0 ONNX q8 via kokoro-js (offline)",
+  "voice": "af_heart",
+  "speed": 0.9,
+  "sample_rate": 24000,
+  "format": "mp3 64 kbps mono",
+  "generated_at": "2026-12-31T18:34:42.930Z",
+  "utterances": [
+    {
+      "key": "again",
+      "text": "Say it again.",
+      "tts_text": "Say it again.",
+      "phoneme_mode": "misaki",
+      "phonemes": "sˈA ɪɾ əɡˈɛn.",
+      "duration_s": 1.16
+    },
+    {
+      "key": "done",
+      "text": "That's the whole chain.",
+      "tts_text": "That's the whole chain.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ðə hˈOl ʧˈAn.",
+      "duration_s": 1.41
+    },
+    {
+      "key": "intro",
+      "text": "Read each word. Watch one letter change.",
+      "tts_text": "Read each word. Watch one letter change.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ɹˈid ˈiʧ wˈɜɹd. wˈɑʧ wˈʌn lˈɛɾəɹ ʧˈAnʤ.",
+      "duration_s": 2.84
+    },
+    {
+      "key": "intro_model",
+      "text": "Watch. One letter changes each time.",
+      "tts_text": "Watch. One letter changes each time.",
+      "phoneme_mode": "misaki",
+      "phonemes": "wˈɑʧ. wˈʌn lˈɛɾəɹ ʧˈAnʤᵻz ˈiʧ tˈIm.",
+      "duration_s": 2.43
+    },
+    {
+      "key": "listen",
+      "text": "Listen to the sounds.",
+      "tts_text": "Listen to the sounds.",
+      "phoneme_mode": "misaki",
+      "phonemes": "lˈɪsən tə ðə sˈWndz.",
+      "duration_s": 1.5
+    },
+    {
+      "key": "model_new",
+      "text": "Here is the new word.",
+      "tts_text": "Here is the new word.",
+      "phoneme_mode": "misaki",
+      "phonemes": "hˈɪɹ ɪz ðə nˈu wˈɜɹd.",
+      "duration_s": 1.52
+    },
+    {
+      "key": "read_first",
+      "text": "Read the word.",
+      "tts_text": "Read the word.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ɹˈid ðə wˈɜɹd.",
+      "duration_s": 1.23
+    },
+    {
+      "key": "read_new",
+      "text": "Read the new word.",
+      "tts_text": "Read the new word.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ɹˈid ðə nˈu wˈɜɹd.",
+      "duration_s": 1.44
+    },
+    {
+      "key": "reread",
+      "text": "Read it again.",
+      "tts_text": "Read it again.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ɹˈid ɪɾ əɡˈɛn.",
+      "duration_s": 1.16
+    },
+    {
+      "key": "review",
+      "text": "Let's read these again.",
+      "tts_text": "Let's read these again.",
+      "phoneme_mode": "misaki",
+      "phonemes": "lˈɛts ɹˈid ðiz əɡˈɛn.",
+      "duration_s": 1.59
+    },
+    {
+      "key": "stop_now",
+      "text": "That's all for now.",
+      "tts_text": "That's all for now.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðæts ˈɔl fɔɹ nˈW.",
+      "duration_s": 1.31
+    },
+    {
+      "key": "switch_tap",
+      "text": "We'll tap the words instead.",
+      "tts_text": "We'll tap the words instead.",
+      "phoneme_mode": "misaki",
+      "phonemes": "wil tˈæp ðə wˈɜɹdz ɪnstˈɛd.",
+      "duration_s": 1.76
+    },
+    {
+      "key": "tap_changed",
+      "text": "Tap the letter that changed.",
+      "tts_text": "Tap the letter that changed.",
+      "phoneme_mode": "misaki",
+      "phonemes": "tˈæp ðə lˈɛɾəɹ ðæt ʧˈAnʤd.",
+      "duration_s": 1.7
+    },
+    {
+      "key": "tap_it",
+      "text": "Tap it.",
+      "tts_text": "Tap it.",
+      "phoneme_mode": "misaki",
+      "phonemes": "tˈæp ɪt.",
+      "duration_s": 1.01
+    },
+    {
+      "key": "tap_prompt",
+      "text": "Tap the word you see.",
+      "tts_text": "Tap the word you see.",
+      "phoneme_mode": "misaki",
+      "phonemes": "tˈæp ðə wˈɜɹd ju sˈi.",
+      "duration_s": 1.48
+    },
+    {
+      "key": "this_changed",
+      "text": "This letter changed.",
+      "tts_text": "This letter changed.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ðɪs lˈɛɾəɹ ʧˈAnʤd.",
+      "duration_s": 1.42
+    },
+    {
+      "key": "together",
+      "text": "Let's do it together.",
+      "tts_text": "Let's do it together.",
+      "phoneme_mode": "misaki",
+      "phonemes": "lˈɛts dˈu ɪt təɡˈɛðəɹ.",
+      "duration_s": 1.48
+    },
+    {
+      "key": "watch",
+      "text": "Watch.",
+      "tts_text": "Watch.",
+      "phoneme_mode": "misaki",
+      "phonemes": "wˈɑʧ.",
+      "duration_s": 0.89
+    },
+    {
+      "key": "whole",
+      "text": "Say the whole word.",
+      "tts_text": "Say the whole word.",
+      "phoneme_mode": "misaki",
+      "phonemes": "sˈA ðə hˈOl wˈɜɹd.",
+      "duration_s": 1.31
+    },
+    {
+      "key": "your_turn",
+      "text": "Your turn.",
+      "tts_text": "Your turn.",
+      "phoneme_mode": "misaki",
+      "phonemes": "jʊɹ tˈɜɹn.",
+      "duration_s": 1.04
+    }
+  ]
+}
