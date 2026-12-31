@@ -56,7 +56,8 @@ for (const m of code.matchAll(/`([a-z_]+)\.\$\{/g)) {
   if (!isLetterFamily) { if (![...keys].some((k) => k.startsWith(`${family}.`))) failures.push(`family "${family}" has no keys`); continue; }
   for (const l of letters) if (!keys.has(`${family}.${l}`)) failures.push(`family "${family}" lacks key for letter ${l}`);
 }
-for (const n of [3, 4, 5, 6, 7]) if (!keys.has(`done.${n}`)) failures.push(`missing done.${n}`);
+// Activities that end on a counted line ("That's all five.") need one per run length; others name their own end line.
+if (code.includes("done.${")) for (const n of [3, 4, 5, 6, 7]) if (!keys.has(`done.${n}`)) failures.push(`missing done.${n}`);
 
 // 4. Identical wording for the same interaction across letters (A-8: "the same interaction always uses the identical wording").
 const promptTemplates = new Set(manifest.utterances.filter((u) => u.key.startsWith("prompt.")).map((u) => u.text.replace(/ [a-z]\.$/, " X.")));

@@ -1,0 +1,70 @@
+{
+  "id": "dec-23-word-chain-guided",
+  "version": "1.0.0",
+  "schema": "Vision RP-2 activity manifest",
+  "launch": "word-chain/index.html",
+  "launch_params": {
+    "phase": "model | guided | independent",
+    "pattern": "cvc (default: CVC words) | longer (4–5 letter blend words)",
+    "length": "5–8 words in the chain (default 6)",
+    "units": "optional explicit chain, e.g. sat,sit,sip,tip,top (each word one letter from the last)",
+    "speech": "off = tap version",
+    "heard": "1 = guided only: shows the word the recognizer heard",
+    "seed": "optional",
+    "hand": "right | left",
+    "sfx": "1 | 0",
+    "return": "optional"
+  },
+  "corpus_entry_id": "DEC-23",
+  "corpus_entry": "Decoding › Visual, Tactile, Speech › See, Tap, Say › See Word Chain, Tap Changed Grapheme, Say New Word",
+  "target_skill": "decoding a word that differs from the last by one grapheme (Word Building)",
+  "domain": "decoding",
+  "unit_type": "word chain",
+  "unit_group": "Word Units: chains built at run time from words-cvc.json (or words-blends.json), one letter changed per link, the position moving; no speech-excluded words; no link the recognizer can't hear",
+  "modalities": [
+    "visual",
+    "tactile",
+    "speech",
+    "auditory"
+  ],
+  "response_modes": [
+    "tap (changed letter, first touch)",
+    "speech (Web Speech API, half-duplex)"
+  ],
+  "fallback_response_modes": [
+    "tap: three spoken words — new word, previous word, one more (See, Hear, Tap; R-7, SR-9)"
+  ],
+  "requires_microphone": true,
+  "band_default": "K-1",
+  "narration_manifest": "narration/manifest.json",
+  "assets": [
+    "../shared/sounds/otto/*.mp3 (letter sounds)",
+    "../hear-build-words/narration/audio/word_*.mp3",
+    "../see-say-words/narration/audio/heard_*.mp3",
+    "../shared/data/speech-excluded-words.json"
+  ],
+  "evaluation": "Changed-letter tap: dichotomous, first touch. Reading: Standard E-SPEECH with the shared word scorer; reading the previous word = previous_word error → changed letter ringed and sounded, read again.",
+  "corpus_deviations": [
+    {
+      "rule": "SR-9",
+      "deviation": "Conditional tap fallback",
+      "reason": "family fallback"
+    },
+    {
+      "rule": "AC-3",
+      "deviation": "4-minute active ceiling instead of 3",
+      "reason": "a 6–8 word chain plus review reads runs longer"
+    }
+  ],
+  "latency": {
+    "acceptable_ms": 4500,
+    "multiplier": 1.5,
+    "timeout_ms": 9000
+  },
+  "phase": "guided",
+  "scaffold": "sound dot under each letter: a tap plays that letter's sound while reading (logged hint)",
+  "est_duration_sec": 150,
+  "prerequisites": [
+    "reading CVC words (DEC-09)"
+  ]
+}
