@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Build hear-change-say-word/narration/manifest.json (PHO-27 Hear Word, Hear Change, Say Word: substituting phonemes).
+// Build hear-change-say-word/narration/manifest.json (PHO-27/26/25 Hear Word, Hear Change, Say Word: substitute, add, delete).
 // Tutor lines: Kokoro af_heart 0.9, misaki (same as the other activities). Words are hear-build-words' clips and
 // "That's cot." lines are see-say-words' clips, referenced by path so one recording serves every activity.
 // The sounds in "Change /s/ to /r/" are Otto's recordings (shared/sounds), played between "Change" and "to".
@@ -23,6 +23,14 @@ const utterances = [
   // Kokoro's own "ʧˈAnʤ" swallows the final /dʒ/ ("chain"); d + ʒ written apart sounds whole (Otto chose it 2026-12-22).
   { ...line("change", "Change", ["the change: 'Change' + old sound (Otto) + 'to' + new sound (Otto)"]), phonemes_override: "ʧˈAndʒ", phonemes_raw: true },
   line("to", "to", ["the change: between the old and the new sound"]),
+  line("intro_add", "Add one sound. Say the new word.", ["activity start, op=add (PHO-26)"]),
+  line("intro_model_add", "Listen. I add one sound.", ["activity start, op=add, model"]),
+  line("intro_delete", "Take away one sound. Say the new word.", ["activity start, op=delete (PHO-25)"]),
+  line("intro_model_delete", "Listen. I take away one sound.", ["activity start, op=delete, model"]),
+  line("add", "Add", ["op=add: 'Add' + the new sound (Otto) + 'to the start.' / 'to the end.'"]),
+  line("to_start", "to the start.", ["op=add: after the new sound"]),
+  line("to_end", "to the end.", ["op=add: after the new sound"]),
+  line("without", "Say it without", ["op=delete: 'Say it without' + the sound (Otto)"]),
   line("prompt", "What's the new word?", ["after the change; re-prompt after a silent window (R-9); identical wording every time (A-8)"]),
   line("again", "Say it again.", ["first try not recognised: a neutral retry (SR-2)"]),
   line("listen", "Listen.", ["demonstration with beads: the word, its sounds, the change, the new sounds"]),
@@ -40,7 +48,7 @@ for (const u of words.utterances.filter((u) => u.key.startsWith("word.")))
 for (const u of ssw.utterances.filter((u) => u.key.startsWith("heard.")))
   utterances.push({ ...u, audio: `../../see-say-words/narration/${u.audio}`, shared_from: "see-say-words", contexts: ["agreed wrong word: names the word said"] });
 const manifest = {
-  schema: "narration/v1", activity: "hear-change-say-word", version: "1.0.0", language: "en-US",
+  schema: "narration/v1", activity: "hear-change-say-word", version: "1.1.0", language: "en-US",
   voice: { engine: "Kokoro-82M v1.0 (ONNX, q8), generated offline by tools/generate-narration.mjs", voice: "af_heart", speed: 0.9, phonemes: "misaki",
     note: "Tutor lines only. Sounds are Otto's recordings (shared/sounds); words and 'That's …' lines are shared clips." },
   rules: ["NA-1", "NA-6", "NA-7", "NA-8", "NA-10", "TN-9", "A-8"],

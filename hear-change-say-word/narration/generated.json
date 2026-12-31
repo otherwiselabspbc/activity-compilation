@@ -4,8 +4,16 @@
   "speed": 0.9,
   "sample_rate": 24000,
   "format": "mp3 64 kbps mono",
-  "generated_at": "2026-12-22T01:46:31.770Z",
+  "generated_at": "2026-12-31T03:38:28.391Z",
   "utterances": [
+    {
+      "key": "add",
+      "text": "Add",
+      "tts_text": "Add",
+      "phoneme_mode": "misaki",
+      "phonemes": "ˈæd",
+      "duration_s": 0.8
+    },
     {
       "key": "again",
       "text": "Say it again.",
@@ -72,12 +80,44 @@
       "duration_s": 2.44
     },
     {
+      "key": "intro_add",
+      "text": "Add one sound. Say the new word.",
+      "tts_text": "Add one sound. Say the new word.",
+      "phoneme_mode": "misaki",
+      "phonemes": "ˈæd wˈʌn sˈWnd. sˈA ðə nˈu wˈɜɹd.",
+      "duration_s": 2.38
+    },
+    {
+      "key": "intro_delete",
+      "text": "Take away one sound. Say the new word.",
+      "tts_text": "Take away one sound. Say the new word.",
+      "phoneme_mode": "misaki",
+      "phonemes": "tˈAk əwˈA wˈʌn sˈWnd. sˈA ðə nˈu wˈɜɹd.",
+      "duration_s": 2.59
+    },
+    {
       "key": "intro_model",
       "text": "Listen. I change one sound.",
       "tts_text": "Listen. I change one sound.",
       "phoneme_mode": "misaki",
       "phonemes": "lˈɪsən. I ʧˈAnʤ wˈʌn sˈWnd.",
       "duration_s": 2.03
+    },
+    {
+      "key": "intro_model_add",
+      "text": "Listen. I add one sound.",
+      "tts_text": "Listen. I add one sound.",
+      "phoneme_mode": "misaki",
+      "phonemes": "lˈɪsən. I ˈæd wˈʌn sˈWnd.",
+      "duration_s": 1.95
+    },
+    {
+      "key": "intro_model_delete",
+      "text": "Listen. I take away one sound.",
+      "tts_text": "Listen. I take away one sound.",
+      "phoneme_mode": "misaki",
+      "phonemes": "lˈɪsən. I tˈAk əwˈA wˈʌn sˈWnd.",
+      "duration_s": 2.08
     },
     {
       "key": "listen",
@@ -152,12 +192,36 @@
       "duration_s": 0.85
     },
     {
+      "key": "to_end",
+      "text": "to the end.",
+      "tts_text": "to the end.",
+      "phoneme_mode": "misaki",
+      "phonemes": "tə ðɪ ˈɛnd.",
+      "duration_s": 1.09
+    },
+    {
+      "key": "to_start",
+      "text": "to the start.",
+      "tts_text": "to the start.",
+      "phoneme_mode": "misaki",
+      "phonemes": "tə ðə stˈɑɹt.",
+      "duration_s": 1.14
+    },
+    {
       "key": "together",
       "text": "Let's do it together.",
       "tts_text": "Let's do it together.",
       "phoneme_mode": "misaki",
       "phonemes": "lˈɛts dˈu ɪt təɡˈɛðəɹ.",
       "duration_s": 1.48
+    },
+    {
+      "key": "without",
+      "text": "Say it without",
+      "tts_text": "Say it without",
+      "phoneme_mode": "misaki",
+      "phonemes": "sˈA ɪt wɪðˈWt",
+      "duration_s": 1.14
     },
     {
       "key": "your_turn",

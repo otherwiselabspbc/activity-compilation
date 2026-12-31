@@ -62,3 +62,7 @@
 
 /* Completion shows whole words, not single letters. */
 .ol-complete__letter { width: auto; min-width: clamp(64px, 11vmin, 104px); padding: 0 0.45em; }
+
+/* op=add: the new sound's bead grows in; op=delete: the removed bead fades away. */
+.hcs-bead.is-new { transform: scale(0.2); opacity: 0; }
+.hcs-bead.is-gone { transform: scale(0.2); opacity: 0; transition: transform 300ms var(--ol-ease), opacity 300ms var(--ol-ease); }
