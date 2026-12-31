@@ -187,6 +187,56 @@ try {
     check("D: excluded words never used, no word twice in a run", !all.flat().some((w) => excluded.includes(w)));
     check("D: no x, no repeated changed sound", all.every(([a, b]) => { const i = diffAt(a, b)[0]; const sa = bank.words[a].sounds, sb = bank.words[b].sounds; return sa[i] !== "ph.ks" && sb[i] !== "ph.ks" && sa.filter((x) => x === sa[i]).length === 1; }));
   }
+  // G. op=add (PHO-26): guided; the old word twice → same_word → demonstration with a new bead → repaired; start and end.
+  {
+    const { page, events, errors } = await open(browser, base, `${Q}&op=add&phase=guided&units=top>stop,at>cat,pan>pant`, {
+      top: ["top"], stop: ["top", "top", "stop"], at: ["at"], cat: ["cat"], pan: ["pan"], pant: ["pant"],
+    });
+    let maxBeads = 0;
+    const watch = (async () => { while (!(await page.$(".ol-complete.is-shown"))) { maxBeads = Math.max(maxBeads, (await page.$$(".hcs-word.has-beads .hcs-bead.is-changed")).length ? (await page.$$(".hcs-word .hcs-bead")).length : 0); await page.waitForTimeout(20); } })();
+    await done(page); await watch;
+    const it = items(events); const by = (w) => it.filter((r) => r.unit === w);
+    const s = startOf(events);
+    check("G: op=add cites PHO-26 (Adding Phonemes)", s?.corpus_entry_id === "PHO-26" && s?.op === "add" && /Adding Phonemes/.test(s?.corpus_entry));
+    const st = by("stop")[0];
+    check("G: top>stop: old word twice → same_word → demonstration → repaired", st?.error_class === "same_word" && st?.final_outcome === "repaired" && st?.change?.op === "add" && st?.change?.where === "first", JSON.stringify(st && [st.error_class, st.final_outcome, st.change]));
+    check("G: the demonstration grew a fourth bead for the added sound", maxBeads === 4, String(maxBeads));
+    check("G: at>cat (start) and pan>pant (end) correct", by("cat")[0]?.outcome === "correct" && by("pant")[0]?.outcome === "correct" && by("pant")[0]?.change?.where === "last");
+    check("G: clean console", errors.length === 0, errors.join(" | "));
+    await page.close();
+  }
+  // H. op=delete (PHO-25): independent; unclear → tap step offers the new word and the old word.
+  {
+    const { page, events, errors } = await open(browser, base, `${Q}&op=delete&phase=independent&units=stop>top,cat>at,mend>men`, {
+      top: ["top"], at: ["at"], men: ["banana", "pizza"],
+    });
+    const tapper = autoTap(page);
+    await done(page); await tapper;
+    const it = items(events); const by = (w) => it.filter((r) => r.unit === w);
+    const s = startOf(events);
+    check("H: op=delete cites PHO-25 (Deleting Phonemes)", s?.corpus_entry_id === "PHO-25" && /Deleting Phonemes/.test(s?.corpus_entry));
+    check("H: stop>top and cat>at correct", by("top")[0]?.outcome === "correct" && by("at")[0]?.outcome === "correct" && by("at")[0]?.change?.from === "ph.k");
+    const m = by("men")[0];
+    check("H: mend>men unclear → tap with men and mend", m?.outcome === "uncertain" && m?.tap?.options.includes("men") && m?.tap?.options.includes("mend") && m?.tap?.outcome === "correct", JSON.stringify(m?.tap));
+    check("H: clean console", errors.length === 0, errors.join(" | "));
+    await page.close();
+  }
+  // I. add/delete draws: change=first/last, both directions, never excluded.
+  {
+    const got = {};
+    for (const [seed, q] of [[1, "op=add"], [2, "op=add&change=last&count=5"], [3, "op=delete"], [4, "op=delete&change=mixed"], [5, "op=add&pattern=cvc"]]) {
+      const { page, events } = await open(browser, base, `fast=1&narration=text&seed=${seed}&phase=guided&count=6&${q}`, {});
+      for (let i = 0; i < 80 && !startOf(events); i++) await page.waitForTimeout(50);
+      got[q] = (startOf(events)?.pairs || []).map((k) => k.split("@")[0].split(">"));
+      await page.close();
+    }
+    const n = (w) => bank.words[w].sounds.length;
+    check("I: op=add draws longer new words, sound added at the start", got["op=add"].length >= 3 && got["op=add"].every(([a, b]) => n(b) === n(a) + 1 && bank.words[b].sounds.slice(1).join() === bank.words[a].sounds.join()), JSON.stringify(got["op=add"]));
+    check("I: op=add&change=last adds at the end", got["op=add&change=last&count=5"].length >= 3 && got["op=add&change=last&count=5"].every(([a, b]) => bank.words[b].sounds.slice(0, -1).join() === bank.words[a].sounds.join()), JSON.stringify(got["op=add&change=last&count=5"]));
+    check("I: op=delete draws shorter new words", got["op=delete"].length >= 3 && got["op=delete"].every(([a, b]) => n(b) === n(a) - 1), JSON.stringify(got["op=delete"]));
+    check("I: op=add&pattern=cvc stays within 2–3 sounds", got["op=add&pattern=cvc"].length >= 3 && got["op=add&pattern=cvc"].every(([a, b]) => n(b) <= 3), JSON.stringify(got["op=add&pattern=cvc"]));
+    check("I: never an excluded word", !Object.values(got).flat(2).some((w) => excluded.includes(w)));
+  }
   // E. Microphone refused → tap run with real audio decoding.
   {
     const { page, events, errors } = await open(browser, base, `fast=1&seed=3&phase=guided&count=3`, {}, { denyMic: true });

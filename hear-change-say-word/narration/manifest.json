@@ -1,7 +1,7 @@
 {
   "schema": "narration/v1",
   "activity": "hear-change-say-word",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "language": "en-US",
   "voice": {
     "engine": "Kokoro-82M v1.0 (ONNX, q8), generated offline by tools/generate-narration.mjs",
@@ -74,6 +74,94 @@
       "source": "kokoro",
       "contexts": [
         "the change: between the old and the new sound"
+      ],
+      "group": "generic"
+    },
+    {
+      "key": "intro_add",
+      "text": "Add one sound. Say the new word.",
+      "tts_text": "Add one sound. Say the new word.",
+      "audio": "audio/intro_add.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "activity start, op=add (PHO-26)"
+      ],
+      "group": "generic"
+    },
+    {
+      "key": "intro_model_add",
+      "text": "Listen. I add one sound.",
+      "tts_text": "Listen. I add one sound.",
+      "audio": "audio/intro_model_add.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "activity start, op=add, model"
+      ],
+      "group": "generic"
+    },
+    {
+      "key": "intro_delete",
+      "text": "Take away one sound. Say the new word.",
+      "tts_text": "Take away one sound. Say the new word.",
+      "audio": "audio/intro_delete.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "activity start, op=delete (PHO-25)"
+      ],
+      "group": "generic"
+    },
+    {
+      "key": "intro_model_delete",
+      "text": "Listen. I take away one sound.",
+      "tts_text": "Listen. I take away one sound.",
+      "audio": "audio/intro_model_delete.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "activity start, op=delete, model"
+      ],
+      "group": "generic"
+    },
+    {
+      "key": "add",
+      "text": "Add",
+      "tts_text": "Add",
+      "audio": "audio/add.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "op=add: 'Add' + the new sound (Otto) + 'to the start.' / 'to the end.'"
+      ],
+      "group": "generic"
+    },
+    {
+      "key": "to_start",
+      "text": "to the start.",
+      "tts_text": "to the start.",
+      "audio": "audio/to_start.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "op=add: after the new sound"
+      ],
+      "group": "generic"
+    },
+    {
+      "key": "to_end",
+      "text": "to the end.",
+      "tts_text": "to the end.",
+      "audio": "audio/to_end.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "op=add: after the new sound"
+      ],
+      "group": "generic"
+    },
+    {
+      "key": "without",
+      "text": "Say it without",
+      "tts_text": "Say it without",
+      "audio": "audio/without.mp3",
+      "source": "kokoro",
+      "contexts": [
+        "op=delete: 'Say it without' + the sound (Otto)"
       ],
       "group": "generic"
     },

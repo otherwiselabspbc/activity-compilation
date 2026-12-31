@@ -1,5 +1,9 @@
-// Hear Word, Hear Change, Say Word (Substituting Phonemes) — Activity Corpus PHO-27
-// (Phonological Knowledge › Audio, Speech › Hear, Hear, Say).
+// Hear Word, Hear Change, Say Word — Activity Corpus PHO-27 (Substituting Phonemes, op=substitute, default),
+// PHO-26 (Adding Phonemes, op=add) and PHO-25 (Deleting Phonemes, op=delete)
+// (Phonological Knowledge › Audio, Speech › Hear, Hear, Say). One engine: only the change differs.
+//   substitute  "Say sun. Change /s/ to /r/."   → run
+//   add         "Say top. Add /s/ to the start." → stop
+//   delete      "Say mat. Say it without /m/."   → at
 // Units: spoken short-vowel words (shared/data/words-cvc.json, words-blends.json) paired with a word that differs by
 // one sound in one position: sun → run (first sound), map → mop (vowel), cat → cap (last sound).
 //
@@ -25,8 +29,13 @@ import {
   Listener, speechSupported, compileWordLexicon, readWordAlternative, scoreWordAttempt, decideWordItem, classifyMisreading, attemptWith,
 } from "../shared/js/speech-capture.js";
 
-export const ACTIVITY_ID = "pho-27-hear-change-say-word";
-export const VERSION = "1.0.0";
+// One run-state id per corpus entry (substitute keeps the id it was published with).
+const OPS = {
+  substitute: { id: "pho-27-hear-change-say-word", corpus: "PHO-27", title: "Substituting Phonemes", intro: "intro", intro_model: "intro_model" },
+  add: { id: "pho-26-hear-change-say-word-add", corpus: "PHO-26", title: "Adding Phonemes", intro: "intro_add", intro_model: "intro_model_add" },
+  delete: { id: "pho-25-hear-change-say-word-delete", corpus: "PHO-25", title: "Deleting Phonemes", intro: "intro_delete", intro_model: "intro_model_delete" },
+};
+export const VERSION = "1.1.0";
 
 export const TIMING = {
   changeGapMs: 350,        // between "Change", the old sound, "to", the new sound
@@ -45,7 +54,7 @@ export const TIMING = {
 };
 
 const DEFAULTS = {
-  phase: "guided", change: "first", pattern: "cvc", units: "", count: "5", passes: "1", seed: "", sfx: "1", hand: "right",
+  op: "substitute", phase: "guided", change: "first", pattern: "", units: "", count: "5", passes: "1", seed: "", sfx: "1", hand: "right",
   speech: "", heard: "0", narration: "", debug: "0", return: "",
 };
 const PHASES = new Set(["model", "guided", "independent"]); // Hear, Hear, Say family: model, guided, independent
@@ -66,7 +75,8 @@ const MIC_ICON = () => {
  * in the word ("Change /p/" in pop would be unclear), no /ks/ (x), the new word sayable (not on the excluded list)
  * and the contrast not one the recognizer can't hear (final voicing, f/v onset, e/i before m/n).
  */
-export function changePairs(words, lex, excluded) {
+export function changePairs(words, lex, excluded, op = "substitute") {
+  if (op !== "substitute") return addDeletePairs(words, excluded, op);
   const out = [];
   const list = Object.keys(words).filter((w) => !excluded.has(w));
   const byLen = new Map();
@@ -84,6 +94,28 @@ export function changePairs(words, lex, excluded) {
     if (vowel !== VOWEL_SOUNDS.has(b[i])) continue;
     const where = vowel ? "vowel" : i === 0 ? "first" : i === a.length - 1 ? "last" : "inner";
     out.push({ source: s, target: t, position: i, where, from: a[i], to: b[i] });
+  }
+  return out;
+}
+
+/**
+ * Add/delete pairs: the longer word is the shorter one with one sound more at the start or the end (top → stop,
+ * pan → pant). The added/removed sound is not elsewhere in the word ("say it without /p/" in pop would be unclear),
+ * never /ks/, and neither word is speech-excluded. position = index of that sound in the longer word.
+ */
+function addDeletePairs(words, excluded, op) {
+  const out = [];
+  const list = Object.keys(words).filter((w) => !excluded.has(w));
+  for (const short of list) for (const long of list) {
+    const a = words[short].sounds, b = words[long].sounds;
+    if (b.length !== a.length + 1) continue;
+    for (const [i, where] of [[0, "first"], [b.length - 1, "last"]]) {
+      const rest = where === "first" ? b.slice(1) : b.slice(0, -1);
+      if (rest.join() !== a.join() || a.includes(b[i]) || b[i] === "ph.ks") continue;
+      out.push(op === "add"
+        ? { op, source: short, target: long, position: i, where, from: null, to: b[i] }
+        : { op, source: long, target: short, position: i, where, from: b[i], to: null });
+    }
   }
   return out;
 }
@@ -111,38 +143,49 @@ async function main() {
   const excluded = new Set(Object.keys(excludedData.words));
   const phase = PHASES.has(params.phase) ? params.phase : "guided";
   const showHeard = params.heard === "1" && phase === "guided"; // grown-up demonstration aid, as in see-say-words
-  const changeWhere = CHANGES.has(params.change) ? params.change : "first";
-  // pattern: cvc (default: VC/CVC, 2–3 sounds), longer (VCC/CCVC/CVCC/CCVCC, 3–5 sounds), any.
-  const pattern = ["cvc", "longer", "any"].includes(params.pattern) ? params.pattern : "cvc";
+  const op = OPS[params.op] ? params.op : "substitute";
+  const OP = OPS[op];
+  const ACTIVITY_ID = OP.id;
+  // add/delete: the change is at the start or the end (no vowel option).
+  const changeWhere = CHANGES.has(params.change) && !(op !== "substitute" && params.change === "vowel") ? params.change : "first";
+  // pattern: cvc (VC/CVC, 2–3 sounds), longer (VCC/CCVC/CVCC/CCVCC, 3–5 sounds), any. Substitute defaults to cvc;
+  // add/delete join a shorter and a longer word, so they default to any (cvc there = both words ≤ 3 sounds).
+  const pattern = ["cvc", "longer", "any"].includes(params.pattern) ? params.pattern : op === "substitute" ? "cvc" : "any";
   const count = Math.max(3, Math.min(7, Number(params.count) || 5)); // AC-1
-  const inPattern = (w) => pattern === "any" || (pattern === "cvc") === !!cvcBank.words[w];
-  const allPairs = changePairs(bank.words, lex, excluded);
-  const pairKey = (p) => `${p.source}>${p.target}`;
+  const inPattern = (p) => {
+    if (pattern === "any") return true;
+    const cvcBoth = !!cvcBank.words[p.source] && !!cvcBank.words[p.target];
+    return pattern === "cvc" ? cvcBoth : op === "substitute" ? !cvcBank.words[p.source] : !cvcBoth;
+  };
+  const allPairs = changePairs(bank.words, lex, excluded, op);
+  const pairKey = (p) => `${p.source}>${p.target}${op === "substitute" ? "" : `@${p.where}`}`;
   const pairByKey = new Map(allPairs.map((p) => [pairKey(p), p]));
   const soundsOf = (w) => bank.words[w].sounds;
 
-  const runKey = runKeyFor({ ...params, phase, change: changeWhere, pattern });
+  const runKey = runKeyFor({ ...params, op, phase, change: changeWhere, pattern });
   const saved = RunState.load(ACTIVITY_ID, runKey);
   const seed = saved?.seed ?? (params.seed ? Number(params.seed) >>> 0 : randomSeed());
   const rng = makeRng(saved ? (seed ^ ((saved.resumes + 1) * 0x9e3779b9)) >>> 0 : seed);
 
   /** units=sun>run,map>mop (pairs must be in the bank and differ by one sound), otherwise a draw. */
   function parsePairs(s) {
-    const ps = s.split(/[,\s]+/).filter(Boolean).map((x) => pairByKey.get(x.toLowerCase().replace("-", ">"))).filter(Boolean);
+    const find = (x) => { x = x.toLowerCase().replace("-", ">"); return pairByKey.get(x) || allPairs.find((p) => `${p.source}>${p.target}` === x); };
+    const ps = s.split(/[,\s]+/).filter(Boolean).map(find).filter(Boolean);
     return ps.length >= 3 ? ps.slice(0, 7) : null;
   }
   function drawPairs() {
     const r = makeRng(seed);
-    const wanted = changeWhere === "mixed" ? ["first", "vowel", "last"] : [changeWhere];
-    const pools = wanted.map((w) => r.shuffle(allPairs.filter((p) => p.where === w && inPattern(p.source))));
+    const wanted = changeWhere === "mixed" ? (op === "substitute" ? ["first", "vowel", "last"] : ["first", "last"]) : [changeWhere];
+    const pools = wanted.map((w) => r.shuffle(allPairs.filter((p) => p.where === w && inPattern(p)))).filter((p) => p.length);
     const out = [], used = new Set(), sounds = new Map();
     for (let i = 0; out.length < count && i < 4000; i++) {
       const pool = pools[i % pools.length];
       const p = pool[Math.floor(i / pools.length) % Math.max(1, pool.length)];
       if (!p || used.has(p.source) || used.has(p.target)) continue;
       // Spread the changes: the same new sound at most twice in a run.
-      if ((sounds.get(p.to) || 0) >= 2 && i < 2000) continue;
-      out.push(p); used.add(p.source); used.add(p.target); sounds.set(p.to, (sounds.get(p.to) || 0) + 1);
+      const snd = p.to || p.from;
+      if ((sounds.get(snd) || 0) >= 2 && i < 2000) continue;
+      out.push(p); used.add(p.source); used.add(p.target); sounds.set(snd, (sounds.get(snd) || 0) + 1);
     }
     return out;
   }
@@ -183,10 +226,10 @@ async function main() {
     host: drawer ? { onMessage: (m) => drawer.log(`${m.type} ${JSON.stringify(m.payload).slice(0, 400)}`) } : null,
   });
 
-  const keysForRun = ["intro", "intro_model", "say", "change", "to", "prompt", "again", "listen", "new_word_is", "together", "your_turn",
+  const keysForRun = [OP.intro, OP.intro_model, "say", "change", "to", "add", "to_start", "to_end", "without", "prompt", "again", "listen", "new_word_is", "together", "your_turn",
     "tap_prompt", "tap_it", "switch_tap", "stop_now", `done.${pairs.length}`];
   // Tap options are bank words the length of a run word; "That's …" lines cover lexicon words one letter either side.
-  const lens = new Set(pairs.flatMap((p) => [p.target.length - 1, p.target.length, p.target.length + 1]));
+  const lens = new Set(pairs.flatMap((p) => [p.target.length - 1, p.target.length, p.target.length + 1, p.source.length]));
   for (const w of Object.keys(bank.words)) if (lens.has(w.length)) keysForRun.push(`word.${w}`);
   for (const w of lexData.words) if (lens.has(w.length)) keysForRun.push(`heard.${w}`);
 
@@ -271,16 +314,49 @@ async function main() {
     await narrator.say(`word.${word}`);
     bubble.classList.remove(cls);
   }
-  /** "Change /s/ to /r/." Otto's sounds between two short tutor words; the bubble shows the swap. */
+  /**
+   * The change, with Otto's sounds between short tutor words; in a demonstration the beads show it:
+   *   substitute "Change /s/ to /r/."  the bead turns plum      add "Add /s/ to the start."  a plum bead appears
+   *   delete "Say it without /m/."     the bead fades away
+   */
   async function sayChange(pair) {
+    const g = timing.changeGapMs;
+    if (pair.op === "add") {
+      await narrator.say("add");
+      await sleep(g);
+      if (beads.length) {
+        const b = el("span", { class: "hcs-bead is-changed is-new is-sounding" });
+        if (pair.position === 0) { bubble.prepend(b); beads.unshift(b); } else { bubble.append(b); beads.push(b); }
+        requestAnimationFrame(() => b.classList.remove("is-new"));
+      } else bubble.classList.add("is-changed");
+      await sounds.play(pair.to);
+      beads[pair.position]?.classList.remove("is-sounding");
+      await sleep(g);
+      await narrator.say(pair.position === 0 ? "to_start" : "to_end");
+      return;
+    }
+    if (pair.op === "delete") {
+      await narrator.say("without");
+      await sleep(g);
+      const b = beads[pair.position];
+      b?.classList.add("is-sounding");
+      if (!b) bubble.classList.add("is-changed");
+      await sounds.play(pair.from);
+      if (b) {
+        b.classList.remove("is-sounding"); b.classList.add("is-gone");
+        await sleep(Math.max(timing.changeGapMs, 320));
+        b.remove(); beads.splice(pair.position, 1);
+      }
+      return;
+    }
     await narrator.say("change");
-    await sleep(timing.changeGapMs);
+    await sleep(g);
     beads[pair.position]?.classList.add("is-sounding");
     await sounds.play(pair.from);
     beads[pair.position]?.classList.remove("is-sounding");
-    await sleep(timing.changeGapMs);
+    await sleep(g);
     await narrator.say("to");
-    await sleep(timing.changeGapMs);
+    await sleep(g);
     if (beads.length) { beads[pair.position].classList.add("is-changed", "is-sounding"); }
     else bubble.classList.add("is-changed");
     await sounds.play(pair.to);
@@ -376,11 +452,13 @@ async function main() {
   function optionsFor(pair) {
     const r = makeRng((seed ^ hash(pairKey(pair))) >>> 0);
     const s = soundsOf(pair.source);
-    // A third word: the old word changed somewhere else, else the new word changed somewhere else.
-    const near = (w) => Object.keys(bank.words).filter((x) => x !== pair.target && x !== pair.source && bank.words[x].sounds.length === s.length &&
+    // A third word: one more change of the same kind if there is one, else a word one sound away from the new word.
+    const near = (w) => Object.keys(bank.words).filter((x) => x !== pair.target && x !== pair.source && bank.words[x].sounds.length === soundsOf(w).length &&
       bank.words[x].sounds.filter((y, i) => y !== soundsOf(w)[i]).length === 1);
-    const third = r.shuffle(near(pair.source).filter((x) => bank.words[x].sounds[pair.position] === s[pair.position]))[0]
-      || r.shuffle(near(pair.target))[0] || r.shuffle(near(pair.source))[0];
+    const sameKind = pair.op === "substitute"
+      ? near(pair.source).filter((x) => bank.words[x].sounds[pair.position] === s[pair.position])
+      : allPairs.filter((p) => p.source === pair.source && p.target !== pair.target).map((p) => p.target);
+    const third = r.shuffle(sameKind)[0] || r.shuffle(near(pair.target))[0] || r.shuffle(near(pair.source))[0];
     return r.shuffle([pair.target, pair.source, third].filter(Boolean));
   }
 
@@ -446,7 +524,7 @@ async function main() {
     if (!item.review) renderProgress(ui.progress, plannedTotal, planDone, planDone);
     const rec = {
       unit: word, unit_id: bank.words[word].id, source: pair.source, source_id: bank.words[pair.source].id,
-      change: { where: pair.where, position: pair.position, from: pair.from, to: pair.to }, phonemes: soundsOf(word).length,
+      change: { op, where: pair.where, position: pair.position, from: pair.from, to: pair.to }, phonemes: soundsOf(word).length,
       phase, attempt: item.attempt, pass: item.pass, review: !!item.review,
       response_mode: phase === "model" ? "echo" : tapReason ? "tap" : "speech", deviation: tapReason && phase !== "model" ? { rule: "SR-9", reason: tapReason } : null,
       outcome: null, final_outcome: null, heard: null, error_class: null, error_position: null, decision_reason: null,
@@ -594,9 +672,9 @@ async function main() {
 
   async function run() {
     telemetry.start({
-      corpus_entry_id: "PHO-27",
-      corpus_entry: "Phonological Knowledge › Audio, Speech › Hear, Hear, Say › Hear Word, Hear Change, Say Word (Substituting Phonemes)",
-      phase, heard_display: showHeard, change: changeWhere, pattern: params.units ? null : pattern,
+      corpus_entry_id: OP.corpus,
+      corpus_entry: `Phonological Knowledge › Audio, Speech › Hear, Hear, Say › Hear Word, Hear Change, Say Word (${OP.title})`,
+      op, phase, heard_display: showHeard, change: changeWhere, pattern: params.units ? null : pattern,
       units: pairs.map((p) => p.target), pairs: pairs.map(pairKey), passes, seed, resumes,
       word_bank: bank.version, lexicon: `word-reading-lexicon ${lexData.version}`,
       speech_excluded: [...excluded], speech_excluded_version: excludedData.version,
@@ -608,7 +686,7 @@ async function main() {
       hand: params.hand === "left" ? "left" : "right",
     });
     persist();
-    if (!saved) { await narrator.say(phase === "model" ? "intro_model" : "intro"); await sleep(timing.postPromptPauseMs); }
+    if (!saved) { await narrator.say(phase === "model" ? OP.intro_model : OP.intro); await sleep(timing.postPromptPauseMs); }
     while (queue.length) {
       if (activeMs >= timing.ceilingActiveMs) return complete("ceiling");
       await runItem(queue[0]);

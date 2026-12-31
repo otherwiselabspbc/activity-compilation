@@ -1,14 +1,15 @@
 {
   "id": "pho-27-hear-change-say-word-model",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "schema": "Vision RP-2 activity manifest",
   "launch": "hear-change-say-word/index.html",
   "launch_params": {
+    "op": "substitute (default, PHO-27) | add (PHO-26) | delete (PHO-25)",
     "phase": "model | guided | independent",
-    "change": "first (default, Late K) | vowel | last | mixed",
-    "pattern": "cvc (default: VC/CVC) | longer (VCC/CCVC/CVCC/CCVCC) | any",
+    "change": "first (default) | vowel (substitute only) | last | mixed",
+    "pattern": "cvc (VC/CVC; default for substitute) | longer | any (default for add/delete)",
     "count": "3–7 (default 5)",
-    "units": "optional 3–7 pairs as old>new, e.g. sun>run,map>mop (must differ by one sound)",
+    "units": "optional 3–7 pairs as old>new, e.g. sun>run (substitute), top>stop (add), stop>top (delete)",
     "speech": "off = tap version",
     "heard": "1 = guided only: shows the word the recognizer heard (grown-up demonstration aid)",
     "seed": "optional",
@@ -60,5 +61,17 @@
   "prerequisites": [
     "blending phonemes (PHO-17)",
     "segmenting at the same grain size (PHO-20)"
+  ],
+  "also_covers": [
+    {
+      "corpus_entry_id": "PHO-26",
+      "corpus_entry": "Phonological Knowledge › Audio, Speech › Hear, Hear, Say › Hear Word, Hear Change, Say Word (Adding Phonemes)",
+      "launch": "op=add"
+    },
+    {
+      "corpus_entry_id": "PHO-25",
+      "corpus_entry": "Phonological Knowledge › Audio, Speech › Hear, Hear, Say › Hear Word, Hear Change, Say Word (Deleting Phonemes)",
+      "launch": "op=delete"
+    }
   ]
 }
